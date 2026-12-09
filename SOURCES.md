@@ -285,11 +285,11 @@ Source-type taxonomy used in the knowledge base (kb.js):
 | Conyers — Insurance Act 1978 & Rules for Commercial Insurers Compendium (Jan 2025) | https://www.conyers.com/wp-content/uploads/2025/01/Insurance_Act_1978_and_Rules_for_Commercial_Insurers_Compendium-BDA.pdf | cross-check of Act/Rules structure | 2 Jul 2026 |
 | Conyers — 2025 Bermuda Insurance Bulletin | https://www.conyers.com/publications/view/2025-bermuda-insurance-bulletin/ | recent-changes sweep | 2 Jul 2026 |
 | Conyers — Economic Substance Declaration Filings May 2026 | https://www.conyers.com/publications/view/economic-substance-declaration-filings-may-2026/ | ES deadline + agency transfer | 2 Jul 2026 |
-| Kennedys — Op Resilience Code articles; Q4 2025 regulatory round-up; group supervision enhancements | https://www.kennedyslaw.com/... | Op Res Code phase-in; 2025:33 group changes | 2 Jul 2026 |
+| Kennedys — Op Resilience Code articles; Q4 2025 regulatory round-up; group supervision enhancements | URL not retained (kennedyslaw.com; articles as titled, read by 2 Jul 2026) | Op Res Code phase-in; 2025:33 group changes | 2 Jul 2026 |
 | Appleby — "BMA Requires Greater Operational Resilience" (Oct 2025) | https://www.applebyglobal.com/publications/bma-requires-greater-operational-resilience/ | Op Res Code dates | 2 Jul 2026 |
 | Walkers — EBS enhancement notes | https://www.walkersglobal.com/en/Insights/2024/03/Bermuda-Monetary-Authoritys-enhancements-to-the-regulatory-regime-for-commercial-insurers | Amendment Rules 2024 operative date | 2 Jul 2026 |
 | Skadden — The Standard Formula ch.2 (Bermuda) (Mar 2025) | https://www.skadden.com/insights/publications/2025/03/chapter-2-the-bermuda-prudential-solvency-regime | SBA approval framework | 2 Jul 2026 |
-| Finalyse — BMA EBS vs Solvency II; Recovery Planning Rules | https://www.finalyse.com/blog/... | SBA conditions; Recovery Plan Rules scope | 2 Jul 2026 |
+| Finalyse — BMA EBS vs Solvency II; Recovery Planning Rules | URL not retained (finalyse.com blog; articles as titled, read by 2 Jul 2026) | SBA conditions; Recovery Plan Rules scope | 2 Jul 2026 |
 | SOA — "Introduction to Bermuda SBA Modeling" (2025) | https://www.soa.org/digital-publishing-platform/emerging-topics/et-2025-04-yuan/ | SBA mechanics (practitioner) | 2 Jul 2026 |
 | 4most — Reforms to Bermuda's SBA | https://4-most.co.uk/insights/reforms-to-bermudas-scenario-based-approach/ | lapse-risk reform detail | 2 Jul 2026 |
 | Grant Thornton — climate guidance summary | https://www.grantthornton.bm/insights/articles/revised-guidance-note-for-the-management-of-climate-change-risks-for-commercial-insurers/ | climate phase-in dates | 2 Jul 2026 |

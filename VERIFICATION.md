@@ -1,4 +1,17 @@
-# Verification and coverage — release 2.11.3
+# Verification and coverage — release 2.12.0
+
+## 2.12.0 candidate checks — 8 December 2026
+
+Changes as listed in CHANGELOG.md. The owner accepted each change on 8 December 2026 as editorial copy and approved the AI deep-dive at Gate 3; no counsel sign-off or legal opinion is claimed. Not published.
+
+**Observed on the local candidate (8 December 2026):**
+- `node tests/regression.test.cjs`: **115 tests, 115 pass, 0 fail** (2.11.3: 109).
+- Fingerprints: the 99 original entries outside the 62 changed with owner approval hash identically (`2479968c…`) from the 2.11.3 commit (`6c63797`) and from this candidate; all-161 pin `ef112a63…`; all-entries pin (165) `ca601e98…`. The SBA card and the 79 original source records are unchanged.
+- Sources re-checked on 8 December 2026, downloaded from bermudalaws.bm or bma.bm: the Insurance Act 1978 consolidation (byte-identical to the 9 October 2026 copy); the BMA 2026 fee schedule (each amount checked against its own row); the BMA Act 1969 consolidation (2025:31 in s.31(1A)(ae) and the Fifth Schedule); the Digital Asset Business, Investment Business, Fund Administration Provider Business, Trusts (Regulation of Trust Business), Banks and Deposit Companies, Money Service Business and Corporate Service Provider Business Acts; the BMA enforcement page and three penalty notices; the insurance-sector Cyber Risk Management Code (6 October 2020). bma.bm showed no final AI guidance note and no 2027 fee schedule.
+- Browser check: the AI deep-dive shows in the Class 3B, Class 3 and phone-width overviews with no console errors.
+
+**Not checked in this pass:** the BMA Statement of Principles on enforcement; the 2025:33 change to the BMA Act Fifth Schedule; the consequential Deposit Insurance Act amendments; practice notes, letter templates and document lists in the Insurance Act entries; the Official Gazette; axe-core and the manual accessibility audit; the live site (not published).
+
 
 ## 2.11.3 candidate checks — 25 November 2026
 

@@ -1,9 +1,9 @@
 /* Static educational knowledge base. Original research and per-entry review dates are preserved. See VERIFICATION.md. */
 const KB = {
-  "version": "2.11.3",
+  "version": "2.12.0",
   "as_at": "2026-07-02",
   "generated": "2026-07-02",
-  "app_version": "2.11.3",
+  "app_version": "2.12.0",
   "schema": {
     "required": [
       "id",
@@ -163,7 +163,7 @@ const KB = {
       "citation": "Commission Delegated Decision (EU) 2016/309 (Bermuda equivalence; captives and special purpose insurers excluded)",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -174,7 +174,7 @@ const KB = {
       "data": {
         "role": "summary"
       },
-      "editorial_updated": "2026-10-09"
+      "editorial_updated": "2026-12-08"
     },
     {
       "id": "summary-limited",
@@ -190,7 +190,7 @@ const KB = {
       "citation": "Insurance Act 1978, s.17(4)(a)",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -201,7 +201,7 @@ const KB = {
       "data": {
         "role": "summary"
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-12-08"
     },
     {
       "id": "summary-special",
@@ -215,7 +215,7 @@ const KB = {
       "citation": "Insurance Act 1978, s.17(4)(b)",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -226,7 +226,7 @@ const KB = {
       "data": {
         "role": "summary"
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-12-08"
     },
     {
       "id": "fw-insurance-act",
@@ -247,11 +247,11 @@ const KB = {
         "iigb"
       ],
       "topic": "framework",
-      "text": "Registration, classes of insurer, statutory filings, solvency, intervention and enforcement powers. Consolidated text current through the Insurance Amendment (No. 2) Act 2025, effective 7 January 2026.",
+      "text": "Registration, classes of insurer, statutory filings, solvency, intervention and enforcement powers. Consolidated text as retrieved from bermudalaws.bm on 9 October 2026, including amendments by the Insurance Amendment Act 2026 (2026:35).",
       "citation": "Insurance Act 1978",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -262,7 +262,7 @@ const KB = {
       "data": {
         "name": "Insurance Act 1978 (and subsidiary Regulations)"
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-12-08"
     },
     {
       "id": "fw-code-conduct",
@@ -570,7 +570,7 @@ const KB = {
       "citation": "Insurance Act 1978, ss.27A–27F (as amended by Insurance Amendment (No. 2) Act 2025); Insurance (Group Supervision) Rules 2011; Insurance (Prudential Standards) (Insurance Group Solvency Requirement) Rules 2011",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -581,7 +581,7 @@ const KB = {
       "data": {
         "name": "Group supervision framework (BSCR group / GSSA)"
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-12-08"
     },
     {
       "id": "rec-iaa2025",
@@ -606,7 +606,7 @@ const KB = {
       "citation": "Insurance Amendment (No. 2) Act 2025",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -619,7 +619,7 @@ const KB = {
         "instrument": "Insurance Amendment (No. 2) Act 2025 (2025:33)",
         "effective": "7 January 2026"
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-12-08"
     },
     {
       "id": "rec-cde2025",
@@ -769,15 +769,16 @@ const KB = {
         "published": "2026-03-17"
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-03-31",
       "legal_review": "pending",
       "data": {
         "role": "recent",
         "instrument": "2026 BMA fee schedule (Fourth Schedule, BMA Act 1969)",
         "effective": "1 January 2026"
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-09-16",
+      "evidence_note": "Re-verified 8 December 2026 against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it."
     },
     {
       "id": "rec-bma-act-consult",
@@ -806,26 +807,26 @@ const KB = {
         "csp"
       ],
       "topic": "framework",
-      "text": "Consultation paper (24 July 2025) proposing amendments to the BMA's general powers and fee-related provisions. Pending — monitor for enactment. Historical proposal: current enactment/finalisation status is not established in this release; no operative duty is inferred.",
-      "citation": null,
+      "text": "The amendments consulted on in July 2025 are in force from 1 January 2026 (2025:31): the Authority may share information with the Bermuda Deposit Insurance Corporation (s.31(1A)(ae)), and the Fifth Schedule insurance fees were amended, including a new annual fee for general-business Internationally Active Insurance Groups ($545,900 plus 0.002% of gross written premium, capped at $1,249,000). Other fee changes and the consequential Deposit Insurance Act amendments are not checked here.",
+      "citation": "Bermuda Monetary Authority Act 1969, s.31(1A)(ae); Fifth Schedule (IAIG annual fee)",
       "source": {
-        "type": "bma-guidance",
-        "name": "BMA Consultation Paper — BMA Act 1969 amendments (24 July 2025)",
-        "url": "https://www.bma.bm/viewPDF/documents/2025-07-24-13-59-04-Consultation-Paper-and-Illustrative-Draft---Bermuda-Monetary-Authority-Act-1969---Proposed-Amendments-to-General-Powers-and-Fee-Related-Changes.pdf",
-        "published": "2025-07-24"
+        "type": "legislation",
+        "name": "Bermuda Monetary Authority Act 1969 (bermudalaws.bm consolidation retrieved 8 December 2026, including 2025:31)",
+        "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1969/Bermuda%20Monetary%20Authority%20Act%201969",
+        "published": null
       },
-      "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "verification": "established",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "role": "recent",
-        "instrument": "BMA Act 1969 — proposed amendments (consultation)",
-        "effective": "Pending"
+        "instrument": "BMA Act 1969: amendments from the July 2025 consultation (2025:31)",
+        "effective": "1 January 2026"
       },
-      "editorial_updated": "2026-09-21",
-      "revision": "2.2.0",
-      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off."
+      "editorial_updated": "2026-12-08",
+      "revision": "2.12.0",
+      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off. 8 December 2026 (owner-accepted REVIEW-2026-1208-BMAACT): the July 2025 consultation proposals (BMA consultation paper, 24 July 2025) were found enacted by 2025:31, in force 1 January 2026. s.31(1A)(ae) and the GB IAIG fee were confirmed in the bermudalaws.bm consolidation retrieved 8 December 2026; 'established' covers those two provisions only. 2025:33 s.28 (Fifth Schedule, effective 7 January 2026) was not examined."
     },
     {
       "id": "rec-es-transfer",
@@ -971,7 +972,7 @@ const KB = {
       "citation": "Insurance Act 1978, ss.17(1),(3),(4)(b), 18(1)",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -984,7 +985,7 @@ const KB = {
         "freq": "Annual",
         "months": 4
       },
-      "editorial_updated": "2026-09-21",
+      "editorial_updated": "2026-12-08",
       "reporting_period": {
         "from": "2025-01-01",
         "to": "2026-12-31"
@@ -1007,7 +1008,7 @@ const KB = {
       "citation": "Insurance Act 1978, s.17A(5)",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -1020,7 +1021,7 @@ const KB = {
         "freq": "Annual",
         "months": 4
       },
-      "editorial_updated": "2026-09-21",
+      "editorial_updated": "2026-12-08",
       "reporting_period": {
         "from": "2025-01-01",
         "to": "2026-12-31"
@@ -1076,7 +1077,7 @@ const KB = {
       "citation": "Insurance Act 1978, ss.18B, 26, 27",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -1089,7 +1090,7 @@ const KB = {
         "freq": "Annual",
         "months": 4
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-12-08"
     },
     {
       "id": "filing-quarterly",
@@ -1170,7 +1171,7 @@ const KB = {
       "citation": "Insurance Act 1978, ss.17(1),(3),(4)(a), 18(1)",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -1183,7 +1184,7 @@ const KB = {
         "freq": "Annual",
         "months": 6
       },
-      "editorial_updated": "2026-09-21",
+      "editorial_updated": "2026-12-08",
       "reporting_period": {
         "from": "2025-01-01",
         "to": "2026-12-31"
@@ -1205,7 +1206,7 @@ const KB = {
       "citation": "Insurance Act 1978, ss.18B; Insurance Returns and Solvency Regulations 1980",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -1218,7 +1219,7 @@ const KB = {
         "freq": "Annual",
         "months": 6
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-12-08"
     },
     {
       "id": "filing-annual-fee",
@@ -1248,8 +1249,8 @@ const KB = {
         "published": "2026-03-17"
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-01",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-03-31",
       "legal_review": "pending",
       "data": {
         "name": "Annual business fee",
@@ -1259,7 +1260,7 @@ const KB = {
       "editorial_updated": "2026-10-09",
       "fee_year": 2026,
       "revision": "2.2.0",
-      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off. 9 October 2026 (owner-approved NAV-20261005-03, fee half): s.14(2) opened in the consolidated Act; it sets payment before 31 March. The badge stays verify because the amounts come from the fee schedule."
+      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off. 9 October 2026 (owner-approved NAV-20261005-03, fee half): s.14(2) opened in the consolidated Act; it sets payment before 31 March. The badge stays verify because the amounts come from the fee schedule. Re-verified 8 December 2026: timing and the 10% monthly late fee against Insurance Act s.14(2)-(3) (the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026); amounts against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it."
     },
     {
       "id": "filing-cyber-event",
@@ -1284,7 +1285,7 @@ const KB = {
       "citation": "Insurance Act 1978, s.30JEA; Cyber Code, incident reporting",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -1297,11 +1298,11 @@ const KB = {
         "freq": "Event-driven",
         "months": null
       },
-      "editorial_updated": "2026-09-21",
+      "editorial_updated": "2026-12-08",
       "sources": [
         {
           "type": "legislation",
-          "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+          "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
           "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
           "published": "2026-01-07"
         },
@@ -1386,7 +1387,7 @@ const KB = {
       "citation": "Insurance Act 1978, ss.31A, 31AA",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -1399,7 +1400,7 @@ const KB = {
         "freq": "Event-driven",
         "months": null
       },
-      "editorial_updated": "2026-09-21",
+      "editorial_updated": "2026-12-08",
       "revision": "2.2.0",
       "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off."
     },
@@ -1554,7 +1555,7 @@ const KB = {
       "citation": "Insurance Act 1978, ss.30JA–30JB; Insurance Code of Conduct, section 7",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -1563,7 +1564,7 @@ const KB = {
       "review_due": "2027-09-21",
       "legal_review": "pending",
       "data": {},
-      "editorial_updated": "2026-09-21",
+      "editorial_updated": "2026-12-08",
       "sources": [
         {
           "type": "bma-primary",
@@ -1620,11 +1621,11 @@ const KB = {
         "iigb"
       ],
       "topic": "governance",
-      "text": "Maintain a principal office in Bermuda and an appointed principal representative. The principal representative must notify the Authority forthwith of specified events (including likelihood of insolvency, significant loss likely to breach the ECR, criminal proceedings, and ceasing business) and file a written report within 14 days; wilful failure to give required notice is an offence.",
+      "text": "Maintain a principal office in Bermuda and an appointed principal representative. The principal representative must notify the Authority forthwith of specified events (including likelihood of insolvency, significant loss likely to breach the ECR, criminal proceedings, and ceasing business) and file a written report within 14 days; wilful failure to give required notice is an offence. Further filings follow certain notifications: within 45 days of notifying a significant loss under s.8A(2)(f), a capital and solvency return using post-loss data (s.8A(2a)); and within 30 days of notifying a material change under s.8A(2)(g), unaudited interim statutory financial statements with a solvency certificate (s.8A(2b)). Confirm the content and timing in the Act; no event-driven deadline is calculated here.",
       "citation": "Insurance Act 1978, ss.8, 8A",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -1633,7 +1634,8 @@ const KB = {
       "review_due": "2027-07-02",
       "legal_review": "pending",
       "data": {},
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-12-08",
+      "evidence_note": "8 December 2026 (owner-accepted NAV-20261123-01): follow-on duties added from s.8A(2a) and (2b), read in the Insurance Act 1978 consolidation retrieved from bermudalaws.bm on 9 October 2026 (SHA-256 5bab93e3...); the subsection numbering matches conseq-principal-rep. No external legal sign-off."
     },
     {
       "id": "gov-recovery-plan",
@@ -1765,7 +1767,7 @@ const KB = {
       "citation": "Insurance Act 1978, ss.30J(1)–(4), 30D–30EA",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -1777,7 +1779,7 @@ const KB = {
         "area": "governance",
         "title": "Governance & Board Oversight"
       },
-      "editorial_updated": "2026-09-21",
+      "editorial_updated": "2026-12-08",
       "revision": "2.2.0",
       "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off."
     },
@@ -1796,7 +1798,7 @@ const KB = {
       "citation": "Insurance Act 1978, s.31AA; Prudential Standards Rules",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -1808,7 +1810,7 @@ const KB = {
         "area": "capital",
         "title": "Capital & Solvency"
       },
-      "editorial_updated": "2026-09-21",
+      "editorial_updated": "2026-12-08",
       "revision": "2.2.0",
       "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off."
     },
@@ -1835,7 +1837,7 @@ const KB = {
       "citation": "Insurance Act 1978, s.31A; Insurance Returns and Solvency Regulations 1980",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -1847,7 +1849,7 @@ const KB = {
         "area": "capital",
         "title": "Capital & Solvency"
       },
-      "editorial_updated": "2026-09-21",
+      "editorial_updated": "2026-12-08",
       "revision": "2.2.0",
       "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off."
     },
@@ -2139,7 +2141,7 @@ const KB = {
       "citation": "Insurance Act 1978, s.30JEA; Cyber Code, incident reporting",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -2151,11 +2153,11 @@ const KB = {
         "area": "cyber",
         "title": "Cyber & Technology Risk"
       },
-      "editorial_updated": "2026-09-21",
+      "editorial_updated": "2026-12-08",
       "sources": [
         {
           "type": "legislation",
-          "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+          "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
           "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
           "published": "2026-01-07"
         },
@@ -2192,7 +2194,7 @@ const KB = {
       "citation": "Insurance Act 1978, s.30JEA; Cyber Risk Code of Conduct",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -2204,7 +2206,7 @@ const KB = {
         "area": "cyber",
         "title": "Cyber & Technology Risk"
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-12-08"
     },
     {
       "id": "focus-cyber-3",
@@ -2339,7 +2341,7 @@ const KB = {
       "citation": "Insurance Act 1978, ss.30JA(1)(f), (g), (k), 30JB(1), (4)–(6)",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -2351,7 +2353,7 @@ const KB = {
         "area": "outsourcing",
         "title": "Outsourcing & Operational Resilience"
       },
-      "editorial_updated": "2026-09-21",
+      "editorial_updated": "2026-12-08",
       "revision": "2.2.0",
       "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off."
     },
@@ -2454,13 +2456,13 @@ const KB = {
       "citation": "Insurance Act 1978, ss.17(4), 6C; BMA 2026 fees, items 2(c), 2(x), 2(z)",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
       "verification": "established",
-      "last_reviewed": "2026-09-22",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-03-31",
       "legal_review": "pending",
       "data": {
         "title": "Statutory filing deadline extension request",
@@ -2487,7 +2489,7 @@ const KB = {
         "escalate": "If the delay stems from a control failure, auditor issue, or solvency concern, obtain professional advice before submitting — the explanation given to the regulator may have supervisory consequences.",
         "template": "[Entity / applicant letterhead]\n[Date]\nBermuda Monetary Authority\n[Confirm current form and submission channel]\n\nSubject: Filing deadline extension — [entity / registration number] — [filing and period]\n\nDear Sir or Madam,\n\nOn behalf of [entity], a [class] insurer, we request an extension of [exact filing] from [verified current deadline] to [requested date].\n\nThe proposed gateway is [section 17(4) for the relevant statutory filing / confirmed section 6C route for the identified return]. [For a combined request, list each filing and its own gateway.]\n\nThe reason for the request is [circumstances]. Work completed comprises [verified progress]. The remaining steps, accountable owners and completion dates are [timetable]. [Explain material regulatory implications and any separate notifications required.]\n\n[For section 17(4), confirm the applicable seven/nine-month total-period limit. For another route, establish its permitted period independently.]\n\nPlease confirm the Authority's decision and any conditions attached to the requested filing extension.\n\n[Record authority to submit actually obtained. List only documents actually enclosed, any outstanding items, the confirmed fee item and actual payment status.]\n\nYours faithfully,\n[Name / capacity / contact]"
       },
-      "editorial_updated": "2026-10-09",
+      "editorial_updated": "2026-12-08",
       "sources": [
         {
           "type": "bma-primary",
@@ -2497,7 +2499,7 @@ const KB = {
         }
       ],
       "revision": "2.3.0",
-      "evidence_note": "Request-specific drafting review, 22 September 2026. See SOURCES.md for primary-source gateways and limitations. Forms, fees and submission channels require confirmation. No external legal sign-off. 9 October 2026 (owner-approved NAV-20260926-15): the submission-channel step now cites the BMA notice of 6 July 2026 (opened and retained that day)."
+      "evidence_note": "Request-specific drafting review, 22 September 2026. See SOURCES.md for primary-source gateways and limitations. Forms, fees and submission channels require confirmation. No external legal sign-off. 9 October 2026 (owner-approved NAV-20260926-15): the submission-channel step now cites the BMA notice of 6 July 2026 (opened and retained that day). Re-verified 8 December 2026 against the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026 (byte-identical to the 9 October 2026 copy, SHA-256 5bab93e3; includes 2026:35), building on the 25 November 2026 first pass whose corrections (R-IA-01 to -05) were published in 2.11.3. Not re-checked: practice notes, letter templates and document lists; items marked verify or unverified stay so. Fee rows checked against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it."
     },
     {
       "id": "task-newlicence",
@@ -2522,13 +2524,13 @@ const KB = {
       "citation": "Insurance Act 1978, ss.4–6",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
       "verification": "established",
-      "last_reviewed": "2026-09-22",
-      "review_due": "2027-01-01",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "title": "New registration / licence application",
@@ -2559,7 +2561,7 @@ const KB = {
         "escalate": "Licence applications involve regulatory discretion and structuring decisions. Engage Bermuda counsel and, for insurers, an insurance manager or advisor familiar with the BMA assessment process before submission.",
         "template": "[Entity / applicant letterhead]\n[Date]\nBermuda Monetary Authority\n[Confirm current form and submission channel]\n\nSubject: Insurer registration application — [proposed entity] — [requested class]\n\nDear Sir or Madam,\n\nWe submit this application on behalf of [applicant / legal form] for registration as a [class] insurer under section 4 of the Insurance Act 1978. The intended commencement date is [date, subject to registration and applicable conditions].\n\nThe proposed business is [business lines, customers, territories and operating model]. The ownership and group arrangements are [summary]. The facts supporting the requested class are [analysis].\n\n[Explain how sections 5 and 6 and the relevant minimum criteria are addressed. Summarise capital, solvency projections, governance, management and service-provider arrangements with references to supporting evidence.]\n\n[Where the PCC notice applies to an individual, identify the accompanying documentation or the BMA's response on a proposed substitute. Do not assume acceptance. Distinguish the application fee from any registration fee payable on grant.]\n\nWe request consideration of registration in the stated class and confirmation of further information or conditions required.\n\n[Record authority to submit actually obtained. List only documents actually enclosed, any outstanding items, the confirmed fee item and actual payment status.]\n\nYours faithfully,\n[Name / capacity / contact]"
       },
-      "editorial_updated": "2026-11-25",
+      "editorial_updated": "2026-12-08",
       "sources": [
         {
           "type": "bma-primary",
@@ -2570,7 +2572,7 @@ const KB = {
       ],
       "fee_year": 2026,
       "revision": "2.3.0",
-      "evidence_note": "Request-specific drafting review, 22 September 2026. See SOURCES.md for primary-source gateways and limitations. Forms, fees and submission channels require confirmation. No external legal sign-off. 25 November 2026 (owner-approved R-IA-03): the solvency test on registration is attributed to s.6 and the minimum criteria to s.5, checked against the Insurance Act 1978 consolidation on bermudalaws.bm retrieved 9 October 2026; not re-downloaded; no external legal sign-off."
+      "evidence_note": "Request-specific drafting review, 22 September 2026. See SOURCES.md for primary-source gateways and limitations. Forms, fees and submission channels require confirmation. No external legal sign-off. 25 November 2026 (owner-approved R-IA-03): the solvency test on registration is attributed to s.6 and the minimum criteria to s.5, checked against the Insurance Act 1978 consolidation on bermudalaws.bm retrieved 9 October 2026; not re-downloaded; no external legal sign-off. Re-verified 8 December 2026 against the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026 (byte-identical to the 9 October 2026 copy, SHA-256 5bab93e3; includes 2026:35), building on the 25 November 2026 first pass whose corrections (R-IA-01 to -05) were published in 2.11.3. Not re-checked: practice notes, letter templates and document lists; items marked verify or unverified stay so."
     },
     {
       "id": "task-modification",
@@ -2595,13 +2597,13 @@ const KB = {
       "citation": "Insurance Act 1978, ss.6C, 6D, 56, 57A",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
       "verification": "established",
-      "last_reviewed": "2026-09-22",
-      "review_due": "2027-01-01",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "title": "Exemption / modification request",
@@ -2628,10 +2630,10 @@ const KB = {
         "escalate": "Exemption and modification requests turn on regulatory discretion and precedent. Obtain Bermuda legal advice on the framing of the grounds before submission.",
         "template": "[Entity / applicant letterhead]\n[Date]\nBermuda Monetary Authority\n[Confirm current form and submission channel]\n\nSubject: Exemption / modification application — [entity / registration number] — [target provision]\n\nDear Sir or Madam,\n\nOn behalf of [entity], a [class] insurer, we apply for [precisely described exemption, modification or capital adjustment] under [confirmed enabling section and subsection].\n\nThe requirement affected is [Act provision / Rule / existing direction]. We request [proposed wording and extent of relief] for [period], effective from [requested date]. [Explain why the selected power covers this provision and insurer.]\n\nOur reasons and supporting evidence are [entity-specific facts and analysis]. [For section 56, confirm the target is within subsection (5). For section 6C, address policyholder obligations. For section 6D, explain the calculation and evidence supporting the capital adjustment. Retain only the applicable route.]\n\nThe expected effect on policyholders and the insurer is [assessment]. We propose [relevant safeguards and review arrangements], subject to the Authority's determination. [Identify existing non-compliance and obtain advice on separate reporting duties.]\n\nWe request a written determination of the scope, effective date and conditions of any relief. We do not treat submission as permission to depart from the existing requirement.\n\n[Record authority to submit actually obtained. List only documents actually enclosed, any outstanding items, the confirmed fee item and actual payment status.]\n\nYours faithfully,\n[Name / capacity / contact]"
       },
-      "editorial_updated": "2026-09-22",
+      "editorial_updated": "2026-12-08",
       "fee_year": 2026,
       "revision": "2.3.0",
-      "evidence_note": "Request-specific drafting review, 22 September 2026. See SOURCES.md for primary-source gateways and limitations. Forms, fees and submission channels require confirmation. No external legal sign-off."
+      "evidence_note": "Request-specific drafting review, 22 September 2026. See SOURCES.md for primary-source gateways and limitations. Forms, fees and submission channels require confirmation. No external legal sign-off. Re-verified 8 December 2026 against the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026 (byte-identical to the 9 October 2026 copy, SHA-256 5bab93e3; includes 2026:35), building on the 25 November 2026 first pass whose corrections (R-IA-01 to -05) were published in 2.11.3. Not re-checked: practice notes, letter templates and document lists; items marked verify or unverified stay so."
     },
     {
       "id": "task-controller",
@@ -2656,13 +2658,13 @@ const KB = {
       "citation": "Insurance Act 1978, ss.30D–30EA, 30J; BMA PCC notice of 13 August 2026",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
       "verification": "established",
-      "last_reviewed": "2026-09-22",
-      "review_due": "2027-01-01",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-03-31",
       "legal_review": "pending",
       "data": {
         "title": "Change of shareholder controller notification",
@@ -2690,7 +2692,7 @@ const KB = {
         "escalate": "Controller changes are transaction-critical: an unapproved change is an offence (s.30G — fines up to $25,000 summary / $100,000 indictment, plus $500 per day for continuing as a controller after objection) and can jeopardise the transaction. Always obtain Bermuda counsel's advice on the applicable threshold regime and timing before signing.",
         "template": "[Entity / applicant letterhead]\n[Date]\nBermuda Monetary Authority\n[Confirm current form and submission channel]\n\nSubject: Shareholder controller notification — [insurer / registration number] — [transaction]\n\nDear Sir or Madam,\n\n[Notifying person] gives this notice as [shareholder controller / insurer / authorised representative] under [section 30D, 30E, 30EA or 30J — retain the verified route].\n\nThe relevant shares are [private / publicly traded on identified exchange; confirm statutory treatment]. The transaction is [proposed acquisition or increase / completed public-company acquisition / disposal / insurer's separate notification]. The relevant parties, structure and dates are [details].\n\nHoldings and voting rights before and after the transaction are [percentages and calculation], crossing [applicable threshold]. [Explain indirect ownership and provide before-and-after structure information.]\n\n[For a private acquisition under section 30D, state the proposed completion date and address the statutory no-objection conditions before completion. For a subsequent notice, state the actual event date and applicable deadline. Do not interchange these routes.]\n\n[Describe funding, fit-and-proper evidence and any conditional Key Person/PCC documentation appropriate to the route.]\n\nPlease acknowledge receipt and [confirm the applicable no-objection position for a prior-acquisition route / identify further information required for this notification].\n\n[Record authority to submit actually obtained. List only documents actually enclosed, any outstanding items, the confirmed fee item and actual payment status.]\n\nYours faithfully,\n[Name / capacity / contact]"
       },
-      "editorial_updated": "2026-09-22",
+      "editorial_updated": "2026-12-08",
       "sources": [
         {
           "type": "bma-primary",
@@ -2707,7 +2709,7 @@ const KB = {
       ],
       "fee_year": 2026,
       "revision": "2.3.0",
-      "evidence_note": "Request-specific drafting review, 22 September 2026. See SOURCES.md for primary-source gateways and limitations. Forms, fees and submission channels require confirmation. No external legal sign-off."
+      "evidence_note": "Request-specific drafting review, 22 September 2026. See SOURCES.md for primary-source gateways and limitations. Forms, fees and submission channels require confirmation. No external legal sign-off. Re-verified 8 December 2026 against the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026 (byte-identical to the 9 October 2026 copy, SHA-256 5bab93e3; includes 2026:35), building on the 25 November 2026 first pass whose corrections (R-IA-01 to -05) were published in 2.11.3. Not re-checked: practice notes, letter templates and document lists; items marked verify or unverified stay so. Fee rows checked against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it."
     },
     {
       "id": "task-approvedperson",
@@ -2732,13 +2734,13 @@ const KB = {
       "citation": "Insurance Act 1978, ss.8, 8B, 16, 26, 27",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
       "verification": "established",
-      "last_reviewed": "2026-09-22",
-      "review_due": "2027-01-01",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "title": "Approval of auditor / actuary / principal representative",
@@ -2766,7 +2768,7 @@ const KB = {
         "escalate": "Where the change follows a disagreement or resignation of the incumbent (particularly an auditor), the circumstances themselves may be notifiable — obtain professional advice before corresponding with the Authority.",
         "template": "[Entity / applicant letterhead]\n[Date]\nBermuda Monetary Authority\n[Confirm current form and submission channel]\n\nSubject: Appointment submission — [insurer / registration number] — [person / firm and role]\n\nDear Sir or Madam,\n\nOn behalf of [insurer], a [class] insurer, we submit particulars of [person / firm] for the role of [auditor / approved actuary / loss reserve specialist / principal representative].\n\nThe applicable provision is [section 16 / section 26 / section 8B / section 8, as appropriate]. [Confirm class applicability and whether approval, notification or another procedure applies.] The proposed effective date is [date, subject to any required approval].\n\nThe appointee's qualifications, experience and standing are [verified particulars]. [Address independence, conflicts, capacity and role-specific requirements where applicable.]\n\n[For a replacement, identify the incumbent, reasons, dates and separate notifications required. Do not imply that this letter satisfies an auditor's own reporting duties.]\n\n[Record the appointee's acceptance if confirmed. Include personal declaration/PCC evidence only where applicable.]\n\nWe request [approval of this specific appointment / acknowledgement of the relevant notification — retain the correct outcome] and confirmation of any further information required.\n\n[Record authority to submit actually obtained. List only documents actually enclosed, any outstanding items, the confirmed fee item and actual payment status.]\n\nYours faithfully,\n[Name / capacity / contact]"
       },
-      "editorial_updated": "2026-09-22",
+      "editorial_updated": "2026-12-08",
       "sources": [
         {
           "type": "bma-primary",
@@ -2777,7 +2779,7 @@ const KB = {
       ],
       "fee_year": 2026,
       "revision": "2.3.0",
-      "evidence_note": "Request-specific drafting review, 22 September 2026. See SOURCES.md for primary-source gateways and limitations. Forms, fees and submission channels require confirmation. No external legal sign-off."
+      "evidence_note": "Request-specific drafting review, 22 September 2026. See SOURCES.md for primary-source gateways and limitations. Forms, fees and submission channels require confirmation. No external legal sign-off. Re-verified 8 December 2026 against the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026 (byte-identical to the 9 October 2026 copy, SHA-256 5bab93e3; includes 2026:35), building on the 25 November 2026 first pass whose corrections (R-IA-01 to -05) were published in 2.11.3. Not re-checked: practice notes, letter templates and document lists; items marked verify or unverified stay so."
     },
     {
       "id": "conseq-escalation",
@@ -2815,14 +2817,15 @@ const KB = {
         "published": null
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "title": "Supervisory escalation in practice",
         "role": "escalation"
       },
-      "editorial_updated": "2026-10-09"
+      "editorial_updated": "2026-10-09",
+      "evidence_note": "Re-verified 8 December 2026: the $900,000, $100,000 and $600,000 civil penalties confirmed in the BMA notices of 24 August 2023 and 30 December 2024; the enforcement page listed no action after 30 June 2026. The Statement of Principles was not re-opened."
     },
     {
       "id": "conseq-late-filing",
@@ -2847,13 +2850,13 @@ const KB = {
       "citation": "Insurance Act 1978, ss.17, 18A",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
       "verification": "established",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-01",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "title": "Late or missed statutory filings",
@@ -2911,23 +2914,23 @@ const KB = {
         ],
         "practice": [
           {
-            "t": "Contact the supervisory team before the deadline passes, not after — a candid pre-deadline call with a realistic remediation date is treated very differently from silence.",
+            "t": "Contact the supervisory team before the deadline passes, not after, with a realistic remediation date.",
             "srcLabel": "Practitioner view — not a BMA source"
           },
           {
-            "t": "Notify the board immediately and minute the discussion; the board's awareness is expected in the extension application itself.",
+            "t": "Brief the board promptly and minute the discussion; consider whether the extension application should describe the board's oversight.",
             "srcLabel": "Practitioner view — not a BMA source"
           },
           {
-            "t": "Document the root cause (auditor capacity, data issues, control failure) and the fix — the BMA's response typically scales with the quality of the remediation plan.",
+            "t": "Document the root cause (auditor capacity, data issues, control failure) and the fix, so the remediation plan can be explained clearly.",
             "srcLabel": "Practitioner view — not a BMA source"
           }
         ]
       },
-      "editorial_updated": "2026-11-25",
+      "editorial_updated": "2026-12-08",
       "fee_year": 2026,
       "revision": "2.2.0",
-      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off. 2 November 2026 (owner-approved NAV-20261102-01, D2): a Class C/D/E-only row adds the asset and liability statement under s.17AA and s.18A(1)(c), (2), (5)(e), from the Insurance Act 1978 consolidation on bermudalaws.bm retrieved 9 October 2026 (s.18A amended by 2026 : 35 s. 3); the Official Gazette was not opened. 25 November 2026 (owner-approved R-IA-02): the breach-of-the-Act row now cites s.32(1)(b), checked against the Insurance Act 1978 consolidation on bermudalaws.bm retrieved 9 October 2026; not re-downloaded; no external legal sign-off."
+      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off. 2 November 2026 (owner-approved NAV-20261102-01, D2): a Class C/D/E-only row adds the asset and liability statement under s.17AA and s.18A(1)(c), (2), (5)(e), from the Insurance Act 1978 consolidation on bermudalaws.bm retrieved 9 October 2026 (s.18A amended by 2026 : 35 s. 3); the Official Gazette was not opened. 25 November 2026 (owner-approved R-IA-02): the breach-of-the-Act row now cites s.32(1)(b), checked against the Insurance Act 1978 consolidation on bermudalaws.bm retrieved 9 October 2026; not re-downloaded; no external legal sign-off. 8 December 2026 (owner-accepted NAV-20261130-02): three practitioner tips reworded so they no longer describe BMA behaviour or expectations as fact. Re-verified 8 December 2026 against the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026 (byte-identical to the 9 October 2026 copy, SHA-256 5bab93e3; includes 2026:35), building on the 25 November 2026 first pass whose corrections (R-IA-01 to -05) were published in 2.11.3. Not re-checked: practice notes, letter templates and document lists; items marked verify or unverified stay so."
     },
     {
       "id": "conseq-extension-cap",
@@ -2952,13 +2955,13 @@ const KB = {
       "citation": "Insurance Act 1978, s.17(4); 2026 BMA fee schedule item 2(c)",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
       "verification": "established",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-01",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-03-31",
       "legal_review": "pending",
       "data": {
         "title": "Filing-extension limit — the s.17(4) cap",
@@ -2996,10 +2999,10 @@ const KB = {
           }
         ]
       },
-      "editorial_updated": "2026-11-02",
+      "editorial_updated": "2026-12-08",
       "fee_year": 2026,
       "revision": "2.2.0",
-      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off. Wording softened on 9 October 2026 (owner-approved NAV-20261005-01): the entry now describes the s.17(4) text and no longer states a conclusion on the Authority's powers; s.17(4) was not re-opened for this edit. Revised on 2 November 2026 (owner-accepted NAV-20261102-03): the second practitioner tip and the third table row no longer describe how the BMA would use its powers; s.17(4) was not re-opened."
+      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off. Wording softened on 9 October 2026 (owner-approved NAV-20261005-01): the entry now describes the s.17(4) text and no longer states a conclusion on the Authority's powers; s.17(4) was not re-opened for this edit. Revised on 2 November 2026 (owner-accepted NAV-20261102-03): the second practitioner tip and the third table row no longer describe how the BMA would use its powers; s.17(4) was not re-opened. Re-verified 8 December 2026 against the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026 (byte-identical to the 9 October 2026 copy, SHA-256 5bab93e3; includes 2026:35), building on the 25 November 2026 first pass whose corrections (R-IA-01 to -05) were published in 2.11.3. Not re-checked: practice notes, letter templates and document lists; items marked verify or unverified stay so. Fee rows checked against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it."
     },
     {
       "id": "conseq-sba-unapproved",
@@ -3063,13 +3066,13 @@ const KB = {
       "citation": "Insurance Act 1978, s.31A",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
       "verification": "established",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "title": "Failure to maintain the minimum solvency margin",
@@ -3107,8 +3110,8 @@ const KB = {
           }
         ]
       },
-      "editorial_updated": "2026-11-25",
-      "evidence_note": "25 November 2026 (owner-approved R-IA-05): the sustained-breach row adds s.35 for the winding-up petition, checked against the Insurance Act 1978 consolidation on bermudalaws.bm retrieved 9 October 2026; not re-downloaded; no external legal sign-off."
+      "editorial_updated": "2026-12-08",
+      "evidence_note": "25 November 2026 (owner-approved R-IA-05): the sustained-breach row adds s.35 for the winding-up petition, checked against the Insurance Act 1978 consolidation on bermudalaws.bm retrieved 9 October 2026; not re-downloaded; no external legal sign-off. Re-verified 8 December 2026 against the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026 (byte-identical to the 9 October 2026 copy, SHA-256 5bab93e3; includes 2026:35), building on the 25 November 2026 first pass whose corrections (R-IA-01 to -05) were published in 2.11.3. Not re-checked: practice notes, letter templates and document lists; items marked verify or unverified stay so."
     },
     {
       "id": "conseq-ecr-breach",
@@ -3125,7 +3128,7 @@ const KB = {
       "citation": "Insurance Act 1978, s.31AA",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -3169,7 +3172,7 @@ const KB = {
           }
         ]
       },
-      "editorial_updated": "2026-09-21",
+      "editorial_updated": "2026-12-08",
       "revision": "2.2.0",
       "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off."
     },
@@ -3196,13 +3199,13 @@ const KB = {
       "citation": "Insurance Act 1978, ss.30D–30I",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
       "verification": "established",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-01",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-03-31",
       "legal_review": "pending",
       "data": {
         "title": "Unapproved change of shareholder controller",
@@ -3246,10 +3249,10 @@ const KB = {
           }
         ]
       },
-      "editorial_updated": "2026-11-25",
+      "editorial_updated": "2026-12-08",
       "fee_year": 2026,
       "revision": "2.2.0",
-      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off. 25 November 2026 (owner-approved R-IA-01): the intervention ground and share-restriction references and wording were corrected (s.32(1)(d); s.30I), checked against the Insurance Act 1978 consolidation on bermudalaws.bm retrieved 9 October 2026; not re-downloaded; no external legal sign-off."
+      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off. 25 November 2026 (owner-approved R-IA-01): the intervention ground and share-restriction references and wording were corrected (s.32(1)(d); s.30I), checked against the Insurance Act 1978 consolidation on bermudalaws.bm retrieved 9 October 2026; not re-downloaded; no external legal sign-off. Re-verified 8 December 2026 against the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026 (byte-identical to the 9 October 2026 copy, SHA-256 5bab93e3; includes 2026:35), building on the 25 November 2026 first pass whose corrections (R-IA-01 to -05) were published in 2.11.3. Not re-checked: practice notes, letter templates and document lists; items marked verify or unverified stay so. Fee rows checked against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it."
     },
     {
       "id": "conseq-principal-rep",
@@ -3274,7 +3277,7 @@ const KB = {
       "citation": "Insurance Act 1978, ss.8, 8A",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
@@ -3314,7 +3317,7 @@ const KB = {
           }
         ]
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-12-08"
     },
     {
       "id": "conseq-dividends",
@@ -3344,8 +3347,8 @@ const KB = {
         "published": "2026-01-07"
       },
       "verification": "established",
-      "last_reviewed": "2026-09-21",
-      "review_due": "2027-01-01",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-03-31",
       "legal_review": "pending",
       "data": {
         "title": "Dividend and capital-reduction breaches",
@@ -3424,7 +3427,7 @@ const KB = {
       "editorial_updated": "2026-09-21",
       "fee_year": 2026,
       "revision": "2.2.0",
-      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off."
+      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off. Re-verified 8 December 2026 against the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026 (byte-identical to the 9 October 2026 copy, SHA-256 5bab93e3; includes 2026:35), building on the 25 November 2026 first pass whose corrections (R-IA-01 to -05) were published in 2.11.3. Not re-checked: practice notes, letter templates and document lists; items marked verify or unverified stay so. Fee rows checked against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it."
     },
     {
       "id": "conseq-annual-fee",
@@ -3509,13 +3512,13 @@ const KB = {
       "citation": "Insurance Act 1978, s.30JEA; Cyber Risk Code of Conduct",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "title": "Failure to notify a material cyber event",
@@ -3540,14 +3543,14 @@ const KB = {
             "srcLabel": "Practitioner view — not a BMA source"
           },
           {
-            "t": "Where notice is also due to other authorities (e.g. PIPA privacy regulator, overseas supervisors), the Code's materiality test is automatically met — align the notification clocks.",
+            "t": "Where notice is also due to other authorities (e.g. the privacy regulator under PIPA or overseas supervisors), check whether that makes the event reportable under s.30JEA and the Cyber Code, and align the notification clocks.",
             "srcLabel": "Practitioner view — not a BMA source"
           }
         ]
       },
-      "editorial_updated": "2026-09-21",
+      "editorial_updated": "2026-12-08",
       "revision": "2.2.0",
-      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off."
+      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off. 8 December 2026 (owner-accepted NAV-20261130-02): the practitioner tip no longer treats notice to another authority as settling whether the event is reportable. Re-verified 8 December 2026 against the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026 (byte-identical to the 9 October 2026 copy, SHA-256 5bab93e3; includes 2026:35), building on the 25 November 2026 first pass whose corrections (R-IA-01 to -05) were published in 2.11.3. Cyber Code 72-hour notification wording confirmed in the Code dated 6 October 2020, still the version on bma.bm on 8 December 2026. Not re-checked: practice notes, letter templates and document lists; items marked verify or unverified stay so."
     },
     {
       "id": "conseq-unregistered",
@@ -3573,13 +3576,13 @@ const KB = {
       "citation": "Insurance Act 1978, ss.3(1), 9",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
       "verification": "established",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "title": "Unregistered business",
@@ -3607,7 +3610,8 @@ const KB = {
           }
         ]
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-12-08",
+      "evidence_note": "Re-verified 8 December 2026 against the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026 (byte-identical to the 9 October 2026 copy, SHA-256 5bab93e3; includes 2026:35), building on the 25 November 2026 first pass whose corrections (R-IA-01 to -05) were published in 2.11.3. Not re-checked: practice notes, letter templates and document lists; items marked verify or unverified stay so."
     },
     {
       "id": "conseq-false-info",
@@ -3633,13 +3637,13 @@ const KB = {
       "citation": "Insurance Act 1978, s.50 (Issue of false documents)",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
       "verification": "established",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "title": "False or misleading information",
@@ -3675,8 +3679,8 @@ const KB = {
           }
         ]
       },
-      "editorial_updated": "2026-11-25",
-      "evidence_note": "25 November 2026 (owner-approved R-IA-04): the cancellation row adds s.42(1)(b) for intermediaries, checked against the Insurance Act 1978 consolidation on bermudalaws.bm retrieved 9 October 2026; not re-downloaded; no external legal sign-off."
+      "editorial_updated": "2026-12-08",
+      "evidence_note": "25 November 2026 (owner-approved R-IA-04): the cancellation row adds s.42(1)(b) for intermediaries, checked against the Insurance Act 1978 consolidation on bermudalaws.bm retrieved 9 October 2026; not re-downloaded; no external legal sign-off. Re-verified 8 December 2026 against the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026 (byte-identical to the 9 October 2026 copy, SHA-256 5bab93e3; includes 2026:35), building on the 25 November 2026 first pass whose corrections (R-IA-01 to -05) were published in 2.11.3. Not re-checked: practice notes, letter templates and document lists; items marked verify or unverified stay so."
     },
     {
       "id": "conseq-sector-generic",
@@ -3699,8 +3703,8 @@ const KB = {
         "published": null
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "title": "Sector-specific enforcement considerations (framework level)",
@@ -3734,7 +3738,8 @@ const KB = {
           }
         ]
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-09-16",
+      "evidence_note": "Re-verified 8 December 2026 against the BMA enforcement page (no action after 30 June 2026). Framework-level only; no section-level detail added."
     },
     {
       "id": "summary-intermediary",
@@ -3751,14 +3756,15 @@ const KB = {
         "published": null
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "role": "summary",
         "label": "Insurance manager, broker, or agent"
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-09-16",
+      "evidence_note": "Re-verified 8 December 2026: intermediary registration under Insurance Act 1978 s.10, against the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026 (byte-identical to the 9 October 2026 copy)."
     },
     {
       "id": "fw-intermediary-act",
@@ -3879,15 +3885,16 @@ const KB = {
         "published": "2026-03-17"
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-03-31",
       "legal_review": "pending",
       "data": {
         "name": "Annual licence/business fee",
         "freq": "Annual",
         "months": null
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-09-16",
+      "evidence_note": "Re-verified 8 December 2026 against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it. No sector payment date is established here (unchanged)."
     },
     {
       "id": "filing-intermediary-return",
@@ -3973,14 +3980,15 @@ const KB = {
         "published": null
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "role": "summary",
         "label": "Digital asset business"
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-09-16",
+      "evidence_note": "Re-verified 8 December 2026: governing Act is the Digital Asset Business Act 2018, against the bermudalaws.bm consolidation retrieved 8 December 2026, which names the Bermuda Monetary Authority as the Authority."
     },
     {
       "id": "fw-daba-act",
@@ -4101,15 +4109,16 @@ const KB = {
         "published": "2026-03-17"
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-03-31",
       "legal_review": "pending",
       "data": {
         "name": "Annual licence/business fee",
         "freq": "Annual",
         "months": null
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-09-16",
+      "evidence_note": "Re-verified 8 December 2026 against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it. No sector payment date is established here (unchanged)."
     },
     {
       "id": "filing-daba-return",
@@ -4195,14 +4204,15 @@ const KB = {
         "published": null
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "role": "summary",
         "label": "Investment business"
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-09-16",
+      "evidence_note": "Re-verified 8 December 2026: governing Act is the Investment Business Act 2003, against the bermudalaws.bm consolidation retrieved 8 December 2026, which names the Bermuda Monetary Authority as the Authority. The 2022 amendments (2022:13, effective 27 July 2022) are shown in that consolidation."
     },
     {
       "id": "fw-investment-act",
@@ -4323,15 +4333,16 @@ const KB = {
         "published": "2026-03-17"
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-03-31",
       "legal_review": "pending",
       "data": {
         "name": "Annual licence/business fee",
         "freq": "Annual",
         "months": null
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-09-16",
+      "evidence_note": "Re-verified 8 December 2026 against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it. No sector payment date is established here (unchanged)."
     },
     {
       "id": "filing-investment-return",
@@ -4417,14 +4428,15 @@ const KB = {
         "published": null
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "role": "summary",
         "label": "Fund administrator"
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-09-16",
+      "evidence_note": "Re-verified 8 December 2026: governing Act is the Fund Administration Provider Business Act 2019, against the bermudalaws.bm consolidation retrieved 8 December 2026, which names the Bermuda Monetary Authority as the Authority."
     },
     {
       "id": "fw-fundadmin-act",
@@ -4545,15 +4557,16 @@ const KB = {
         "published": "2026-03-17"
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-03-31",
       "legal_review": "pending",
       "data": {
         "name": "Annual licence/business fee",
         "freq": "Annual",
         "months": null
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-09-16",
+      "evidence_note": "Re-verified 8 December 2026 against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it. No sector payment date is established here (unchanged)."
     },
     {
       "id": "filing-fundadmin-return",
@@ -4639,14 +4652,15 @@ const KB = {
         "published": null
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "role": "summary",
         "label": "Trust company"
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-09-16",
+      "evidence_note": "Re-verified 8 December 2026: governing Act is the Trusts (Regulation of Trust Business) Act 2001, against the bermudalaws.bm consolidation retrieved 8 December 2026, which names the Bermuda Monetary Authority as the Authority."
     },
     {
       "id": "fw-trust-act",
@@ -4767,15 +4781,16 @@ const KB = {
         "published": "2026-03-17"
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-03-31",
       "legal_review": "pending",
       "data": {
         "name": "Annual licence/business fee",
         "freq": "Annual",
         "months": null
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-09-16",
+      "evidence_note": "Re-verified 8 December 2026 against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it. No sector payment date is established here (unchanged)."
     },
     {
       "id": "filing-trust-return",
@@ -4861,14 +4876,15 @@ const KB = {
         "published": null
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "role": "summary",
         "label": "Bank / deposit company"
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-09-16",
+      "evidence_note": "Re-verified 8 December 2026: governing Act is the Banks and Deposit Companies Act 1999, against the bermudalaws.bm consolidation retrieved 8 December 2026, which names the Bermuda Monetary Authority as the Authority."
     },
     {
       "id": "fw-bank-act",
@@ -4989,15 +5005,16 @@ const KB = {
         "published": "2026-03-17"
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-03-31",
       "legal_review": "pending",
       "data": {
         "name": "Annual licence/business fee",
         "freq": "Annual",
         "months": null
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-09-16",
+      "evidence_note": "Re-verified 8 December 2026 against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it. No sector payment date is established here (unchanged)."
     },
     {
       "id": "filing-bank-return",
@@ -5083,14 +5100,15 @@ const KB = {
         "published": null
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "role": "summary",
         "label": "Money service business"
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-09-16",
+      "evidence_note": "Re-verified 8 December 2026: governing Act is the Money Service Business Act 2016, against the bermudalaws.bm consolidation retrieved 8 December 2026, which names the Bermuda Monetary Authority as the Authority."
     },
     {
       "id": "fw-msb-act",
@@ -5211,15 +5229,16 @@ const KB = {
         "published": "2026-03-17"
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-03-31",
       "legal_review": "pending",
       "data": {
         "name": "Annual licence/business fee",
         "freq": "Annual",
         "months": null
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-09-16",
+      "evidence_note": "Re-verified 8 December 2026 against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it. No sector payment date is established here (unchanged)."
     },
     {
       "id": "filing-msb-return",
@@ -5305,14 +5324,15 @@ const KB = {
         "published": null
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "role": "summary",
         "label": "Corporate service provider"
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-09-16",
+      "evidence_note": "Re-verified 8 December 2026: governing Act is the Corporate Service Provider Business Act 2012, against the bermudalaws.bm consolidation retrieved 8 December 2026, which names the Bermuda Monetary Authority as the Authority."
     },
     {
       "id": "fw-csp-act",
@@ -5433,15 +5453,16 @@ const KB = {
         "published": "2026-03-17"
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-02",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-03-31",
       "legal_review": "pending",
       "data": {
         "name": "Annual licence/business fee",
         "freq": "Annual",
         "months": null
       },
-      "editorial_updated": "2026-09-16"
+      "editorial_updated": "2026-09-16",
+      "evidence_note": "Re-verified 8 December 2026 against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it. No sector payment date is established here (unchanged)."
     },
     {
       "id": "filing-csp-return",
@@ -5570,23 +5591,23 @@ const KB = {
       "citation": "Insurance Act 1978, ss.17B, 18A",
       "source": {
         "type": "legislation",
-        "name": "Insurance Act 1978 (consolidated to Insurance Amendment (No. 2) Act 2025, effective 7 Jan 2026)",
+        "name": "Insurance Act 1978 (bermudalaws.bm consolidation retrieved 9 October 2026, including the Insurance Amendment Act 2026 (2026:35))",
         "url": "https://www.bermudalaws.bm/Laws/Consolidated%20Law/1978/Insurance%20Act%201978",
         "published": "2026-01-07"
       },
       "verification": "verify",
-      "last_reviewed": "2026-07-02",
-      "review_due": "2027-01-01",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-06-08",
       "legal_review": "pending",
       "data": {
         "name": "Intermediary statutory financial return",
         "freq": "Annual",
         "months": null
       },
-      "editorial_updated": "2026-09-21",
+      "editorial_updated": "2026-12-08",
       "fee_year": 2026,
       "revision": "2.2.0",
-      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off."
+      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off. Re-verified 8 December 2026 against the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026 (byte-identical to the 9 October 2026 copy, SHA-256 5bab93e3; includes 2026:35), building on the 25 November 2026 first pass whose corrections (R-IA-01 to -05) were published in 2.11.3."
     },
     {
       "id": "filing-opres-impact-tolerance",
@@ -5751,9 +5772,9 @@ const KB = {
       "last_reviewed": "2026-11-02",
       "review_due": "2027-03-16",
       "legal_review": "pending",
-      "editorial_updated": "2026-11-02",
+      "editorial_updated": "2026-12-08",
       "revision": "2.11.1",
-      "evidence_note": "As-tabled Bill inspected 25 September 2026 and its text re-read on 9 October 2026 from the House of Assembly PDF (clauses 2 to 4 and the explanatory memorandum match this entry). No enacted section 17AA was found in the consolidated Act during the 25 September check. Parliamentary stage, enactment and commencement are not established; verify through the House of Assembly order paper or Hansard and the Official Gazette before release or reliance. Existing asset-and-liability-statement rules (BR 123/2025, operative 1 January 2026) are addressed separately. No filing date is derived from this Bill. 27 October 2026 (owner-approved P6): Parliament's House and Senate bill lists show the Act passed on 25 and 28 September 2026; the PDF linked from the Senate list is byte-identical to the tabled text; Governor's assent on 1 October 2026 is reported by a secondary source and was not confirmed; the Official Gazette was not opened. review_due 13 November 2026 is tied to that Gazette check. No filing date is derived from this entry; the statement's filing duty comes from BR 123/2025 and s.17(4). Pre-publication check, 27 October 2026: assent notice GN0854/2026 (Government House, 1 October 2026) seen via the Bernews republication of official notices; gov.bm notice pages returned 404. 2 November 2026 (owner-approved NAV-20261102-01, D3; scheduled review): the Insurance Act 1978 consolidation on bermudalaws.bm, retrieved 9 October 2026 and re-read, shows s.17AA inserted by 2026 : 35 s. 2 and s.18A amended by 2026 : 35 s. 3, both effective 1 January 2026, in the same words as the Bill as tabled. The Official Gazette was still not opened. review_due moved to 16 March 2027, aligned with the filing entry."
+      "evidence_note": "As-tabled Bill inspected 25 September 2026 and its text re-read on 9 October 2026 from the House of Assembly PDF (clauses 2 to 4 and the explanatory memorandum match this entry). No enacted section 17AA was found in the consolidated Act during the 25 September check. Parliamentary stage, enactment and commencement are not established; verify through the House of Assembly order paper or Hansard and the Official Gazette before release or reliance. Existing asset-and-liability-statement rules (BR 123/2025, operative 1 January 2026) are addressed separately. No filing date is derived from this Bill. 27 October 2026 (owner-approved P6): Parliament's House and Senate bill lists show the Act passed on 25 and 28 September 2026; the PDF linked from the Senate list is byte-identical to the tabled text; Governor's assent on 1 October 2026 is reported by a secondary source and was not confirmed; the Official Gazette was not opened. The Gazette check is still outstanding; review_due was moved to 16 March 2027 on 2 November 2026 (NAV-20261102-01, D3). No filing date is derived from this entry; the statement's filing duty comes from BR 123/2025 and s.17(4). Pre-publication check, 27 October 2026: assent notice GN0854/2026 (Government House, 1 October 2026) seen via the Bernews republication of official notices; gov.bm notice pages returned 404. 2 November 2026 (owner-approved NAV-20261102-01, D3; scheduled review): the Insurance Act 1978 consolidation on bermudalaws.bm, retrieved 9 October 2026 and re-read, shows s.17AA inserted by 2026 : 35 s. 2 and s.18A amended by 2026 : 35 s. 3, both effective 1 January 2026, in the same words as the Bill as tabled. The Official Gazette was still not opened. review_due moved to 16 March 2027, aligned with the filing entry."
     },
     {
       "id": "rec-cp-resolution-2026",
@@ -5814,7 +5835,7 @@ const KB = {
         "csp"
       ],
       "topic": "framework",
-      "text": "Consultation paper (14 August 2026) on a proposed cross-sector Guidance Note on the responsible use of artificial intelligence by BMA-regulated entities, for which the comment period closed on 30 October 2026. The proposal says it creates no new statutory or regulatory obligations, no separate AI licensing and no routine pre-approval of AI systems; it explains how existing requirements may apply, and a specific requirement in another instrument prevails. This is a proposal, not law; no final guidance had been identified on 27 October 2026.",
+      "text": "Consultation paper (14 August 2026) on a proposed cross-sector Guidance Note on the responsible use of artificial intelligence by BMA-regulated entities, for which the comment period closed on 30 October 2026. The proposal says it creates no new statutory or regulatory obligations, no separate AI licensing and no routine pre-approval of AI systems; it explains how existing requirements may apply, and a specific requirement in another instrument prevails. This is a proposal, not law; no final guidance had been identified on 8 December 2026.",
       "citation": "BMA Consultation Paper — The Responsible Use of Artificial Intelligence in Financial Services in Bermuda, 14 August 2026, cover, Part A paras 44 and 49, Part B paras 1–4",
       "source": {
         "type": "bma-guidance",
@@ -5826,14 +5847,14 @@ const KB = {
       "data": {
         "role": "recent",
         "instrument": "Proposed Guidance Note on the responsible use of AI (consultation)",
-        "effective": "Comment period closed 30 October 2026 — proposal only; no final guidance identified as at 27 October 2026"
+        "effective": "Comment period closed 30 October 2026 — proposal only; no final guidance identified as at 8 December 2026"
       },
-      "last_reviewed": "2026-10-27",
-      "review_due": "2026-12-15",
+      "last_reviewed": "2026-12-08",
+      "review_due": "2027-03-15",
       "legal_review": "pending",
-      "editorial_updated": "2026-11-02",
-      "revision": "2.11.1",
-      "evidence_note": "Added 27 October 2026 on the owner's approval (option B). The consultation PDF was opened and text-extracted on 27 October 2026 (cover; Part A paras 44, 49; Part B paras 1-4). The badge was established (status and dates only) until 2 November 2026, when it moved to verify to match the other consultations and the text was updated for the closed comment period (owner-accepted NAV-20261102-04); the proposal itself is not in force. A full topic card is in owner review (Gate 2)."
+      "editorial_updated": "2026-12-08",
+      "revision": "2.12.0",
+      "evidence_note": "Added 27 October 2026 on the owner's approval (option B). The consultation PDF was opened and text-extracted on 27 October 2026 (cover; Part A paras 44, 49; Part B paras 1-4). The badge was established (status and dates only) until 2 November 2026, when it moved to verify to match the other consultations and the text was updated for the closed comment period (owner-accepted NAV-20261102-04); the proposal itself is not in force. 8 December 2026 (owner-approved re-date): bma.bm consultation, policy and guidance, notices and news listings, the Q3 2026 Regulatory Update (23 October 2026) and the 2026 Business Plan were checked; no final Guidance Note, revised draft or feedback statement was found. A topic deep-dive card on the proposal was added to the overview in 2.12.0."
     },
     {
       "id": "rec-cp-pspi-2026",
@@ -5862,6 +5883,67 @@ const KB = {
       "editorial_updated": "2026-09-21",
       "revision": "2.2.0",
       "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off."
+    },
+    {
+      "id": "rec-gn-sac-2026",
+      "entity_scope": [
+        "class1",
+        "class2",
+        "class3",
+        "class3a",
+        "class3b",
+        "class4"
+      ],
+      "topic": "framework",
+      "text": "The BMA has issued a Guidance Note under Insurance Act section 2B for general business insurers that maintain segregated accounts under the Segregated Accounts Companies Act 2000, or separate accounts under a private act. It takes effect on 1 January 2027 and applies to financial years commencing on or after that date. It sets the BMA's expectations on cell governance, stand-alone cell solvency, a Schedule of Segregated Accounts filed with the annual statutory filing, a Principal Representative attestation, notification of cell capital reductions and material changes, and collateral quality. It does not apply to long-term insurers; incorporated segregated account companies remain under the December 2020 guidance note, and the Special Purpose Insurer guidance prevails for SPIs. The BMA says it will consider applications of a transitional nature in the first year; that is not an automatic exemption. This is guidance, not a statute; it applies only if the insurer uses segregated or separate accounts.",
+      "citation": "BMA Guidance Note, General Business Insurers with Segregated Accounts and Separate Accounts (September 2026), paras 1-2, 9-10, 26, 31-35, 45, 58, 61 and Implementation",
+      "source": {
+        "type": "bma-guidance",
+        "name": "BMA Guidance Note — General Business Insurers with Segregated Accounts and Separate Accounts (September 2026)",
+        "url": "https://www.bma.bm/viewPDF/documents/2026-09-23-16-44-05-Guidance-Note---General-Business-Insurers-with-Segregated-Accounts-and-Separate-Accounts.pdf"
+      },
+      "verification": "verify",
+      "data": {
+        "role": "recent",
+        "instrument": "Guidance Note — General Business Insurers with Segregated Accounts and Separate Accounts (September 2026)",
+        "effective": "Effective 1 January 2027, for financial years commencing on or after that date"
+      },
+      "last_reviewed": "2026-11-25",
+      "review_due": "2027-03-31",
+      "legal_review": "pending",
+      "editorial_updated": "2026-11-25",
+      "revision": "2.12.0",
+      "evidence_note": "Added 25 November 2026 on the owner's approval (CI-2026-0001, wording G1). The BMA PDF was supplied by the owner from bma.bm and text-extracted on 25 November 2026 (paras 1-2, 9-10, 26, 31-35, 45, 58, 61, Implementation); copy and SHA-256 kept privately. The source URL was supplied by the owner on 25 November 2026. Scope is limited to Classes 1, 2, 3, 3A, 3B and 4: whether the note reaches Collateralized Insurers or Class IIGB is not established. No date is computed."
+    },
+    {
+      "id": "rec-gn-tokenisation-2026",
+      "entity_scope": [
+        "daba",
+        "investment",
+        "fundadmin",
+        "bank"
+      ],
+      "topic": "framework",
+      "text": "The BMA issued a Guidance Note on 13 November 2026 explaining how existing requirements apply to the tokenisation of real-world assets (digital twins and native tokens). It creates no new statutory or regulatory obligations and no separate licensing or approval regime; a specific requirement in an Act, rule or code prevails. Stablecoins, tokenised deposits and central bank digital currencies are outside its scope.",
+      "citation": "BMA Guidance Note for Entities Engaged with Tokenisation Activities (13 November 2026), paras 4, 6, 8 and 10",
+      "source": {
+        "type": "bma-guidance",
+        "name": "BMA Guidance Note — For Entities Engaged with Tokenisation Activities (13 November 2026)",
+        "url": "https://www.bma.bm/viewPDF/documents/2026-11-17-09-38-42-Guidance-Note-Guidance-for-Entities-Engaged-with-Tokenisation-Activities.pdf",
+        "published": "2026-11-13"
+      },
+      "verification": "verify",
+      "data": {
+        "role": "recent",
+        "instrument": "Guidance Note for Entities Engaged with Tokenisation Activities (13 November 2026)",
+        "effective": "Dated 13 November 2026; no effective date stated"
+      },
+      "last_reviewed": "2026-11-25",
+      "review_due": "2027-05-13",
+      "legal_review": "pending",
+      "editorial_updated": "2026-11-25",
+      "revision": "2.12.0",
+      "evidence_note": "Added 25 November 2026 on the owner's approval (CI-2026-0003, wording G2). The BMA PDF was supplied by the owner from bma.bm and text-extracted on 25 November 2026 (paras 4, 6, 8, 10); copy and SHA-256 kept privately. The source URL was supplied by the owner on 25 November 2026. No date is computed."
     }
   ],
   "class_profile_sources": {
@@ -5966,6 +6048,10 @@ const KB = {
     ,"fsb_tprm_2023": {"title":"Enhancing Third-Party Risk Management and Oversight: a toolkit for financial institutions and financial authorities","publisher":"Financial Stability Board","published":"4 December 2023","url":"https://www.fsb.org/uploads/P041223-1.pdf","retrieved":"2026-09-27","tier":3,"kind":"standard","access":"open"}
     ,"bcbs_opres_2021": {"title":"Principles for operational resilience","publisher":"Basel Committee on Banking Supervision","published":"31 March 2021","url":"https://www.bis.org/bcbs/publ/d516.htm","retrieved":"2026-09-27","tier":3,"kind":"standard","access":"open"}
     ,"pra_ss121": {"title":"SS1/21 Operational resilience: impact tolerances for important business services","publisher":"Prudential Regulation Authority (Bank of England)","published":"March 2022 (updating March 2021)","url":"https://www.bankofengland.co.uk/-/media/boe/files/prudential-regulation/supervisory-statement/2021/ss121-march-22.pdf","retrieved":"2026-09-27","tier":3,"kind":"standard","access":"open"}
+    ,"bma_ai_cp_2026": {"title":"Consultation Paper: Guidance Note on the Responsible Use of Artificial Intelligence in Bermuda's Financial Services Sector (proposal)","publisher":"Bermuda Monetary Authority","published":"14 August 2026; comments closed 30 October 2026","url":"https://cdn.bma.bm/documents/2026-08-14-13-36-19-Consultation-Paper---Guidance-Note-on-the-Responsible-Use-of-Artificial-Intelligence-in-Bermudas-Financial-Services-Sector.pdf","retrieved":"2026-10-27","tier":2,"kind":"official","access":"open"}
+    ,"bma_ai_letter_2026": {"title":"Stakeholder Letter: Discussion Paper on the Responsible Use of Artificial Intelligence in Bermuda's Financial Services Sector","publisher":"Bermuda Monetary Authority","published":"9 February 2026","url":"https://cdn.bma.bm/documents/2026-02-09-15-29-06-Stakeholder-Letter---Discussion-Paper-on-the-Responsible-Use-of-Artificial-Intelligence-in-Bermudas-Financial-Services-Sector.pdf","retrieved":"2026-10-27","tier":2,"kind":"official","access":"open"}
+    ,"pipa_2016": {"title":"Personal Information Protection Act 2016 (consolidated)","publisher":"Bermuda Laws","published":"Official consolidation (annotations include BR 100/2025)","url":"https://www.bermudalaws.bm/Laws/Consolidated%20Law/2016/Personal%20Information%20Protection%20Act%202016","retrieved":"2026-10-27","tier":1,"kind":"law","access":"open"}
+    ,"pipa_commencement_2024": {"title":"Personal Information Protection Act 2016 Commencement Day Notice 2024 (BR 115/2024)","publisher":"Bermuda Laws","published":"Made 30 September 2024","url":"https://bermudalaws.bm/Document/%7Bfdb7c976-5ab1-42b3-8d74-7f9e8ae25c5e%7D","retrieved":"2026-10-27","tier":1,"kind":"law","access":"open"}
   },
   "class_profiles": {
     "collateralized": {
@@ -6625,6 +6711,586 @@ const KB = {
           {"id":"pcc-i01","stage":"I","text":"Start early: the BMA encourages preparation to avoid delays.","basis":"expectation","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, Implementation","owner":"compliance"},
           {"id":"pcc-x01","stage":"X","text":"Your own fit-and-proper checks are separate from BMA vetting (insurer example: the self-assessment team).","basis":"requirement","sources":["bma_icc_2022"],"pin":"Insurance Code of Conduct para 76","owner":"compliance","applies":{"entityTypes":["insurer"]}}
         ]}}
+    ,"ai_responsible_use": {
+        "title": "Responsible use of AI (BMA proposal)",
+        "scope": {
+          "insurerClasses": [
+            "class3a",
+            "class3b",
+            "class4",
+            "classC",
+            "classD",
+            "classE",
+            "class1",
+            "class2",
+            "class3",
+            "classA",
+            "classB",
+            "spi",
+            "collateralized",
+            "iigb"
+          ],
+          "entityTypes": [
+            "intermediary",
+            "bank",
+            "investment",
+            "fundadmin",
+            "trust",
+            "msb",
+            "csp",
+            "daba"
+          ],
+          "dabaClasses": [
+            "classF",
+            "classM",
+            "classT"
+          ]
+        },
+        "labels": {
+          "routes": "What the proposal covers",
+          "routesIntro": "Background on the main themes of the BMA's proposed Guidance Note, paraphrased and pinned. These are proposals, not requirements, and they do not determine whether a particular use of AI is acceptable.",
+          "differs": "How it differs from rules already in force",
+          "applies": "Who is in scope"
+        },
+        "glance": [
+          {
+            "text": "The BMA has consulted on a cross-sector Guidance Note on the responsible use of AI by the entities it regulates. Comments were due by 30 October 2026; no final note had been identified on 8 December 2026.",
+            "sources": [
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Cover; Part A paras 6, 49 (bma.bm checked 8 Dec 2026)"
+          },
+          {
+            "text": "The proposed note says it creates no new statutory or regulatory obligations, no separate AI licensing and no routine pre-approval of AI systems; where another instrument sets a specific requirement, that requirement prevails.",
+            "sources": [
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Part B paras 2–3; Part A para 44"
+          },
+          {
+            "text": "The proposed note states that using AI does not alter the applicability of existing legal and regulatory obligations, and that compliance should be assessed on an ongoing basis as use cases evolve.",
+            "sources": [
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Part B para 29"
+          }
+        ],
+        "history": [
+          {
+            "text": "2022: the BMA surveyed AI and machine learning use in the insurance sector. Its results describe that survey group at the time, not the current market.",
+            "sources": [
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Part A para 34"
+          },
+          {
+            "text": "July 2025: the BMA issued a discussion paper on responsible AI use across financial services.",
+            "sources": [
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Part A para 4"
+          },
+          {
+            "text": "9 February 2026: a stakeholder letter reported the feedback; it was not intended to introduce new requirements.",
+            "sources": [
+              "bma_ai_cp_2026",
+              "bma_ai_letter_2026"
+            ],
+            "pin": "CP Part A para 8; letter, introduction"
+          },
+          {
+            "text": "14 August 2026: the consultation paper with the proposed Guidance Note.",
+            "sources": [
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Cover"
+          }
+        ],
+        "subcategories": [
+          {
+            "id": "approach",
+            "label": "Approach",
+            "claims": [
+              {
+                "text": "The proposal assesses risk by the use case and its impact, not by the technology label.",
+                "sources": [
+                  "bma_ai_cp_2026"
+                ],
+                "pin": "Part A para 11; Part B paras 9, 14"
+              },
+              {
+                "text": "Governance, inventory and controls are meant to be proportionate to materiality; lower-risk productivity tools may be recorded at a category level.",
+                "sources": [
+                  "bma_ai_cp_2026"
+                ],
+                "pin": "Part B paras 11–13, 26, 33"
+              },
+              {
+                "text": "It notes that a low-materiality use case can still be higher risk, for example an agent doing an administrative task with broad access to sensitive data or systems.",
+                "sources": [
+                  "bma_ai_cp_2026"
+                ],
+                "pin": "Part B para 38"
+              }
+            ]
+          },
+          {
+            "id": "coverage",
+            "label": "Types of AI covered",
+            "claims": [
+              {
+                "text": "It covers traditional AI and machine learning, generative AI and agentic AI, whether built in-house or embedded in a vendor or group product. Simpler rules-based or deterministic systems will not ordinarily be treated as AI, though similar governance may suit a complex quantitative method with comparable risk.",
+                "sources": [
+                  "bma_ai_cp_2026"
+                ],
+                "pin": "Part B paras 7–8"
+              }
+            ]
+          },
+          {
+            "id": "genai",
+            "label": "Generative AI",
+            "claims": [
+              {
+                "text": "Generative AI risks named include inaccurate or misleading output, data leakage, prompt injection and over-reliance.",
+                "sources": [
+                  "bma_ai_cp_2026"
+                ],
+                "pin": "Part B paras 68–69"
+              }
+            ]
+          },
+          {
+            "id": "agentic",
+            "label": "Agentic AI (AI agents)",
+            "claims": [
+              {
+                "text": "For agentic AI, the proposal asks whether a lower-risk process would achieve the outcome. Where agents are used, it suggests proportionate limits on autonomy, tools, data access and permissions, constrained environments, and testing before scaling.",
+                "sources": [
+                  "bma_ai_cp_2026"
+                ],
+                "pin": "Part B para 73"
+              },
+              {
+                "text": "The proposal says that, for higher-impact actions, controls over what an agent can do should not rely solely on prompts or model instructions.",
+                "sources": [
+                  "bma_ai_cp_2026"
+                ],
+                "pin": "Part B para 74"
+              },
+              {
+                "text": "For material or higher-risk agentic use cases, it suggests considering records of actions, tool calls, approvals, exceptions and outcomes.",
+                "sources": [
+                  "bma_ai_cp_2026"
+                ],
+                "pin": "Part B para 75"
+              }
+            ]
+          }
+        ],
+        "distinctions": [
+          {
+            "text": "Insurers: every registered person must comply with BMA codes in the conduct of its business, including when the activity uses AI.",
+            "sources": [
+              "act"
+            ],
+            "pin": "IA s.2BA(3)"
+          },
+          {
+            "text": "Insurers: outsourcing all or substantially all of the actuarial, risk management, compliance or internal audit functions, all or a material part of underwriting, or an officer role is a material change, and no material change may be made until the s.30JB(4) requirements are met. Whether a vendor or group AI arrangement falls within these paragraphs depends on its facts.",
+            "sources": [
+              "act"
+            ],
+            "pin": "IA ss.30JA(1)(f), (g), (k); 30JB(1)"
+          },
+          {
+            "text": "Insurers: a cyber reporting event must be notified to the BMA forthwith, with written particulars within 14 days. The Cyber Code's separate 72-hour standard is shown in the Navigator's cyber entries. Whether an AI-related incident is a cyber reporting event depends on the statutory definition.",
+            "sources": [
+              "act"
+            ],
+            "pin": "IA s.30JEA(1)–(2)"
+          },
+          {
+            "text": "All sectors: where AI uses personal information, the Personal Information Protection Act 2016 applies as a separate framework from BMA supervision. Sections 3 to 25, 30 to 34 and 37 to 50 came into operation on 1 January 2025. PIPA has its own exclusions (s.4).",
+            "sources": [
+              "pipa_2016",
+              "pipa_commencement_2024"
+            ],
+            "pin": "PIPA ss.3–15, s.4; BR 115/2024 para 2"
+          },
+          {
+            "text": "PIPA: a security breach likely to adversely affect an individual must be notified to the Privacy Commissioner, and then to affected individuals, without undue delay. This is separate from any BMA notification.",
+            "sources": [
+              "pipa_2016"
+            ],
+            "pin": "PIPA s.14(1)"
+          },
+          {
+            "text": "PIPA: an organisation that transfers personal information to an overseas third party stays responsible for it and must assess the protection provided before the transfer.",
+            "sources": [
+              "pipa_2016"
+            ],
+            "pin": "PIPA s.15(1)–(2)"
+          },
+          {
+            "text": "The Operational Resilience and Outsourcing Code has its own scope and future adherence dates (see that topic card); the AI proposal does not change them.",
+            "sources": [
+              "bma_opres_code_2025",
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Code XVI; CP Part B section 17"
+          },
+          {
+            "text": "The proposal's Annex B maps AI risk themes to existing Bermuda regulatory frameworks.",
+            "sources": [
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Annex B"
+          }
+        ],
+        "qualification": [],
+        "terms": [
+          {
+            "term": "Generative AI",
+            "usage": "regulatory",
+            "text": "AI that creates new content, often in response to prompts (explanatory description in the proposal, not a legal definition).",
+            "sources": [
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Annex A introduction"
+          },
+          {
+            "term": "Agentic AI",
+            "usage": "regulatory",
+            "text": "A system that can plan or sequence multi-step tasks, use tools or systems, retain context and act with varying autonomy (explanatory, not a legal definition).",
+            "sources": [
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Annex A (confirmed 8 Dec 2026)"
+          },
+          {
+            "term": "AI use case",
+            "usage": "regulatory",
+            "text": "The specific business activity an AI system supports; the proposal assesses risk at this level.",
+            "sources": [
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Part B para 9"
+          },
+          {
+            "term": "Materiality",
+            "usage": "regulatory",
+            "text": "In the proposal, the importance of a use case to the entity's viability, critical operations, important business services and ability to meet its obligations; it can change as a use case scales.",
+            "sources": [
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Part B paras 13, 38"
+          }
+        ],
+        "misconceptions": [
+          {
+            "text": "\"You need BMA approval to use AI.\" The BMA does not propose a general notification or approval requirement; existing notification and approval routes still apply where triggered.",
+            "sources": [
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Part A para 44"
+          },
+          {
+            "text": "\"It is only a draft, so nothing applies yet.\" Existing laws and codes already apply to AI-supported activities.",
+            "sources": [
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Part B paras 3, 29"
+          },
+          {
+            "text": "\"The risk depends on the type of AI.\" The proposal looks at the use case and its impact.",
+            "sources": [
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Part A para 11; Part B para 14"
+          },
+          {
+            "text": "\"Every AI error is a reportable cyber event.\" Whether an incident must be reported depends on the statutory definition for insurers (s.30JEA) and, for personal information, PIPA's breach test (s.14).",
+            "sources": [
+              "act",
+              "pipa_2016"
+            ],
+            "pin": "IA s.30JEA; PIPA s.14"
+          },
+          {
+            "text": "\"Human oversight means a person must check every AI output.\" The proposal says oversight should be proportionate and does not require review of every output.",
+            "sources": [
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Part B para 61"
+          }
+        ],
+        "limits": [
+          {
+            "text": "Final guidance, and any effective date, are not established; no date is calculated here.",
+            "sources": [
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Cover; bma.bm checked 8 Dec 2026",
+            "status": "not-established"
+          },
+          {
+            "text": "Sector duties outside insurance, AML/ATF obligations and model-approval interactions are not mapped here.",
+            "sources": [
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Part B para 21"
+          },
+          {
+            "text": "Licence conditions, directions and private supervisory communications for a given entity are unknown to this tool.",
+            "sources": [
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Part B para 22"
+          },
+          {
+            "text": "PIPA is administered by the Privacy Commissioner, not the BMA; this card summarises only ss.3–15.",
+            "sources": [
+              "pipa_2016"
+            ],
+            "pin": "PIPA ss.3–15"
+          }
+        ],
+        "horizon": [
+          {
+            "text": "30 October 2026: consultation comments were due. Next: the final Guidance Note, if issued; no date is assumed. A final note or revised draft would trigger a review of this card.",
+            "sources": [
+              "bma_ai_cp_2026"
+            ],
+            "pin": "Part A para 49",
+            "status": "not-established"
+          }
+        ],
+        "developments": [
+          "rec-cp-ai-2026"
+        ],
+        "meta": {
+          "researched_on": "2026-12-08",
+          "review_due": "2027-03-15",
+          "approval": "owner-editorial"
+        },
+        "checklist": {
+          "version": "1.0",
+          "intro": "A study aid on the BMA's AI proposal and the rules already in force. Mark each item with your own study status and, if you wish, a short note. Items marked as future items come from the proposal, which is not final; show them with the Future items filter. If you are reviewing your own organisation, you could note each item as already addressed, enhancement proposed, not relevant or needs evidence in the note field or your own records; this checklist does not record a compliance status. It is not a compliance assessment.",
+          "stages": [
+            {
+              "id": "A",
+              "label": "Scope and inventory",
+              "order": 1
+            },
+            {
+              "id": "B",
+              "label": "Existing obligations",
+              "order": 2
+            },
+            {
+              "id": "C",
+              "label": "Proposed note: gap review",
+              "order": 3
+            },
+            {
+              "id": "D",
+              "label": "Evidence and records",
+              "order": 4
+            }
+          ],
+          "items": [
+            {
+              "id": "ai-a01",
+              "stage": "A",
+              "text": "List each AI use case by the activity it supports, not by tool name.",
+              "basis": "expectation",
+              "horizon": true,
+              "sources": [
+                "bma_ai_cp_2026"
+              ],
+              "pin": "Part B paras 9, 30",
+              "owner": "risk"
+            },
+            {
+              "id": "ai-a02",
+              "stage": "A",
+              "text": "Note the entity and licence, the data used, any outside or group provider, and who decides on the output.",
+              "basis": "good-practice",
+              "sources": [
+                "bma_ai_cp_2026"
+              ],
+              "pin": "Part B para 32 (related)",
+              "owner": "risk"
+            },
+            {
+              "id": "ai-a03",
+              "stage": "A",
+              "text": "Record lower-risk productivity tools at a category level, if proportionate.",
+              "basis": "expectation",
+              "horizon": true,
+              "sources": [
+                "bma_ai_cp_2026"
+              ],
+              "pin": "Part B para 33",
+              "owner": "IT"
+            },
+            {
+              "id": "ai-b01",
+              "stage": "B",
+              "text": "Insurers: identify the BMA codes that apply to each use case.",
+              "basis": "requirement",
+              "sources": [
+                "act"
+              ],
+              "pin": "IA s.2BA(3)",
+              "owner": "compliance",
+              "applies": {
+                "entityTypes": [
+                  "insurer"
+                ]
+              }
+            },
+            {
+              "id": "ai-b02",
+              "stage": "B",
+              "text": "Insurers: check whether an arrangement outsources a function listed as a material change.",
+              "basis": "requirement",
+              "sources": [
+                "act"
+              ],
+              "pin": "IA ss.30JA(1)(f), (g), (k); 30JB",
+              "owner": "outsourcing owner",
+              "applies": {
+                "entityTypes": [
+                  "insurer"
+                ]
+              }
+            },
+            {
+              "id": "ai-b03",
+              "stage": "B",
+              "text": "Insurers: set how an AI-related incident is tested against the cyber reporting event definition.",
+              "basis": "requirement",
+              "sources": [
+                "act"
+              ],
+              "pin": "IA s.30JEA",
+              "owner": "IT",
+              "applies": {
+                "entityTypes": [
+                  "insurer"
+                ]
+              }
+            },
+            {
+              "id": "ai-b04",
+              "stage": "B",
+              "text": "Where personal information is used: check PIPA conditions for use, privacy notice, purpose and proportionality.",
+              "basis": "requirement",
+              "sources": [
+                "pipa_2016"
+              ],
+              "pin": "PIPA ss.6, 9, 10, 11",
+              "owner": "legal"
+            },
+            {
+              "id": "ai-b05",
+              "stage": "B",
+              "text": "Where personal information goes overseas: assess the recipient's protection before transfer.",
+              "basis": "requirement",
+              "sources": [
+                "pipa_2016"
+              ],
+              "pin": "PIPA s.15",
+              "owner": "legal"
+            },
+            {
+              "id": "ai-c01",
+              "stage": "C",
+              "text": "Compare board oversight and AI boundaries with the proposal.",
+              "basis": "expectation",
+              "horizon": true,
+              "sources": [
+                "bma_ai_cp_2026"
+              ],
+              "pin": "Part B paras 20–25",
+              "owner": "board"
+            },
+            {
+              "id": "ai-c02",
+              "stage": "C",
+              "text": "Compare validation, testing and change management with the proposal.",
+              "basis": "expectation",
+              "horizon": true,
+              "sources": [
+                "bma_ai_cp_2026"
+              ],
+              "pin": "Part B sections 10–11 (paras 49–56)",
+              "owner": "risk"
+            },
+            {
+              "id": "ai-c03",
+              "stage": "C",
+              "text": "Review generative AI controls (output review, data-input limits) against the proposal.",
+              "basis": "expectation",
+              "horizon": true,
+              "sources": [
+                "bma_ai_cp_2026"
+              ],
+              "pin": "Part B paras 68–71",
+              "owner": "IT"
+            },
+            {
+              "id": "ai-c04",
+              "stage": "C",
+              "text": "Review agentic AI permissions and limits against the proposal.",
+              "basis": "expectation",
+              "horizon": true,
+              "sources": [
+                "bma_ai_cp_2026"
+              ],
+              "pin": "Part B paras 72–76",
+              "owner": "IT"
+            },
+            {
+              "id": "ai-c05",
+              "stage": "C",
+              "text": "For each agent, list the tools, systems and data it can reach, its permissions, and where a person must approve.",
+              "basis": "expectation",
+              "horizon": true,
+              "sources": [
+                "bma_ai_cp_2026"
+              ],
+              "pin": "Part B paras 34, 74",
+              "owner": "IT"
+            },
+            {
+              "id": "ai-c06",
+              "stage": "C",
+              "text": "Note how an agent's actions would be logged, limited or stopped if something goes wrong.",
+              "basis": "expectation",
+              "horizon": true,
+              "sources": [
+                "bma_ai_cp_2026"
+              ],
+              "pin": "Part B paras 34, 75, 84",
+              "owner": "risk"
+            },
+            {
+              "id": "ai-d01",
+              "stage": "D",
+              "text": "Keep a short decision record per material use case: owner, obligations, tests, approval and review trigger.",
+              "basis": "good-practice",
+              "sources": [
+                "bma_ai_cp_2026"
+              ],
+              "pin": "Part B section 22 (related)",
+              "owner": "compliance"
+            }
+          ]
+        }
+      }
   },
   "class_profile_comparison": {
     "classes":["spi","collateralized"],
@@ -6648,5 +7314,5 @@ const KB = {
     ]
   },
   "schema_version": 2,
-  "release_date": "2026-11-25"
+  "release_date": "2026-12-08"
 };
