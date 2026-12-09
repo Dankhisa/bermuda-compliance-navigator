@@ -452,12 +452,12 @@
 
 <footer>
   <div class="fwrap">
-    <p><b>Created by Daniel Khisa.</b> <a href="https://dankhisa.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Daniel Khisa — portfolio</a> · <a href="https://www.bma.bm" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Bermuda Monetary Authority website (external; this tool is not affiliated with the BMA)</a> · Educational portfolio project · Updated <time id="kbUpdated" datetime="2026-11-25">25 November 2026</time>. Original KB research: 2 July 2026; individual entries carry their own review dates.</p>
+    <p><b>Created by Daniel Khisa.</b> <a href="https://dankhisa.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Daniel Khisa — portfolio</a> · <a href="https://www.bma.bm" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Bermuda Monetary Authority website (external; this tool is not affiliated with the BMA)</a> · Educational portfolio project · Updated <time id="kbUpdated" datetime="2026-12-08">8 December 2026</time>. Original KB research: 2 July 2026; individual entries carry their own review dates.</p>
     <b>Disclaimer.</b> This tool provides general information only, generated from a static knowledge base as at the date shown on each report. It is not legal, regulatory, actuarial, tax, or other professional advice, and it does not create an adviser–client relationship. Regulatory requirements, fees, forms, and deadlines change. Before acting or filing, verify every obligation against the current consolidated Bermuda legislation, the Bermuda Monetary Authority's Rules, Codes of Conduct, and Guidance Notes (<b>bma.bm</b>), and obtain professional advice appropriate to your circumstances. Where an item is marked "Verify" or "Unverified", confirmation against primary sources is required.
   </div>
 </footer>
 
-<script src="kb.js?v=2.11.3"></script>
+<script src="kb.js?v=2.12.0"></script>
 <script>
 (function(){const el=document.getElementById("kbUpdated");if(el&&typeof KB!=="undefined"&&/^\d{4}-\d{2}-\d{2}$/.test(KB.release_date||"")){el.setAttribute("datetime",KB.release_date);el.textContent=new Date(KB.release_date+"T00:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});}})();
 /* =========================================================================
@@ -721,8 +721,17 @@ function pccStatus(inputs=state){
  if(fact('amlRfi',inputs)==='yes'&&fact('keyVetting',inputs)==='yes'&&fact('completeBefore',inputs)==='no')return 'Applicable on the selected facts: include Police Clearance Certificate documentation under the BMA notice from 1 October 2026. Confirm certificate age, residence-country coverage and any approved substitute.';
  return 'Conditional: confirm AML/ATF-RFI status, Key Person vetting and whether the application was received in full before 1 October 2026 before treating the PCC requirement as applicable.';
 }
+// FEE-YEAR-2027 (owner decision, 25 November 2026): until the BMA publishes 2027 fees, 2027 submissions show the 2026 schedule, labelled as such.
+const FEE_SCHEDULE_YEAR=2026,FEE_CARRIED_YEAR=2027;
+function feeYearStatus(year){year=Number(year);return year===FEE_SCHEDULE_YEAR?'current':year===FEE_CARRIED_YEAR?'carried':'unsupported';}
+const FEE_CARRIED_NOTE='2026 FEES — the BMA had not published its 2027 fees when this release was prepared; amounts are from the 2026 schedule. Confirm the current fee with the BMA before paying.';
 function extensionFee(inputs=state){
- if(appDate(inputs).slice(0,4)!=='2026')return {t:'No fee determined: this release supports the 2026 fee schedule only. Confirm the schedule for the submission year.',ver:'unverified'};
+ const fy=feeYearStatus(appDate(inputs).slice(0,4));
+ if(fy==='unsupported')return {t:'No fee determined: this release supports the 2026 fee schedule only (shown for 2027 until 2027 fees are published). Confirm the schedule for the submission year.',ver:'unverified'};
+ const r=extensionFeeFor2026(inputs);
+ return fy==='carried'&&/\$/.test(r.t)?{t:FEE_CARRIED_NOTE+' '+r.t,ver:'verify'}:r;
+}
+function extensionFeeFor2026(inputs){
  const type=fact('filingType',inputs),cls=inputs.entityClass;
  if(type==='statutory'){
   const amount=['class3b','class4','classE'].includes(cls)?2500:['class3a','classC','classD','iigb'].includes(cls)?1500:750;
@@ -752,7 +761,9 @@ function presentationEntry(entry){
  }
  if(['task-controller','conseq-controller'].includes(e.id))e.text+=' '+controllerContext();
  if(e.data.rows)e.data.rows=e.data.rows.filter(r=>!r.scope||r.scope.includes(state.entityClass));
- if(e.fee_year&&appDate().slice(0,4)!==String(e.fee_year)){
+ if(e.fee_year===FEE_SCHEDULE_YEAR&&feeYearStatus(appDate().slice(0,4))==='carried'){
+  e.text=FEE_CARRIED_NOTE+' Statutory penalties have a separate legislative basis and also require confirmation. '+e.text;e.verification='verify';
+ }else if(e.fee_year&&appDate().slice(0,4)!==String(e.fee_year)){
   e.text='FEE YEAR NOT SUPPORTED — fee references below use the '+e.fee_year+' schedule, not a current quote. Statutory penalties have a separate legislative basis and also require confirmation. '+e.text;e.verification='verify';
   if(e.data.fee)e.data.fee={t:'Current fee not established for this submission year. Verify the applicable schedule.',ver:'unverified'};
  }
@@ -760,7 +771,7 @@ function presentationEntry(entry){
 }
 function contextCard(){
  const unknown=relevantFacts().filter(k=>fact(k)==='unknown').map(k=>FACT_LABELS[k]);
- return `<div class="card"><h3>Report scope &amp; assumptions</h3><p>${state.entityType==='insurer'?'Selected single insurer class; entity exemptions and directions must be checked. IILT, other innovative classes, groups and dual registrations are unsupported profiles.':'Framework-level sector coverage. Insurer application workflows and sector-specific fees are unavailable.'}</p><p>${unknown.length?'Unconfirmed: '+esc(unknown.join(', '))+'. Conditional entries are not confirmed obligations.':'Selected conditions are self-reported; verify them before acting.'}</p><p>Year-end estimates are limited to supported 2025–2026 reporting periods. Fee references support 2026 only. Event-driven and unresolved deadlines are omitted from calendar exports. Consultations are proposals. Bermuda corporate income tax (Corporate Income Tax Act 2023, administered by CITA) returns and instalment payments are not covered; confirm group scope and dates with CITA guidance and your tax advisers.</p><p><a href="VERIFICATION.md" target="_blank" rel="noopener noreferrer">Verification record and coverage limits</a></p></div>`;
+ return `<div class="card"><h3>Report scope &amp; assumptions</h3><p>${state.entityType==='insurer'?'Selected single insurer class; entity exemptions and directions must be checked. IILT, other innovative classes, groups and dual registrations are unsupported profiles.':'Framework-level sector coverage. Insurer application workflows and sector-specific fees are unavailable.'}</p><p>${unknown.length?'Unconfirmed: '+esc(unknown.join(', '))+'. Conditional entries are not confirmed obligations.':'Selected conditions are self-reported; verify them before acting.'}</p><p>Year-end estimates are limited to supported 2025–2026 reporting periods. Fee references use the 2026 schedule; for 2027 they are labelled as 2026 fees because the BMA had not published 2027 fees when this release was prepared. Event-driven and unresolved deadlines are omitted from calendar exports. Consultations are proposals. Bermuda corporate income tax (Corporate Income Tax Act 2023, administered by CITA) returns and instalment payments are not covered; confirm group scope and dates with CITA guidance and your tax advisers.</p><p><a href="VERIFICATION.md" target="_blank" rel="noopener noreferrer">Verification record and coverage limits</a></p></div>`;
 }
 function taskPccCard(){
  if(state.mode!=='EXECUTE'||!['newlicence','controller','approvedperson'].includes(state.task)||state.entityType!=='insurer')return '';
@@ -1407,7 +1418,7 @@ function renderResults(fromSaved){
     if(state.mode==='MAP')state.focus=[...document.querySelectorAll("#focusChecks input:checked")].map(i=>i.value);
     state.task=document.getElementById("taskType").value;
   }
-  if(KB.version!=="2.11.3"||KB.app_version!=="2.11.3"){announce("Application and knowledge-base versions differ. Reload both assets before generating a report.");return;}
+  if(KB.version!=="2.12.0"||KB.app_version!=="2.12.0"){announce("Application and knowledge-base versions differ. Reload both assets before generating a report.");return;}
   if(!validInputs(state)){announce("Assessment inputs are invalid. Start a new assessment.");return;}
   usedEntryIds=[]; legalPendingSeen=false;
   const akb=activeKB();
@@ -1572,13 +1583,15 @@ function enhanceTables(root){
       root.querySelector('.rhead').after(contents);
     }
   }
+  const seen={};
   root.querySelectorAll("table").forEach((table,i)=>{
     const heading=table.closest(".card")?.querySelector("h3");
     const label=(heading?.textContent||"Assessment records").replace(/^(\d+)(?=[A-Za-z])/,'$1. ');
-    const wrap=document.createElement("div");wrap.className="table-scroll";wrap.tabIndex=0;wrap.setAttribute("role","region");wrap.setAttribute("aria-label",label+" — scroll horizontally if needed");
+    const n=seen[label]=(seen[label]||0)+1,stacked=root.id==='results'&&state.mode!=='MAP';
+    const wrap=document.createElement("div");wrap.className="table-scroll";wrap.tabIndex=0;wrap.setAttribute("role","region");wrap.setAttribute("aria-label",label+(n>1?` (table ${n})`:"")+(stacked?"":" — scroll horizontally if needed"));
     table.before(wrap);wrap.append(table);
     table.querySelectorAll("thead th").forEach(th=>th.setAttribute("scope","col"));
-    if(root.id==='results'&&state.mode!=='MAP'){
+    if(stacked){
       const heads=[...table.querySelectorAll("thead th")].map(th=>th.textContent.trim());
       table.classList.add("stack-sm");table.setAttribute("role","table");
       table.querySelectorAll("thead,tbody").forEach(group=>group.setAttribute("role","rowgroup"));

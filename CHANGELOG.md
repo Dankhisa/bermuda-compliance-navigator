@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## v2.12.0 — 8 December 2026 (candidate)
+
+New AI deep-dive and guidance-note horizon entries, a fee-year label for 2027, the BMA Act amendment status, seven accepted review findings and the January review renewals. No change to calculations, deadlines or the CI and SPI profiles. The owner accepted each change on 8 December 2026 as editorial copy (the guidance-note entries were prepared and accepted earlier); no counsel sign-off or legal opinion is claimed.
+
+- **Responsible use of AI deep-dive** (`ai_responsible_use`): a topic card in the overview for every entity type on the BMA's August 2026 consultation on a Guidance Note for responsible AI use, including agentic AI, set beside the Insurance Act and PIPA rules already in force. It has a 15-item learning checklist; items drawn from the proposal are future items, hidden by default. Approved by the owner at Gate 3 on 8 December 2026. Four source records were added.
+- **Guidance-note horizon entries** (`rec-gn-sac-2026`, `rec-gn-tokenisation-2026`): the BMA's segregated and separate accounts and tokenisation guidance notes.
+- **AI consultation entry** (`rec-cp-ai-2026`): re-dated after an 8 December check of bma.bm found no final note; review due 15 March 2027.
+- **Fee year 2027**: reports for 2027 submissions show 2026 fees with a label saying so, because the BMA had not published 2027 fees when this release was prepared. Years after 2027 stay unsupported.
+- **BMA Act amendments** (`rec-bma-act-consult`): the July 2025 proposals are recorded as in force from 1 January 2026 (2025:31): information sharing with the Bermuda Deposit Insurance Corporation (s.31(1A)(ae)) and the general-business IAIG annual fee. The source is now the Act.
+- **Review findings**: NAV-20261130-01 (Insurance Act source label naming the 9 October 2026 consolidation and 2026:35, 36 entries), -02 (four practitioner tips reworded), -03 (SOURCES.md rows without URLs), NAV-20261123-01 (s.8A(2a)/(2b) event-driven filings in the principal representative entry), NAV-20261116-01 (CI actions pinned to commit SHAs, Dependabot added), -02 (stacked report tables lose the scroll hint; repeated table names are numbered), -05 (ALS note wording). NAV-20261116-03 is deferred to January 2027.
+- **January renewals**: the 35 entries due on 1 or 2 January 2027 were re-checked against primary sources on 8 December 2026 (see VERIFICATION.md). Fee-dependent entries are due 31 March 2027, the rest 8 June 2027.
+
 ## v2.11.3 — 25 November 2026
 
 Corrections to Insurance Act 1978 section references in five entries. No change to calculations, fees, calendar logic, topic cards, review dates or the CI and SPI profiles. The owner accepted each change on 25 November 2026 as editorial copy; no counsel sign-off or legal opinion is claimed. References were checked against the Insurance Act 1978 as consolidated on bermudalaws.bm (copy retrieved 9 October 2026).

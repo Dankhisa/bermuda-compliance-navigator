@@ -1,0 +1,8 @@
+# NAV-20261116-01 (owner-accepted 8 December 2026): weekly update proposals for the pinned GitHub Actions only.
+# Dependabot opens pull requests; nothing is merged without the owner and the required regression check.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
