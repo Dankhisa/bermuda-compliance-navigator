@@ -1,4 +1,8 @@
-# Verification and coverage — release 2.12.0
+# Verification and coverage — interface 3.0.0-rc.3
+
+The visual review covered eight viewport sizes, automated accessibility checks, PDF samples and browser journeys in Chrome, Edge, Firefox and WebKit. The redesigned beta passed 115 existing tests and 107 comparisons with 2.12.0. These checks measure software behaviour. They do not establish regulatory accuracy. The data review history below applies to the unchanged 2.12.0 knowledge base.
+
+The desktop 2× visual comparison detected slight headline raster differences after animation. The compass matched the still. Physical Safari, manual assistive technology testing and live performance remain unverified.
 
 ## 2.12.0 candidate checks — 8 December 2026
 

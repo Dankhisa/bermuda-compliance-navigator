@@ -1,5 +1,11 @@
 # Bermuda Compliance Navigator
 
+**Interface 3.0.0-rc.3 · 19 December 2026**
+
+Local release candidate. The underlying application and knowledge base remain at 2.12.0. The live link below points to the public deployment.
+
+Extract the complete package and open index.html. Keep kb.js and the assets directory alongside it. Typefaces, images and scripts load locally. The compass settles once and respects reduced motion. The filing timeline uses the same estimates and exclusions as the calendar export. Search filters affect displayed results only.
+
 An independent educational project by Daniel Khisa for exploring Bermuda regulatory frameworks, conditional filing guidance and application drafts.
 
 **Live platform:** [Bermuda Compliance Navigator](https://dankhisa.github.io/bermuda-compliance-navigator/)
