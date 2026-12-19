@@ -2087,7 +2087,7 @@ const KB = {
         "iigb"
       ],
       "topic": "focus",
-      "text": "Section 8.1 of the 2022 Code addresses integrity and conflicts generally. The domestic-retail limitation appears after section 8.1, before section 8.2. The June 2026 proposal would expand the later conduct provisions to direct retail policyholders wherever located; it proposes compliance 180 days after final publication. That proposal is not encoded as an operative requirement.",
+      "text": "Section 8.1 of the 2022 Code addresses integrity and conflicts generally. The domestic-retail limitation appears after section 8.1, before section 8.2. The historical June 2026 consultation proposed extending the later provisions to direct retail policyholders wherever located and allowing 180 days after final publication for compliance. The December stakeholder response (p. 6, section IV) says the finalised amendments will be published after internal governance. Check final publication, scope and timing for retail conduct separately.",
       "citation": "Insurance Code of Conduct, 8.1 and header before 8.2; June 2026 consultation, section 3 paragraphs 4–8",
       "source": {
         "type": "bma-primary",
@@ -2096,26 +2096,31 @@ const KB = {
         "published": "2022-08-31"
       },
       "verification": "verify",
-      "last_reviewed": "2026-09-21",
+      "last_reviewed": "2026-12-19",
       "review_due": "2027-03-21",
       "legal_review": "pending",
       "data": {
         "area": "conduct",
         "title": "Market Conduct"
       },
-      "editorial_updated": "2026-09-21",
+      "editorial_updated": "2026-12-19",
       "sources": [
         {
           "type": "bma-guidance",
           "name": "BMA Consultation Paper — Proposed Amendments to Insurance Code of Conduct, Insurance (Group Supervision) Rules 2011 and Insurance (Prudential Standards) (Insurance Group Solvency Requirement) Rules 2011 (9 June 2026)",
           "url": "https://cdn.bma.bm/documents/2026-06-11-08-45-03-Consultation-Paper---Proposed-Amendments-to-Code-of-Conduct-Group-Supervision-and-Prudential-Standards-Insurance-Group-Solvency-Requirement-Rules-2011.pdf",
           "published": "2026-06-09"
+        },
+        {
+          "type": "bma-guidance",
+          "name": "BMA December stakeholder response, p. 6, Conduct of Business IV",
+          "url": "https://www.bma.bm/viewPDF/documents/2026-12-15-12-26-59-Stakeholder-Letter---Consultation-Paper---Proposed-Amendments-to-Insurance-Code-of-Conduct-Insurance-Group-Supervision-and-Insurance-Prudential-Standards-Insurance-Group-Solvency-Requirement-Rules-2011.pdf#page=6"
         }
       ],
       "rule": {
         "kind": "conduct"
       },
-      "revision": "2.2.0",
+      "revision": "3.0.0-rc.3",
       "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off."
     },
     {
@@ -5727,7 +5732,7 @@ const KB = {
         "iigb"
       ],
       "topic": "framework",
-      "text": "June 2026 consultation: prudent-person proposals use issuance and 31 December 2026 compliance wording (section 1 paragraphs 7, 10). Group-supervision enhancements describe 180 days from publication of the draft Group Rules and Group Solvency Rules (section 2 paragraph 6). Conduct-of-business scope expansion proposes effect on final issuance and compliance 180 days after final publication (section 3 paragraph 8). These are distinct proposed timings. Final issuance has not been established by this release; verify the current instruments before relying on a date.",
+      "text": "The June consultation proposed 31 December 2026 for PPP compliance. The BMA response dated 11 December and uploaded 15 December 2026 supersedes that proposal. On p. 5 the BMA says the listed Code amendments take effect on issuance, with compliance by 1 July 2027 for in-scope insurers (Classes 3A, 3B, 4, C, D and E). It separately gives 1 July 2027 for group PPP compliance. This is a compliance milestone. Confirm Code issuance and the final group, group solvency and retail conduct instruments before using any commencement or filing date.",
       "citation": "BMA Consultation Paper, 9 June 2026",
       "source": {
         "type": "bma-guidance",
@@ -5739,14 +5744,21 @@ const KB = {
       "data": {
         "role": "recent",
         "instrument": "Proposed amendments to the Insurance Code of Conduct and the Group Rules (consultation)",
-        "effective": "Proposal only — distinct implementation provisions; final status requires confirmation"
+        "effective": "June consultation closed 27 July 2026. December response distinguishes issuance and 1 July 2027 compliance."
       },
-      "last_reviewed": "2026-09-21",
+      "last_reviewed": "2026-12-19",
       "review_due": "2027-09-21",
       "legal_review": "pending",
-      "editorial_updated": "2026-09-21",
-      "revision": "2.2.0",
-      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off."
+      "editorial_updated": "2026-12-19",
+      "revision": "3.0.0-rc.3",
+      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off.",
+      "sources": [
+        {
+          "type": "bma-guidance",
+          "name": "BMA December stakeholder response, p. 5",
+          "url": "https://www.bma.bm/viewPDF/documents/2026-12-15-12-26-59-Stakeholder-Letter---Consultation-Paper---Proposed-Amendments-to-Insurance-Code-of-Conduct-Insurance-Group-Supervision-and-Insurance-Prudential-Standards-Insurance-Group-Solvency-Requirement-Rules-2011.pdf#page=5"
+        }
+      ]
     },
     {
       "id": "rec-bill-insurance-als-2026",
@@ -5787,7 +5799,7 @@ const KB = {
         "classE"
       ],
       "topic": "framework",
-      "text": "Consultation paper proposing the phased introduction of a resolution regime for the Bermuda commercial insurance sector, setting out the first elements of the framework and future work. Comments are due by 15 December 2026. This is a proposal, not law — no obligation arises from it yet, but it signals a material addition to the prudential framework for commercial insurers.",
+      "text": "The BMA published this phased commercial-insurer resolution proposal on 15 September 2026. The comment period closed on 15 December 2026. Check the BMA for a subsequent decision or implementing instrument. The consultation itself creates no filing obligation.",
       "citation": "BMA Consultation Paper — Proposed Phased Introduction of a Resolution Regime for the Bermuda Commercial Insurance Sector, 15 September 2026",
       "source": {
         "type": "bma-guidance",
@@ -5799,14 +5811,21 @@ const KB = {
       "data": {
         "role": "recent",
         "instrument": "Proposed resolution regime for commercial insurers (consultation)",
-        "effective": "Consultation closes 15 December 2026 — not yet law"
+        "effective": "Comment period closed 15 December 2026. Proposal pending confirmation of subsequent action."
       },
-      "last_reviewed": "2026-09-21",
+      "last_reviewed": "2026-12-19",
       "review_due": "2027-09-21",
       "legal_review": "pending",
-      "editorial_updated": "2026-09-21",
-      "revision": "2.2.0",
-      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off."
+      "editorial_updated": "2026-12-19",
+      "revision": "3.0.0-rc.3",
+      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off.",
+      "sources": [
+        {
+          "type": "bma-guidance",
+          "name": "BMA Insurance consultation register, closure entry",
+          "url": "https://www.bma.bm/documents-centre/discussion-consultation-papers/documents-insurance"
+        }
+      ]
     },
     {
       "id": "rec-cp-ai-2026",
@@ -5995,6 +6014,7 @@ const KB = {
     ,"bma_air_2025": {"title":"Insights and Reflections on Asset Intensive Reinsurance in Bermuda","publisher":"Bermuda Monetary Authority","published":"21 March 2025","url":"https://cdn.bma.bm/documents/2025-03-21-20-47-46-Insights--Reflections-on-Asset-Intensive-Reinsurance-in-Bermuda.pdf","retrieved":"2026-09-25","tier":2,"kind":"official","access":"open"}
     ,"bma_ppp_cp_2024": {"title":"Consultation Paper: Proposed Instructions and Guidance on the Application of the Prudent Person Principle","publisher":"Bermuda Monetary Authority","published":"4 December 2024","url":"https://cdn.bma.bm/documents/2024-12-11-11-27-51-Consultation-Paper---Proposed-Instructions-and-Guidanceon-the-Application-of-the-Prudent-Person-Principle.pdf","retrieved":"2026-09-25","tier":2,"kind":"official","access":"open"}
     ,"bma_ppp_letter_2026": {"title":"Stakeholder Letter: Proposed Instructions and Guidance on the Application of the Prudent Person Principle","publisher":"Bermuda Monetary Authority","published":"9 June 2026","url":"https://cdn.bma.bm/documents/2026-06-09-09-46-24-Stakeholder-Letter---Consultation-Paper---Proposed-Instructions-and-Guidance-on-the-Application-of-the-Prudent-Person-Principle.pdf","retrieved":"2026-09-25","tier":2,"kind":"official","access":"open"}
+    ,"bma_ppp_response_dec_2026": {"title":"December stakeholder response and Annex 2 final Prudent Person Principle guidance","publisher":"Bermuda Monetary Authority","published":"11 December 2026 (uploaded 15 December 2026)","url":"https://www.bma.bm/viewPDF/documents/2026-12-15-12-26-59-Stakeholder-Letter---Consultation-Paper---Proposed-Amendments-to-Insurance-Code-of-Conduct-Insurance-Group-Supervision-and-Insurance-Prudential-Standards-Insurance-Group-Solvency-Requirement-Rules-2011.pdf","retrieved":"2026-12-19","tier":2,"kind":"official","access":"open"}
     ,"bma_q1_2026": {"title":"Regulatory Update January–March 2026","publisher":"Bermuda Monetary Authority","published":"30 April 2026","url":"https://www.bma.bm/viewPDF/documents/2026-04-30-14-54-18-Q1-2026-Regulatory-Update.pdf","retrieved":"2026-09-25","tier":2,"kind":"official","access":"open"}
     ,"bma_sba_template_2026": {"title":"SBA Scenario Template Example: Projected Yield Curves","publisher":"Bermuda Monetary Authority","published":"6 May 2026","url":"https://cdn.bma.bm/documents/2026-05-06-14-44-27-SBA-Scenario-Template-Example---Projected-Yield-Curves.xlsx","retrieved":"2026-09-25","tier":1,"kind":"guidance","access":"open"}
     ,"eu_2016_309": {"title":"Commission Delegated Decision (EU) 2016/309 on the equivalence of Bermuda's supervisory regime","publisher":"European Commission (EUR-Lex)","published":"26 November 2015; applies from 1 January 2016","url":"https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32016D0309","retrieved":"2026-09-25","tier":1,"kind":"law","access":"open"}
@@ -6453,7 +6473,7 @@ const KB = {
       "terms":[{"term":"Biting scenario","usage":"regulatory","text":"For fully fungible liabilities, the prescribed interest-rate scenario that produces the highest asset requirement in aggregate. Non-fungible blocks cannot be combined to find it.","sources":["cde_rules_2024"],"pin":"Sch. XXVI para 28(11)"},{"term":"Lapse cost (LapC)","usage":"regulatory","text":"An amount held within SBA best-estimate liabilities where policyholders can lapse, calculated from the variability of historical lapse experience and the BSCR lapse shock.","sources":["cde_rules_2024"],"pin":"Sch. XXVI para 29(2)(i)"},{"term":"Liquidity Coverage Ratio (LCR)","usage":"regulatory","text":"Eligible liquidity sources divided by liability outflows under a prescribed liquidity stress. SBA eligibility requires at least 105%.","sources":["cde_rules_2024"],"pin":"Sch. XXVI para 29(2)(iii)–(iv)"},{"term":"Limited-basis assets","usage":"regulatory","text":"Assets usable in the SBA only with approval and within aggregate and single-asset limits. They were formerly known in BMA material as 258E assets.","sources":["cde_rules_2024","bma_sba_asset_instr_2024","bma_lt_handbook_2024"],"pin":"Sch. XXVI para 28(15)–(16); BMA instructions p.4; Handbook §E5.6h(iii)"},{"term":"Default and downgrade costs","usage":"regulatory","text":"Reductions to projected asset cash flows for expected defaults and downgrades. The BMA prescribes them for some assets and publishes floors; others need approval.","sources":["cde_rules_2024"],"pin":"Sch. XXVI para 28(22)–(26)"}],
       "misconceptions":[{"text":"'The SBA is an internal model' is incorrect. It is a liability valuation method, and internal capital model approval is separate.","sources":["cde_rules_2024","cde_rules_2011_hist"],"pin":"Sch. XXVI para 28(28); principal Rules para 5 (approved internal capital model)"},{"text":"'Any long-term insurer can simply elect the SBA' is too broad. Eligibility tests apply, new users need approval, and the BMA can direct the approach.","sources":["cde_rules_2024"],"pin":"Sch. XXVI paras 28(2), 29, 30"},{"text":"'Approving the SBA approves all assets' is incorrect. Asset categories and default costs have their own approvals, assessed in the context of the whole portfolio.","sources":["bma_sba_asset_instr_2024"],"pin":"pp.3, 5"}],
       "limits":[{"text":"The BMA's final November 2023 stakeholder letter was not retrieved. The exact scope of grandfathering for SBA business existing before the 2024 rules is not stated here beyond the rules' own wording.","sources":["bma_cp_2023_07"],"pin":"CP2 grandfathering section (proposal stage)","status":"review-pending"},{"text":"Schedule XXVI is published on the BMA website rather than in the Bermuda Laws consolidation. The file reviewed was re-uploaded in July 2025, and earlier versions could not be compared.","sources":["cde_rules_2024"],"pin":"BR 18/2024 Schedule note","status":"review-pending"}],
-      "horizon":[{"text":"The BMA published updated default and downgrade costs for the SBA on 18 February 2026, and an example SBA scenario template of projected yield curves on 6 May 2026.","sources":["bma_q1_2026","bma_sba_template_2026"],"pin":"Q1 2026 Regulatory Update, reporting forms list; BMA template file"},{"text":"On prudent person principle guidance covering non-public and complex assets, the BMA's June 2026 letter proposes that the amended Code take effect on issuance, with compliance required by 31 December 2026.","sources":["bma_ppp_letter_2026"],"pin":"Section VI, Implementation"}],
+      "horizon":[{"text":"The BMA published updated default and downgrade costs for the SBA on 18 February 2026, and an example SBA scenario template of projected yield curves on 6 May 2026.","sources":["bma_q1_2026","bma_sba_template_2026"],"pin":"Q1 2026 Regulatory Update, reporting forms list; BMA template file"},{"text":"The December BMA response supersedes the June PPP compliance proposal. For the listed Code amendments, the BMA describes commencement on issuance and compliance by 1 July 2027 for in-scope commercial insurers. Confirm issuance before applying a commencement date.","sources":["bma_ppp_response_dec_2026"],"pin":"December stakeholder response p. 5"}],
       "meta":{"researched_on":"2026-09-25","review_due":"2027-03-25","approval":"owner-editorial"}}
     ,"cissa_gssa": {
       "title":"Solvency self-assessment (CISSA and GSSA)",
@@ -6470,7 +6490,7 @@ const KB = {
       "terms":[{"term":"CISSA capital","usage":"regulatory","text":"The capital the insurer determines it needs to achieve its strategic goals after assessing all material, reasonably foreseeable risks.","sources":["rules_43b_bma","rules_3a_bma","rules_cde_bma"],"pin":"Sch. IX Table 8 definition (a)"},{"term":"Regulatory capital","usage":"regulatory","text":"Capital under the BSCR (or BSCR-SME) or an approved internal model at 99% TVaR over one year, used for comparison in the schedule.","sources":["rules_43b_bma","rules_3a_bma","rules_cde_bma"],"pin":"Sch. IX Table 8 definition (b)"},{"term":"Insurer-specific report","usage":"regulatory","text":"The insurer's most recent self-assessment report, filed with the BMA.","sources":["rules_43b_bma","rules_3a_bma","rules_cde_bma"],"pin":"Sch. IX Table 8B / 8C / 16B"},{"term":"Independent verification","usage":"regulatory","text":"Review by an internal or external auditor or another skilled function that was not responsible for the part of the process it reviews.","sources":["rules_43b_bma","rules_3a_bma","rules_cde_bma"],"pin":"Instructions to Table 8A / 8B / 16A"},{"term":"GSSA","usage":"regulatory","text":"The group solvency self-assessment required of insurance groups for which the BMA is group supervisor.","sources":["gsr_2011_bma"],"pin":"Group Supervision Rules r.18"}],
       "misconceptions":[{"text":"CISSA capital is not meant to copy the BSCR. The schedule compares the insurer's own view with regulatory capital and asks for reasons behind large differences.","sources":["rules_43b_bma","rules_3a_bma","rules_cde_bma"],"pin":"Sch. IX Table 8; Table 8B item 11(j)"},{"text":"The self-assessment is not only a compliance document. The BMA's 2019 review warned against treating it that way and expects it to inform decisions.","sources":["bma_ssa_review_2019"],"pin":"2019 review, Key findings"},{"text":"The report is not the only duty. The board must review the underlying policies, processes and procedures at least annually.","sources":["rules_43b_bma","rules_3a_bma","rules_cde_bma"],"pin":"Sch. IX Table 8B / 8C / 16B, opening paragraph"}],
       "limits":[{"text":"Schedule IX text comes from the BMA's 2019 copies. The schedule-amendment notes in each current consolidation list no later change to Schedule IX, but this reasoning has not been legally confirmed.","sources":["rules_43b_consol","rules_3a_consol","rules_cde_consol"],"pin":"Schedule amendment notes in each consolidation","status":"review-pending"},{"text":"The 2025 year-end instructions handbooks were not located; the 2024 editions are used and dated.","sources":["bma_lt_handbook_2024","bma_gb_handbook_2024"],"pin":"2024 editions"},{"text":"Observations from the BMA's 2019 review describe 2017 year-end filings. They are shown as dated learning material, not current requirements.","sources":["bma_ssa_review_2019"],"pin":"2019 review, Methodology"}],
-      "horizon":[{"text":"Proposal (June 2026): the self-assessment would also attest to the application of the Prudent Person Principle, and the group self-assessment would be filed with group year-end filings. Comments closed in July 2026; these are proposals, not current requirements.","sources":["bma_cp_group_2026"],"pin":"CP June 2026, section 1 para 4; proposed Code para 76(e)–(f); proposed Group Rules r.18(1)"},{"text":"The BMA's June 2026 Prudent Person Principle guidance expects the attestation to be integrated into the solvency self-assessment filing rather than submitted separately. The letter says the Code is proposed to take effect on issuance, with compliance by 31 December 2026.","sources":["bma_cp_group_2026","bma_ppp_letter_2026"],"pin":"Guidance on PPP paras 1.46–1.49; PPP stakeholder letter (9 Jun 2026), section VI","status":"review-pending"}],
+      "horizon":[{"text":"The historical June consultation proposed that group self-assessment accompany group year-end filings. Check the final Group Rules before applying that proposed filing treatment. The December response separately states group PPP compliance by 1 July 2027.","sources":["bma_cp_group_2026","bma_ppp_response_dec_2026"],"pin":"June consultation §1 ¶4 and illustrative Group Rules r.18(1); December response p. 5"},{"text":"The December response lists Code paragraph 76 among the amendments and states compliance by 1 July 2027 for in-scope insurers. Annex 2 places the assessment and attestation within the solvency self-assessment filing. Confirm issuance and applicable filing requirements with the BMA.","sources":["bma_ppp_response_dec_2026"],"pin":"December response p. 5 and Annex 2 ¶¶1.46–1.49","status":"review-pending"}],
       "meta":{"researched_on":"2026-09-27","review_due":"2027-03-27","approval":"owner-editorial"},
       "checklist":{"version":"1.0","intro":"A study aid built on the CISSA schedules, the Insurance Code of Conduct and the BMA's 2019 review. Mark each item with your own study status and, if you wish, a short note. It is not a compliance assessment, and completing it is not evidence that a self-assessment meets the rules.","stages":[{"id":"A","label":"Legal basis and scope","order":1},{"id":"B","label":"Governance and board use","order":2},{"id":"C","label":"Risk appetite and tolerances","order":3},{"id":"D","label":"Risk identification","order":4},{"id":"E","label":"Stress and reverse stress testing","order":5},{"id":"F","label":"Own capital view","order":6},{"id":"G","label":"Capital management and contingency plans","order":7},{"id":"H","label":"Forward-looking analysis","order":8},{"id":"I","label":"Documentation and report quality","order":9},{"id":"J","label":"Filing and links","order":10},{"id":"K","label":"Future items","order":11},{"id":"Z","label":"Group self-assessment (background reading)","order":12}],
         "items":[
@@ -6533,7 +6553,7 @@ const KB = {
           {"id":"cissa-j02","stage":"J","text":"The Financial Condition Report describes the risk management and solvency self-assessment systems.","basis":"expectation","sources":["bma_gb_handbook_2024"],"pin":"GB handbook 2024 section B3 (Public Disclosure Rules pin not established)","owner":"finance","status":"not-established"},
           {"id":"cissa-j03","stage":"J","text":"A recovery plan is a separate, conditional requirement; see the existing recovery entries.","basis":"link","sources":[],"pin":"Existing entries","owner":"risk","ref_entries":["gov-recovery-plan","fw-recovery-plan"]},
           {"id":"cissa-j04","stage":"J","text":"Classes C, D and E: for SBA and liquidity matters, see the SBA topic deep-dive.","basis":"link","sources":["cde_rules_2024"],"pin":"Sch. XXVI","owner":"actuarial","applies":{"classes":["classC","classD","classE"]},"topic_link":"sba"},
-          {"id":"cissa-k01","stage":"K","text":"Future item: attest to the application of the Prudent Person Principle within the self-assessment.","basis":"expectation","sources":["bma_cp_group_2026","bma_ppp_letter_2026"],"pin":"CP June 2026, proposed Code para 76(f); Guidance on PPP paras 1.46–1.49","owner":"board","horizon":true},
+          {"id":"cissa-k01","stage":"K","text":"Future item: attest to the application of the Prudent Person Principle within the self-assessment.","basis":"expectation","sources":["bma_ppp_response_dec_2026"],"pin":"December response p. 5, Code para 76; Annex 2 ¶¶1.46–1.49","owner":"board","horizon":true},
           {"id":"cissa-k02","stage":"K","text":"Future item: consider the Code of Conduct's relevant paragraphs within the assessment.","basis":"expectation","sources":["bma_cp_group_2026"],"pin":"CP June 2026, proposed Code para 76(e)","owner":"risk","horizon":true},
           {"id":"cissa-z01","stage":"Z","text":"Group background: written GSSA procedures covering all reasonably foreseeable material risks, run annually or after significant change, with stress testing and contingency plans.","basis":"requirement","sources":["gsr_2011_bma"],"pin":"Group Supervision Rules r.18(1)–(6)","owner":"risk","group":true},
           {"id":"cissa-z02","stage":"Z","text":"Group background: the parent board reviews the group self-assessment annually.","basis":"requirement","sources":["gsr_2011_bma"],"pin":"Group Supervision Rules r.5(7)(ba)","owner":"board","group":true},

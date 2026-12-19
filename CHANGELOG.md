@@ -1,6 +1,20 @@
 # CHANGELOG
 
-## v2.12.0 — 8 December 2026 (candidate)
+## Interface 3.0.0-rc.3 — 19 December 2026
+
+Updated the Prudent Person Principle material and resolution consultation status against BMA publications. Clarified the basis of historical fee figures for 2027 submissions and aligned the police-clearance route guidance. Existing calendar calculations and filing eligibility are unchanged. See SOURCES.md for the fee transition.
+
+## Interface 3.0.0-rc.2 — 17 December 2026
+
+Redesigned navigation, homepage, assessment, reports, drafting, bookmarks and reference search. Added an optional compass sweep, mobile report contents, a filing timeline and clearer consultation context. Printing a checklist now uses the same local generation date as its report footer. Bundled fonts and artwork work offline.
+
+The application and KB compatibility version stays at 2.12.0. This interface release makes no changes to regulatory records, calendar arithmetic or filing eligibility.
+
+Starting a fresh assessment clears the previous submission date. Editing and reopening retain the saved date.
+
+## v2.12.0 — owner-authorised publication, 8 December 2026
+
+The owner merged [PR #6](https://github.com/Dankhisa/bermuda-compliance-navigator/pull/6) as [fad6cbe](https://github.com/Dankhisa/bermuda-compliance-navigator/commit/fad6cbe542fa77366e47252b718b50e228a66659). [Pages run 48206182563](https://github.com/Dankhisa/bermuda-compliance-navigator/actions/runs/48206182563) succeeded. All ten checked public files matched the release manifest.
 
 New AI deep-dive and guidance-note horizon entries, a fee-year label for 2027, the BMA Act amendment status, seven accepted review findings and the January review renewals. No change to calculations, deadlines or the CI and SPI profiles. The owner accepted each change on 8 December 2026 as editorial copy (the guidance-note entries were prepared and accepted earlier); no counsel sign-off or legal opinion is claimed.
 
@@ -12,7 +26,9 @@ New AI deep-dive and guidance-note horizon entries, a fee-year label for 2027, t
 - **Review findings**: NAV-20261130-01 (Insurance Act source label naming the 9 October 2026 consolidation and 2026:35, 36 entries), -02 (four practitioner tips reworded), -03 (SOURCES.md rows without URLs), NAV-20261123-01 (s.8A(2a)/(2b) event-driven filings in the principal representative entry), NAV-20261116-01 (CI actions pinned to commit SHAs, Dependabot added), -02 (stacked report tables lose the scroll hint; repeated table names are numbered), -05 (ALS note wording). NAV-20261116-03 is deferred to January 2027.
 - **January renewals**: the 35 entries due on 1 or 2 January 2027 were re-checked against primary sources on 8 December 2026 (see VERIFICATION.md). Fee-dependent entries are due 31 March 2027, the rest 8 June 2027.
 
-## v2.11.3 — 25 November 2026
+## v2.11.3 — owner-authorised publication, 25 November 2026
+
+The owner merged [PR #5](https://github.com/Dankhisa/bermuda-compliance-navigator/pull/5) as [6c63797](https://github.com/Dankhisa/bermuda-compliance-navigator/commit/6c637971b2944d266f10d683765debd4e653821e). [Pages run 45734024657](https://github.com/Dankhisa/bermuda-compliance-navigator/actions/runs/45734024657) succeeded. All ten checked public files matched the release manifest.
 
 Corrections to Insurance Act 1978 section references in five entries. No change to calculations, fees, calendar logic, topic cards, review dates or the CI and SPI profiles. The owner accepted each change on 25 November 2026 as editorial copy; no counsel sign-off or legal opinion is claimed. References were checked against the Insurance Act 1978 as consolidated on bermudalaws.bm (copy retrieved 9 October 2026).
 
@@ -22,7 +38,9 @@ Corrections to Insurance Act 1978 section references in five entries. No change 
 - **False information** (`conseq-false-info`): the cancellation row adds s.42(1)(b), the equivalent ground for insurance managers, brokers, agents and other intermediaries.
 - **Solvency breach** (`conseq-msm-breach`): the sustained-breach row adds s.35, the Authority's winding-up petition power.
 
-## v2.11.2 — 12 November 2026
+## v2.11.2 — owner-authorised publication, 12 November 2026
+
+The owner merged [PR #4](https://github.com/Dankhisa/bermuda-compliance-navigator/pull/4) as [a41a2c4](https://github.com/Dankhisa/bermuda-compliance-navigator/commit/a41a2c4dc2de48b7ecad32c957d445f308350e4c). [Pages run 43324021073](https://github.com/Dankhisa/bermuda-compliance-navigator/actions/runs/43324021073) succeeded. All ten checked public files matched the release manifest.
 
 Corrections to five entries, a privacy-dialog focus fix, automated tests on pull requests and the 2.11.1 publication record. No change to calculations, fees, calendar logic, topic cards or the CI and SPI profiles. The owner accepted each change on 2 or 12 November 2026 as editorial copy; no counsel sign-off or legal opinion is claimed.
 

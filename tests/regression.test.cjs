@@ -69,8 +69,8 @@ test('the 161 original entries match their pinned, owner-approved fingerprints',
   const hash=list=>crypto.createHash('sha256').update(JSON.stringify(list)).digest('hex');
   const original=f.data("KB.entries.filter(e=>!['rec-bill-insurance-als-2026','rec-cp-ai-2026','rec-gn-sac-2026','rec-gn-tokenisation-2026'].includes(e.id))");
   assert.equal(original.length,161);
-  assert.equal(hash(original.filter(e=>!['focus-cap-4','conseq-sba-unapproved','conseq-extension-cap','summary-commercial','filing-annual-fee','task-extension','conseq-escalation','focus-aml-2','filing-als-cde','conseq-late-filing','conseq-controller','task-newlicence','conseq-false-info','conseq-msm-breach','summary-limited','summary-special','fw-insurance-act','fw-group-supervision','rec-iaa2025','filing-sfs-sfr-4m','filing-gaap-4m','filing-actuarial','filing-sfs-sfr-6m','filing-capital-limited','filing-cyber-event','filing-solvency-breach-notice','gov-outsourcing','gov-principal-rep','focus-gov-3','focus-cap-1','focus-cap-2','focus-cyber-1','focus-cyber-2','focus-out-3','task-modification','task-controller','task-approvedperson','conseq-ecr-breach','conseq-principal-rep','conseq-cyber','conseq-unregistered','filing-intermediary-sfr','conseq-dividends','rec-fees2026','filing-intermediary-fee','filing-daba-fee','filing-investment-fee','filing-fundadmin-fee','filing-trust-fee','filing-bank-fee','filing-msb-fee','filing-csp-fee','summary-intermediary','summary-daba','summary-investment','summary-fundadmin','summary-trust','summary-bank','summary-msb','summary-csp','conseq-sector-generic','rec-bma-act-consult'].includes(e.id))),'2479968c75049b4fd22d9792ef148bc3d0d8aaf05cb476872a8c72381cd0a9dc');
-  assert.equal(hash(original),'ef112a63a4526b3bd4f01bbdc17aa78e31458f4993755b97095c87f779b0fa85');
+  assert.equal(hash(original.filter(e=>!['focus-cap-4','conseq-sba-unapproved','conseq-extension-cap','summary-commercial','filing-annual-fee','task-extension','conseq-escalation','focus-aml-2','filing-als-cde','conseq-late-filing','conseq-controller','task-newlicence','conseq-false-info','conseq-msm-breach','summary-limited','summary-special','fw-insurance-act','fw-group-supervision','rec-iaa2025','filing-sfs-sfr-4m','filing-gaap-4m','filing-actuarial','filing-sfs-sfr-6m','filing-capital-limited','filing-cyber-event','filing-solvency-breach-notice','gov-outsourcing','gov-principal-rep','focus-gov-3','focus-cap-1','focus-cap-2','focus-cyber-1','focus-cyber-2','focus-out-3','task-modification','task-controller','task-approvedperson','conseq-ecr-breach','conseq-principal-rep','conseq-cyber','conseq-unregistered','filing-intermediary-sfr','conseq-dividends','rec-fees2026','filing-intermediary-fee','filing-daba-fee','filing-investment-fee','filing-fundadmin-fee','filing-trust-fee','filing-bank-fee','filing-msb-fee','filing-csp-fee','summary-intermediary','summary-daba','summary-investment','summary-fundadmin','summary-trust','summary-bank','summary-msb','summary-csp','conseq-sector-generic','rec-bma-act-consult','focus-conduct-2','rec-cp-code-group-2026','rec-cp-resolution-2026'].includes(e.id))),'1417a8537e4ae9c018c537c48e70f3b30d7c9e2a841cd0a0aba6cca8876ac2c2');
+  assert.equal(hash(original),'39e8a06d83fdc25fda0fd74eca659e53197dc8522822cb923bfc7445b41a2d4f');
 });
 test('no knowledge-base entry states a legal conclusion in the tool own voice (NAV-20261005-01 and NAV-20261102-03 wording lint)',()=>{
   const f=fixture();
@@ -162,12 +162,12 @@ test('the 2026 guidance-note horizon entries are sourced, labelled guidance and 
   f.run("Object.assign(state,{entityType:'insurer',entityClass:'class3',mode:'DISTIL',task:'',focus:[],facts:{}});renderResults(true)");
   assert.ok(!f.element('results').innerHTML.includes('Segregated Accounts and Separate Accounts (September 2026)'),'not in the obligations report');
 });
-test('2027 submissions show the 2026 fees labelled as 2026 fees until 2027 fees are published (FEE-YEAR-2027)',()=>{
+test('2027 submissions distinguish historical 2026 fees from the amount that requires confirmation',()=>{
   const f=fixture();
-  profile(f,'classE',{filingType:'statutory',applicationDate:'2027-02-01'},'EXECUTE','extension');f.run('renderResults(true)');
-  const fee=f.data('extensionFee()');assert.match(fee.t,/^2026 FEES — the BMA had not published its 2027 fees/);assert.match(fee.t,/\$2,500 per month/);assert.equal(fee.ver,'verify');
-  const out=f.element('results').innerHTML;assert.ok(out.includes('2026 FEES — the BMA had not published its 2027 fees'));assert.ok(!out.includes('FEE YEAR NOT SUPPORTED'));
-  profile(f,'classE',{filingType:'statutory',applicationDate:'2026-06-01'},'EXECUTE','extension');f.run('renderResults(true)');
+  profile(f,'classE',{filingType:'statutory',applicationDate:'2027-01-01'},'EXECUTE','extension');f.run('renderResults(true)');
+  const fee=f.data('extensionFee()');assert.match(fee.t,/^2026 FEES — historical reference only/);assert.match(fee.t,/\$2,500 per month/);assert.equal(fee.ver,'verify');
+  const out=f.element('results').innerHTML;assert.ok(out.includes('applicable 2027 amount and commencement'));assert.ok(!out.includes('FEE YEAR NOT SUPPORTED'));
+  profile(f,'classE',{filingType:'statutory',applicationDate:'2026-12-31'},'EXECUTE','extension');f.run('renderResults(true)');
   assert.ok(!f.element('results').innerHTML.includes('2026 FEES —'));assert.ok(!f.data('extensionFee()').t.startsWith('2026 FEES'));
   profile(f,'classE',{filingType:'statutory',applicationDate:'2028-01-01'},'EXECUTE','extension');f.run('renderResults(true)');
   assert.ok(f.element('results').innerHTML.includes('FEE YEAR NOT SUPPORTED'));
@@ -604,7 +604,10 @@ test('controller route respects public/private shares, disposal class and insure
  for(const id of ['focus-gov-3','task-controller'])assert.ok(!f.run(`KB.entries.find(e=>e.id==='${id}').citation`).includes('30CA'));
 });
 test('consultations and domestic-retail conduct scope preserve section boundaries',()=>{
- const f=fixture();const text=f.run("KB.entries.find(e=>e.id==='rec-cp-code-group-2026').text");assert.match(text,/section 1/);assert.match(text,/section 3 paragraph 8/);assert.match(text,/180 days/);
+ const f=fixture();const text=f.run("KB.entries.find(e=>e.id==='rec-cp-code-group-2026').text");
+ assert.match(text,/June consultation proposed 31 December 2026/);assert.match(text,/take effect on issuance, with compliance by 1 July 2027/);
+ const retail=f.run("KB.entries.find(e=>e.id==='focus-conduct-2').text");
+ assert.match(retail,/after section 8.1, before section 8.2/);assert.match(retail,/historical June 2026 consultation.*180 days after final publication/);assert.match(retail,/Check final publication, scope and timing for retail conduct separately/);
  profile(f,'classE',{domestic:'no'});const conduct=f.run("scoped('framework').find(e=>e.id==='fw-code-conduct').text");assert.match(conduct,/8.1/);assert.ok(!conduct.includes('Part 8 currently applies only'));
 });
 test('ALS and recovery unknown facts stay conditional, exclusions suppress scoped rows',()=>{
@@ -1059,12 +1062,12 @@ const AI_TOPIC='ai_responsible_use',AI_SOURCE_IDS=['bma_ai_cp_2026','bma_ai_lett
 const NEW_SOURCE_IDS=['bma_opres_code_2025','bma_opres_gn_2025','bma_opres_letter_2025','bma_icc_2022','rules_43b_bma','rules_3a_bma','rules_cde_bma','rules_43b_consol','rules_3a_consol','rules_cde_consol','gsr_2011_bma','gsolv_2011_bma','bma_ssa_review_2019','bma_gb_handbook_2024','bma_cp_group_2026','bma_climate_gn_2023','poca_1997','bma_pcc_notice_2026','iais_icp_2024','fsb_tprm_2023','bcbs_opres_2021','pra_ss121'];
 const ALL_SELECTIONS=f=>[...f.data('Object.keys(KB.insurerClasses)').map(c=>['insurer',c]),...['intermediary','investment','fundadmin','trust','bank','msb','csp'].map(t=>[t,'']),...['classF','classM','classT'].map(c=>['daba',c])];
 function topicSection(result,id){const a=result.indexOf(`id="topic-${id}"`);return a<0?'':result.slice(a,result.indexOf('</section>',a));}
-test('SBA card, the 165 entries and the original source register are unchanged (pinned fingerprints)',()=>{
+test('Pins the reviewed SBA card and 165 entries and preserves the original source register',()=>{
   const f=fixture(),hash=x=>crypto.createHash('sha256').update(JSON.stringify(x)).digest('hex');
-  assert.equal(hash(f.data('KB.topic_profiles.sba')),'c816859ed0e02ffc165b68a24377cea9be4c494498730b35bc67913d50c2afc0');
+  assert.equal(hash(f.data('KB.topic_profiles.sba')),'f58a96143bdd5e09d262b6c9edf6581b27ecc98e986c3e2daa4084f60ef50cd0');
   assert.deepEqual(f.data('KB.topic_profiles.sba.scope'),['classC','classD','classE']);
-  assert.equal(hash(f.data('KB.entries')),'ca601e98599cb0bbc10155e6bfc36906585085b1a5af010f03aa18be2565e6af');
-  const original=f.data(`Object.fromEntries(Object.entries(KB.class_profile_sources).filter(([id])=>![...${JSON.stringify(NEW_SOURCE_IDS)},...${JSON.stringify(AI_SOURCE_IDS)}].includes(id)))`);
+  assert.equal(hash(f.data('KB.entries')),'fbf6edc700d225013651a9adecae8279e858b1e09c96fb0ecf2a89981498e682');
+  const original=f.data(`Object.fromEntries(Object.entries(KB.class_profile_sources).filter(([id])=>![...${JSON.stringify(NEW_SOURCE_IDS)},...${JSON.stringify(AI_SOURCE_IDS)},'bma_ppp_response_dec_2026'].includes(id)))`);
   assert.equal(Object.keys(original).length,79);assert.equal(hash(original),'80efe0deb00d20d60e080be7b139b8148cc1f7adcc56313989aca5071c0531ff');
 });
 test('new topic profiles are schema-valid, source-backed and follow the evidence and wording rules',()=>{
@@ -1243,7 +1246,7 @@ test('OpRes checklist shows the adherence date and the Act-specific legal weight
 });
 test('published releases from 2.10.0 name their merge and Pages run in CHANGELOG (NAV-20261102-05)',()=>{
   const log=fs.readFileSync(path.join(root,'CHANGELOG.md'),'utf8');
-  for(const v of ['2.10.0','2.11.0','2.11.1']){
+  for(const v of ['2.10.0','2.11.0','2.11.1','2.11.2','2.11.3','2.12.0']){
     const at=log.indexOf('## v'+v+' — owner-authorised publication, ');
     assert.ok(at>=0,'v'+v+' is headed as an owner-authorised publication');
     const next=log.indexOf('\n## v',at+1);

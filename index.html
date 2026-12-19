@@ -280,7 +280,7 @@
     .cl-controls,.cl-note,.cl-status,.cl-export{display:none!important}
     .cl-root .cl-body,.cl-root .cl-summary{display:none!important}
     .cl-root .cl-print-pointer{display:block!important}
-    body[data-print-checklist] #results>*:not(.cl-print-host):not(.print-only){display:none!important}
+    body[data-print-checklist] #results>*:not(.report-layout):not(.cl-print-host):not(.print-only){display:none!important}
     body[data-print-checklist] .cl-print-host>*:not(h3):not(.cl-root){display:none!important}
     body[data-print-checklist] .cl-print-host .cl-root .cl-body,body[data-print-checklist] .cl-print-host .cl-root .cl-summary,body[data-print-checklist] .cl-print-host .cl-print-head{display:block!important}
     body[data-print-checklist] .cl-print-host .cl-print-pointer{display:none!important}
@@ -291,6 +291,12 @@
     .cl-item{break-inside:avoid}.cl-group>h4{break-after:avoid}
   }
 </style>
+<link rel="stylesheet" href="assets/css/foundation.css">
+<link rel="stylesheet" href="assets/css/home.css">
+<link rel="stylesheet" href="assets/css/workspace.css">
+<script defer src="assets/js/compass.js"></script>
+<link rel="stylesheet" href="assets/css/reports.css">
+<script defer src="assets/js/workspace.js"></script>
 <style id="printFooterStyle"></style>
 <meta property="og:image" content="https://dankhisa.github.io/bermuda-compliance-navigator/assets/social-preview.png">
 <meta property="og:image:alt" content="Bermuda Compliance Navigator — frameworks, obligations and application preparation">
@@ -301,15 +307,16 @@
 <header>
   <div class="hwrap">
     <div class="brand">
-      <div class="mark">§</div>
+      <svg class="needle" aria-hidden="true" viewBox="0 0 48 24"><path fill="#f5cf89" d="M0 24 21 8 48 0Z"/><path fill="#bf914a" d="M0 24 27 16 48 0Z"/></svg>
       <div><b>Bermuda Compliance Navigator</b><small>Educational Portfolio Project</small></div>
     </div>
-    <nav class="site-nav" aria-label="Main navigation">
-      <button type="button" onclick="goHome();return false;">Home</button>
+    <button type="button" id="navToggle" aria-controls="siteNav" aria-expanded="false" onclick="setMenu(this.getAttribute('aria-expanded')!=='true')">Menu</button>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation" onclick="setMenu(false)">
+      <button type="button" aria-current="page" onclick="goHome();return false;">Home</button>
       <button type="button" onclick="startWizard();return false;">New Assessment</button>
       <button type="button" onclick="showSaved();return false;">Saved Assessments</button>
       <button type="button" onclick="showKbAdmin();return false;">Knowledge Base</button>
-      <button type="button" onclick="openSettings();return false;">Privacy &amp; storage</button>
+      <button type="button" onclick="openNavSettings();return false;">Privacy &amp; storage</button>
     </nav>
   </div>
 </header>
@@ -321,12 +328,27 @@
 
   <!-- ================= LANDING ================= -->
   <section id="landing">
-    <div class="hero"><p class="no-print"><button class="btn btn-ghost btn-sm" onclick="sampleReport()">View a sample insurer report</button></p>
-      <div class="kicker">Bermuda · Financial Services · Regulatory Guidance</div>
-      <h1>Explore Bermuda’s regulatory requirements</h1>
-      <p>Explore frameworks, filing guidance and application drafts with dated sources and visible conditions. Built for learning and research; verify requirements before acting.</p>
-      <button class="btn btn-gold" onclick="startWizard()">Start Guided Assessment →</button>
+    <div class="hero">
+      <picture class="compass" aria-hidden="true">
+        <source media="(max-width: 760px)" srcset="assets/images/compass-mobile.webp">
+        <img src="assets/images/compass.webp" alt="" width="1672" height="941" fetchpriority="high">
+      </picture>
+      <div id="instrument" aria-hidden="true"></div>
+      <div class="intro">
+        <h1>Navigate Bermuda<br><em>regulation<span>.</span></em></h1>
+        <p>Explore frameworks, plan filings and prepare drafts.</p>
+        <div class="hero-actions no-print">
+          <button class="btn btn-gold" onclick="startWizard()">Start assessment <span aria-hidden="true">→</span></button>
+          <button class="btn sample" aria-label="Sample report — view a sample insurer report" onclick="sampleReport()">Sample report <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+      <div class="routes no-print" role="group" aria-label="Start with an assessment objective">
+        <button onclick="startWithObjective('MAP')">Frameworks</button><i aria-hidden="true"></i>
+        <button onclick="startWithObjective('DISTIL')">Filings</button><i aria-hidden="true"></i>
+        <button onclick="startWithObjective('EXECUTE')">Drafting</button>
+      </div>
     </div>
+    <div class="banner home-notice"><b>Informational tool only.</b> This platform does not provide legal, regulatory, or professional advice. Verify all requirements against current Bermuda legislation and BMA guidance.</div>
     <div class="features">
       <div class="feature"><div class="ico">I</div><h3>Regulatory Landscape</h3><p>Understand the applicable Acts, Rules, Codes and Guidance Notes, selected changes and optional risk topics in one detailed regime map.</p></div>
       <div class="feature"><div class="ico">II</div><h3>Obligations &amp; Filings</h3><p>Run the compliance cycle with a filing calendar, governance checklist, consequence guidance and an exportable estimated-date calendar.</p></div>
@@ -346,7 +368,8 @@
   <!-- ================= WIZARD ================= -->
   <section id="wizard" class="hidden">
     <div class="panel">
-      <div class="steps" aria-label="Assessment progress">
+      <div class="overline">Guided assessment</div>
+      <div class="steps" role="group" aria-label="Assessment progress">
         <div class="step" data-n="1" id="st1">Entity Profile</div>
         <div class="step" data-n="2" id="st2">Objective</div>
         <div class="step" data-n="3" id="st3">Relevant Facts</div>
@@ -382,7 +405,7 @@
       <!-- Step 2 -->
       <div id="step2" class="hidden">
         <h2 class="qtitle">What do you need today?</h2>
-        <p class="qsub">Choose the mode. Each produces a different structured output.</p>
+        <p class="qsub">Select one objective. You can change your choice before generating guidance.</p>
         <fieldset class="choices"><legend class="sr-only">Assessment objective</legend>
           <label class="choice" data-mode="MAP"><input type="radio" name="mode" value="MAP" onchange="pickMode(this.closest('.choice'))"><span class="choice-title">Regulatory landscape overview</span><span class="choice-description">Understand the applicable Acts, Rules, Codes and Guidance Notes, selected changes and optional risk topics. This is the detailed regime map.</span></label>
           <label class="choice" data-mode="DISTIL"><input type="radio" name="mode" value="DISTIL" onchange="pickMode(this.closest('.choice'))"><span class="choice-title">Ongoing obligations &amp; filings</span><span class="choice-description">Run the compliance cycle: filing calendar, ownership-oriented next actions, governance checklist and consequences. It links to, rather than repeats, the regime map.</span></label>
@@ -457,7 +480,7 @@
   </div>
 </footer>
 
-<script src="kb.js?v=2.12.0"></script>
+<script src="kb.js?v=2.12.0-rc.3"></script>
 <script>
 (function(){const el=document.getElementById("kbUpdated");if(el&&typeof KB!=="undefined"&&/^\d{4}-\d{2}-\d{2}$/.test(KB.release_date||"")){el.setAttribute("datetime",KB.release_date);el.textContent=new Date(KB.release_date+"T00:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});}})();
 /* =========================================================================
@@ -721,15 +744,15 @@ function pccStatus(inputs=state){
  if(fact('amlRfi',inputs)==='yes'&&fact('keyVetting',inputs)==='yes'&&fact('completeBefore',inputs)==='no')return 'Applicable on the selected facts: include Police Clearance Certificate documentation under the BMA notice from 1 October 2026. Confirm certificate age, residence-country coverage and any approved substitute.';
  return 'Conditional: confirm AML/ATF-RFI status, Key Person vetting and whether the application was received in full before 1 October 2026 before treating the PCC requirement as applicable.';
 }
-// FEE-YEAR-2027 (owner decision, 25 November 2026): until the BMA publishes 2027 fees, 2027 submissions show the 2026 schedule, labelled as such.
+// Keep the historical 2026 reference visible while the 2027 basis is verified.
 const FEE_SCHEDULE_YEAR=2026,FEE_CARRIED_YEAR=2027;
 function feeYearStatus(year){year=Number(year);return year===FEE_SCHEDULE_YEAR?'current':year===FEE_CARRIED_YEAR?'carried':'unsupported';}
-const FEE_CARRIED_NOTE='2026 FEES — the BMA had not published its 2027 fees when this release was prepared; amounts are from the 2026 schedule. Confirm the current fee with the BMA before paying.';
+const FEE_CARRIED_NOTE='2026 FEES — historical reference only. The applicable 2027 amount and commencement of the replacement schedule require confirmation. Confirm the amount with the BMA before paying.';
 function extensionFee(inputs=state){
  const fy=feeYearStatus(appDate(inputs).slice(0,4));
- if(fy==='unsupported')return {t:'No fee determined: this release supports the 2026 fee schedule only (shown for 2027 until 2027 fees are published). Confirm the schedule for the submission year.',ver:'unverified'};
+ if(fy==='unsupported')return {t:'No fee determined: this release references the 2026 schedule. Confirm the schedule for the submission year.',ver:'unverified'};
  const r=extensionFeeFor2026(inputs);
- return fy==='carried'&&/\$/.test(r.t)?{t:FEE_CARRIED_NOTE+' '+r.t,ver:'verify'}:r;
+ return fy==='carried'?{t:FEE_CARRIED_NOTE+' '+r.t,ver:'verify'}:r;
 }
 function extensionFeeFor2026(inputs){
  const type=fact('filingType',inputs),cls=inputs.entityClass;
@@ -771,7 +794,7 @@ function presentationEntry(entry){
 }
 function contextCard(){
  const unknown=relevantFacts().filter(k=>fact(k)==='unknown').map(k=>FACT_LABELS[k]);
- return `<div class="card"><h3>Report scope &amp; assumptions</h3><p>${state.entityType==='insurer'?'Selected single insurer class; entity exemptions and directions must be checked. IILT, other innovative classes, groups and dual registrations are unsupported profiles.':'Framework-level sector coverage. Insurer application workflows and sector-specific fees are unavailable.'}</p><p>${unknown.length?'Unconfirmed: '+esc(unknown.join(', '))+'. Conditional entries are not confirmed obligations.':'Selected conditions are self-reported; verify them before acting.'}</p><p>Year-end estimates are limited to supported 2025–2026 reporting periods. Fee references use the 2026 schedule; for 2027 they are labelled as 2026 fees because the BMA had not published 2027 fees when this release was prepared. Event-driven and unresolved deadlines are omitted from calendar exports. Consultations are proposals. Bermuda corporate income tax (Corporate Income Tax Act 2023, administered by CITA) returns and instalment payments are not covered; confirm group scope and dates with CITA guidance and your tax advisers.</p><p><a href="VERIFICATION.md" target="_blank" rel="noopener noreferrer">Verification record and coverage limits</a></p></div>`;
+ return `<div class="card"><h3>Report scope &amp; assumptions</h3><p>${state.entityType==='insurer'?'Selected single insurer class; entity exemptions and directions must be checked. IILT, other innovative classes, groups and dual registrations are unsupported profiles.':'Framework-level sector coverage. Insurer application workflows and sector-specific fees are unavailable.'}</p><p>${unknown.length?'Unconfirmed: '+esc(unknown.join(', '))+'. Conditional entries are not confirmed obligations.':'Selected conditions are self-reported; verify them before acting.'}</p><p>Year-end estimates are limited to supported 2025–2026 reporting periods. Fee references use the 2026 schedule; for 2027, those figures are historical references pending confirmation of the applicable amount and commencement. See the <a href="SOURCES.md#2027-insurance-fee-transition" target="_blank" rel="noopener noreferrer">2027 fee source note</a>. Event-driven and unresolved deadlines are omitted from calendar exports. Consultations are proposals. Bermuda corporate income tax (Corporate Income Tax Act 2023, administered by CITA) returns and instalment payments are not covered; confirm group scope and dates with CITA guidance and your tax advisers.</p><p><a href="VERIFICATION.md" target="_blank" rel="noopener noreferrer">Verification record and coverage limits</a></p></div>`;
 }
 function taskPccCard(){
  if(state.mode!=='EXECUTE'||!['newlicence','controller','approvedperson'].includes(state.task)||state.entityType!=='insurer')return '';
@@ -786,7 +809,7 @@ function pccPreparation(e){
  if(fact('pccResidence')==='uncertain')alerts.push('Confirm ordinary residence and how the more-than-six-month threshold applies to your history with the BMA.');
  if(fact('pccDocument')==='unavailable')alerts.push('Contact the BMA early about a substitute. Do not treat a proposed substitute as accepted.');
  if(fact('pccDocument')!=='confirmed')alerts.push('Confirm the competent issuer, document coverage, language and any authentication requirements before relying on the document.');
- if(fact('pccSubmission')==='other')alerts.push('Confirm whether this submission triggers Key Person vetting under the notice.');
+ if(fact('pccSubmission')==='other')alerts.push('Key Person vetting is marked confirmed. Ask the BMA which form and submission channel to use for this route.');
  return `<h4>BMA notice requirements</h4><p>${esc(d.requirement)}</p><p><b>Effective 1 October 2026.</b> ${esc(d.transition)}</p><details><summary>Preparing documents — practical checklist</summary><p>Preparation prompts below are not additional BMA mandates. Keep your residence history and documents outside this tool.</p><ul class="list">${d.preparation.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><p>${esc(d.formatNote)}</p></details>${alerts.length?`<h4>Confirm before filing</h4><ul>${alerts.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}<p>Questions about this notice: <a href="mailto:aml@bma.bm">aml@bma.bm</a>. The BMA decides document acceptability.</p>`;
 }
 function storageSnapshot(){
@@ -810,12 +833,39 @@ function focusHeading(root){
   const heading=root.querySelector("h1,h2,h3");
   if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true});}
 }
-function showOnly(id){ SECTIONS.forEach(s=>document.getElementById(s).classList.toggle("hidden", s!==id)); window.scrollTo(0,0); focusHeading(document.getElementById(id)); }
+function setMenu(open){
+  const toggle=document.getElementById('navToggle');
+  toggle.setAttribute('aria-expanded',String(open));
+  toggle.textContent=open?'Close':'Menu';
+}
+window.addEventListener?.('keydown',e=>{
+  if(e.key==='Escape' && document.getElementById('navToggle').getAttribute('aria-expanded')==='true'){
+    setMenu(false);document.getElementById('navToggle').focus();
+  }
+});
+window.addEventListener?.('focusin',e=>{if(!e.target.closest('header'))setMenu(false);});
+function showOnly(id){
+  setMenu(false);
+  SECTIONS.forEach(s=>document.getElementById(s).classList.toggle("hidden", s!==id));
+  document.querySelectorAll('#siteNav button').forEach((button,i)=>{
+    if(['landing','wizard','saved','kbadmin'][i]===id)button.setAttribute('aria-current','page');
+    else button.removeAttribute('aria-current');
+  });
+  window.scrollTo(0,0);focusHeading(document.getElementById(id));
+}
 function announce(message){ const el=document.getElementById("appStatus");el.textContent=message;el.classList.toggle("hidden",!message); }
 function openDialog(id){ const el=document.getElementById(id);el.classList.remove("hidden");el.showModal(); }
 function closeDialog(id){ document.getElementById(id).close(); }
 function goHome(){ showOnly("landing"); }
+function startWithObjective(mode){
+  const choice=document.querySelector('.choice[data-mode="'+mode+'"] input');
+  startWizard();
+  if(choice){choice.checked=true;pickMode(choice.closest('.choice'));}
+}
 function startWizard(){
+  // Discard the previous assessment's controls before toStep reads the form.
+  document.getElementById("factsForm").replaceChildren();
+  document.getElementById("taskType").replaceChildren();
   Object.assign(state,{entityType:"",entityClass:"",fye:"",mode:"",task:"",focus:[],facts:{},study:{}});studyChanged={};
   document.getElementById("entityType").value="";
   document.getElementById("fye").value="";
@@ -1236,7 +1286,10 @@ function clFilterText(tid,t){
   const facts=(t.checklist.facts||[]).map(f=>f.label+' '+(f.options.find(([x])=>x===studyFact(tid,f.id))?.[1]||'Not sure'));
   return 'Shown: '+(shown.join(', ')||'none')+'. Grouped by '+({stage:'stage',owner:'typical owner',basis:'basis'}[v.group])+'.'+(facts.length?' Study filters: '+facts.join('; ')+'.':'');
 }
-function clMetaLine(){return 'Knowledge base v'+KB.version+' · generated '+new Date().toISOString().slice(0,10)+' · profile: '+entityLabel();}
+// Keep the printed checklist and footer on one report date even across midnight.
+let reportGeneratedOn='';
+function localReportDate(){return new Date().toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});}
+function clMetaLine(){return 'Knowledge base v'+KB.version+' · generated '+(reportGeneratedOn||localReportDate())+' · profile: '+entityLabel();}
 function clContextNotes(tid,t){
   const cl=t.checklist;let html='';
   if(cl.effective)html+=`<p class="profile-meta">${esc(cl.effective.note)} For this profile: ${esc(profileLongDate(state.entityType==='bank'?cl.effective.bank:cl.effective.default))}.</p>`;
@@ -1422,7 +1475,8 @@ function renderResults(fromSaved){
   if(!validInputs(state)){announce("Assessment inputs are invalid. Start a new assessment.");return;}
   usedEntryIds=[]; legalPendingSeen=false;
   const akb=activeKB();
-  const today=new Date().toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});
+  const today=localReportDate();
+  reportGeneratedOn=today;
   const modeName={MAP:"Regulatory Landscape Overview",DISTIL:"Obligations & Filing Guidance",EXECUTE:"Application Preparation"}[state.mode];
   let n=0; const num=()=>{n++;return `<span class="n">${n}</span>`;};
 
@@ -1481,7 +1535,7 @@ function renderResults(fromSaved){
   }
 
   if(state.mode==="DISTIL"){
-    html+=`<div class="card"><h3>${num()}Filing & Reporting Calendar</h3>
+    html+=`<div class="card filing-card"><h3>${num()}Filing & Reporting Calendar</h3>
       <table><thead><tr><th>Filing / Return</th><th>Frequency</th><th>Statutory Deadline</th>${state.fye?"<th>Computed Due Date</th>":""}<th>Status</th></tr></thead><tbody>`+
       filings.map(f=>{
         const deadline=deadlineFor(f),cd=deadline.date?deadline.date.toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}):null;
@@ -1565,6 +1619,7 @@ function renderResults(fromSaved){
       `<div class="callout c-warn" style="margin-top:10px"><span class="ci">⚠</span><span><b>Illustrative content, not legally reviewed; not for operational reliance.</b> The content has not been reviewed by a lawyer or by the BMA, and no external legal sign-off is claimed. Local imported review labels are user-supplied and do not constitute endorsement.</span></div>`;
   }
   reportContext={inputs:JSON.parse(JSON.stringify(state)),kb:JSON.parse(JSON.stringify(akb)),filings:JSON.parse(JSON.stringify(filings)),entryIds:[...usedEntryIds]};
+  window.navigatorViews?.report(r,reportContext);
   reopenNotice="";
   showOnly("results");announce(storageMessage);
   for(let i=1;i<=4;i++){const s=document.getElementById("st"+i);s.classList.toggle("done",i<4);s.classList.toggle("active",i===4);if(i===4)s.setAttribute("aria-current","step");else s.removeAttribute("aria-current");}
@@ -1587,7 +1642,7 @@ function enhanceTables(root){
   root.querySelectorAll("table").forEach((table,i)=>{
     const heading=table.closest(".card")?.querySelector("h3");
     const label=(heading?.textContent||"Assessment records").replace(/^(\d+)(?=[A-Za-z])/,'$1. ');
-    const n=seen[label]=(seen[label]||0)+1,stacked=root.id==='results'&&state.mode!=='MAP';
+    const n=seen[label]=(seen[label]||0)+1,stacked=root.id==='results'&&state.mode!=='MAP'||root.id==='saved';
     const wrap=document.createElement("div");wrap.className="table-scroll";wrap.tabIndex=0;wrap.setAttribute("role","region");wrap.setAttribute("aria-label",label+(n>1?` (table ${n})`:"")+(stacked?"":" — scroll horizontally if needed"));
     table.before(wrap);wrap.append(table);
     table.querySelectorAll("thead th").forEach(th=>th.setAttribute("scope","col"));
@@ -1751,7 +1806,7 @@ function showSaved(){
     (list.length?`<div class="card"><table><thead><tr><th>Date</th><th>Prepared by</th><th>Entity</th><th>Mode</th><th>KB version</th><th>Actions</th></tr></thead><tbody>${list.map(r=>`<tr><td>${esc(new Date(r.saved_at).toLocaleString('en-GB'))}</td><td>${esc(r.prepared_by)}</td><td>${esc(r.inputs.entityType==='insurer'?KB.insurerClasses[r.inputs.entityClass]:r.inputs.entityType)}</td><td>${esc(r.mode||r.inputs.mode)}</td><td>${esc(r.kb_version)}</td><td><div class="actions"><button class="btn btn-ghost btn-sm" data-reopen="${esc(r.id)}">Re-open</button><button class="btn btn-ghost btn-sm" data-delete="${esc(r.id)}">Delete</button></div></td></tr>`).join('')}</tbody></table></div>`:'<div class="card"><p>No saved assessments yet. Generate results and choose Save this assessment.</p></div>');
   root.querySelectorAll('[data-reopen]').forEach(button=>button.addEventListener('click',()=>reopenAssessment(button.dataset.reopen)));
   root.querySelectorAll('[data-delete]').forEach(button=>button.addEventListener('click',()=>deleteAssessment(button.dataset.delete)));
-  enhanceTables(root);showOnly('saved');announce(storageMessage);
+  enhanceTables(root);window.navigatorViews?.saved(root,list);showOnly('saved');announce(storageMessage);
 }
 function deleteAssessment(id){
   if(!confirm('Delete this local bookmark? Export first if you need a copy.'))return;
@@ -1799,6 +1854,7 @@ function showKbAdmin(){
     <div class="actions no-print" style="margin-top:20px">${kb.overlay?'<button class="btn btn-ghost btn-sm" onclick="exportOverlay()">Export overlay (JSON)</button><button class="btn btn-ghost btn-sm" onclick="clearOverlay()">Remove overlay</button>':''}${storageMessage?'<button class="btn btn-ghost btn-sm" onclick="recoverOverlay()">Export stored overlay for recovery</button><button class="btn btn-ghost btn-sm" onclick="clearOverlay()">Remove stored overlay</button>':''}<button class="btn btn-primary btn-sm" onclick="startWizard()">New Assessment</button></div>`;
   document.getElementById('kbFragment').addEventListener('input',invalidatePreview);
   document.getElementById('kbFile').addEventListener('change',event=>loadKbFile(event.target));
+  window.navigatorViews?.library(root,kb);
   showOnly('kbadmin');announce(storageMessage||migrationNotice);
 }
 function exportExample(){downloadText(JSON.stringify({version:KB.version+'+example',entries:[KB.entries.find(e=>e.id==='filing-sfs-sfr-4m')||KB.entries.find(e=>e.topic==='filing')]},null,2),'application/json','kb-example.json');}
@@ -1868,6 +1924,11 @@ async function copyTemplate(button){
 }
 
 /* ---------- Legacy credential removal (explicit local user action only) ---------- */
+function openNavSettings(){
+  const menu=document.getElementById('navToggle');
+  if(menu.getAttribute('aria-expanded')==='true')menu.focus();
+  openSettings();
+}
 function openSettings(){document.getElementById("apiKeyStatus").textContent="";openDialog("settingsModal");document.getElementById("settingsClose").focus();}
 function closeSettings(){ closeDialog("settingsModal"); }
 function clearLegacyKey(){
