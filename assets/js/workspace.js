@@ -13,6 +13,9 @@ window.navigatorViews=(()=>{
   const longDate=date=>date.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
   // Only the dated, shipped consultation records get this presentation.
   const consultationIds=new Set(['rec-cp-code-group-2026','rec-cp-resolution-2026','rec-cp-ai-2026','rec-cp-pspi-2026']);
+  // The BMA has answered this consultation; the final instruments are still to be confirmed.
+  const respondedIds=new Set(['rec-cp-code-group-2026']);
+  const proposalLabel=e=>respondedIds.has(e.id)?'BMA response issued · Confirm final instrument':'Consultation · Proposal';
   const proposal=e=>e&&!e.imported&&consultationIds.has(e.id);
   const commentNote=()=>node('span','proposal-note','Comment dates are excluded from the filing calendar. Check the latest official position.');
   let observer;
@@ -43,7 +46,7 @@ window.navigatorViews=(()=>{
           const entry=recent[i];
           if(proposal(entry)){
             row.classList.add('proposal');
-            row.cells[0].prepend(node('span','proposal-tag','Consultation · Proposal'));
+            row.cells[0].prepend(node('span','proposal-tag',proposalLabel(entry)));
             row.cells[2].append(commentNote());
           }
         });
@@ -174,7 +177,7 @@ window.navigatorViews=(()=>{
       const meta=node('span','row-meta',topics[e.topic]+' · Reviewed '+fmtD(e.last_reviewed)+(e.imported?' · User-supplied local content':''));
       const badges=node('span','');badges.innerHTML=BADGE[e.verification]+srcPill(e);
       if(e.review_due<new Date().toISOString().slice(0,10))badges.append(node('span','badge b-ver','Review overdue'));
-      if(proposal(e))badges.append(node('span','proposal-tag','Consultation · Proposal'));
+      if(proposal(e))badges.append(node('span','proposal-tag',proposalLabel(e)));
       const name=node('span','row-name',title);name.append(meta);
       summary.append(name,badges);
       info.append(node('p','scope-line',scope),node('p','',e.text));

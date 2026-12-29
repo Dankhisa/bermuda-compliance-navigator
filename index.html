@@ -123,7 +123,7 @@
   ul.tick li::before{content:"☐";color:var(--navy);font-size:15px;top:7px}
 
   .callout{border-radius:10px;padding:16px 18px;font-size:13.5px;margin-top:14px;display:flex;gap:12px}
-  .callout .ci{font-size:17px;line-height:1.2}
+  .callout .ci{flex:none;font-size:17px;line-height:1.2}
   .c-warn{background:var(--amber-bg);border:1px solid #ecd9a8;color:#5c4300}
   .c-danger{background:var(--red-bg);border:1px solid #eec4c4;color:#6e181b}
   .c-info{background:#eaf0f8;border:1px solid #ccd9ec;color:var(--navy)}
@@ -475,12 +475,12 @@
 
 <footer>
   <div class="fwrap">
-    <p><b>Created by Daniel Khisa.</b> <a href="https://dankhisa.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Daniel Khisa — portfolio</a> · <a href="https://www.bma.bm" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Bermuda Monetary Authority website (external; this tool is not affiliated with the BMA)</a> · Educational portfolio project · Updated <time id="kbUpdated" datetime="2026-12-08">8 December 2026</time>. Original KB research: 2 July 2026; individual entries carry their own review dates.</p>
+    <p><b>Created by Daniel Khisa.</b> <a href="https://dankhisa.github.io/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Daniel Khisa — portfolio</a> · <a href="https://www.bma.bm" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Bermuda Monetary Authority website (external; this tool is not affiliated with the BMA)</a> · Educational portfolio project · Updated <time id="kbUpdated" datetime="2026-12-29">29 December 2026</time>. Original KB research: 2 July 2026; individual entries carry their own review dates.</p>
     <b>Disclaimer.</b> This tool provides general information only, generated from a static knowledge base as at the date shown on each report. It is not legal, regulatory, actuarial, tax, or other professional advice, and it does not create an adviser–client relationship. Regulatory requirements, fees, forms, and deadlines change. Before acting or filing, verify every obligation against the current consolidated Bermuda legislation, the Bermuda Monetary Authority's Rules, Codes of Conduct, and Guidance Notes (<b>bma.bm</b>), and obtain professional advice appropriate to your circumstances. Where an item is marked "Verify" or "Unverified", confirmation against primary sources is required.
   </div>
 </footer>
 
-<script src="kb.js?v=2.12.0-rc.3"></script>
+<script src="kb.js?v=2.12.1"></script>
 <script>
 (function(){const el=document.getElementById("kbUpdated");if(el&&typeof KB!=="undefined"&&/^\d{4}-\d{2}-\d{2}$/.test(KB.release_date||"")){el.setAttribute("datetime",KB.release_date);el.textContent=new Date(KB.release_date+"T00:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});}})();
 /* =========================================================================
@@ -691,6 +691,7 @@ const FACT_OPTIONS={
  amlRfi:[['unknown','Not sure'],['yes','AML/ATF regulated financial institution'],['no','Not an AML/ATF regulated financial institution']],
  keyVetting:[['unknown','Not sure'],['yes','Application involves BMA Key Person vetting'],['no','No Key Person vetting involved']],
  completeBefore:[['unknown','Not sure'],['yes','Complete application received before 1 October 2026'],['no','Not received in full before 1 October 2026']],
+ activeKeyPerson:[['unknown','Not sure'],['yes','Already an active Key Person at a BMA-regulated institution'],['no','Not currently an active Key Person']],
  pccSubmission:[['unknown','Not sure'],['new','New application / Key Person'],['change','Change to a Key Person'],['other','Other — confirm with BMA']],
  pccResidence:[['unknown','Not yet reviewed'],['ready','Three-year history reviewed; relevant countries identified'],['uncertain','Ordinary residence or six-month threshold uncertain']],
  pccAge:[['unknown','Not yet checked'],['current','Each certificate no more than 12 months old at submission'],['old','One or more certificates older than 12 months']],
@@ -699,7 +700,7 @@ const FACT_OPTIONS={
  filingType:[['unknown','Not sure'],['statutory','Statutory statements / return — s.17(4)'],['bscr','BSCR only — s.6C'],['other','CISSA / GAAP / FCR — s.6C'],['combined','More than one filing']]
 };
 const FACT_LABELS={investmentLicence:'Investment business licence',domestic:'Domestic insurance business',recovery:'Recovery planning designation',amlRfi:'AML/ATF status',keyVetting:'Key Person vetting',completeBefore:'PCC transitional condition',shares:'Insurer or relevant parent share status',filingType:'Filing being extended'};
-Object.assign(FACT_LABELS,{pccSubmission:'Key Person submission',pccResidence:'Residence-history preparation',pccAge:'Certificate age at submission',pccDocument:'Document availability and format'});
+Object.assign(FACT_LABELS,{activeKeyPerson:'Current Key Person status',pccSubmission:'Key Person submission',pccResidence:'Residence-history preparation',pccAge:'Certificate age at submission',pccDocument:'Document availability and format'});
 function fact(key,inputs=state){return inputs.facts?.[key]||'unknown';}
 function appDate(inputs=state){return inputs.facts?.applicationDate||new Date().toISOString().slice(0,10);}
 function relevantFacts(){
@@ -711,14 +712,14 @@ function relevantFacts(){
   if(['newlicence','controller','approvedperson'].includes(state.task))keys.push('amlRfi','keyVetting','completeBefore');
   if(state.task==='controller')keys.push('shares');
  }else keys.push('amlRfi','keyVetting','completeBefore');
- if(keys.includes('amlRfi')&&fact('amlRfi')==='yes'&&fact('keyVetting')==='yes'&&fact('completeBefore')!=='yes')keys.push('pccSubmission','pccResidence','pccAge','pccDocument');
+ if(keys.includes('amlRfi')&&fact('amlRfi')==='yes'&&fact('keyVetting')==='yes'&&fact('completeBefore')!=='yes'){keys.push('activeKeyPerson');if(!pccExempt())keys.push('pccSubmission','pccResidence','pccAge','pccDocument');}
  return keys;
 }
 function renderFacts(){
  const root=document.getElementById('factsForm');if(!root)return;
  root.innerHTML=relevantFacts().map(k=>`<label class="fld" for="fact-${k}">${esc(FACT_LABELS[k])}</label><select id="fact-${k}">${FACT_OPTIONS[k].map(([v,t])=>`<option value="${v}"${fact(k)===v?' selected':''}>${esc(t)}</option>`).join('')}</select>`).join('')+
  (state.mode==='EXECUTE'?`<label class="fld" for="fact-applicationDate">Planned submission date (optional; defaults to today)</label><input type="date" id="fact-applicationDate" value="${esc(state.facts?.applicationDate||'')}">`:'');
- ['amlRfi','keyVetting','completeBefore'].forEach(k=>{const el=document.getElementById('fact-'+k);if(el)el.addEventListener('change',()=>{readFacts();renderFacts();document.getElementById('fact-'+k)?.focus();});});
+ ['amlRfi','keyVetting','completeBefore','activeKeyPerson'].forEach(k=>{const el=document.getElementById('fact-'+k);if(el)el.addEventListener('change',()=>{readFacts();renderFacts();document.getElementById('fact-'+k)?.focus();});});
 }
 function readFacts(){
  state.facts=state.facts||{};
@@ -737,12 +738,17 @@ function eligible(e,inputs=state){
  if(kind==='pcc'&&(fact('amlRfi',inputs)==='no'||fact('keyVetting',inputs)==='no'))return false;
  return true;
 }
+// The BMA notice of 18 December 2026 exempts people who are already active Key Persons.
+const PCC_EXEMPT_FROM='2026-12-18';
+function pccExempt(inputs=state){return fact('activeKeyPerson',inputs)==='yes'&&appDate(inputs)>=PCC_EXEMPT_FROM;}
 function pccStatus(inputs=state){
  if(fact('amlRfi',inputs)==='no'||fact('keyVetting',inputs)==='no')return 'The selected facts do not activate this PCC notice. Verify the classification; other fit-and-proper requirements remain separate.';
  if(fact('completeBefore',inputs)==='yes')return 'Transitional exception: applications received in full before 1 October 2026 are not subject to this notice. Confirm the actual receipt/completeness facts.';
  if(appDate(inputs)<'2026-10-01')return 'Upcoming requirement from 1 October 2026. Only applications actually received in full before that date fall within the exception; a planned early submission alone is not enough.';
- if(fact('amlRfi',inputs)==='yes'&&fact('keyVetting',inputs)==='yes'&&fact('completeBefore',inputs)==='no')return 'Applicable on the selected facts: include Police Clearance Certificate documentation under the BMA notice from 1 October 2026. Confirm certificate age, residence-country coverage and any approved substitute.';
- return 'Conditional: confirm AML/ATF-RFI status, Key Person vetting and whether the application was received in full before 1 October 2026 before treating the PCC requirement as applicable.';
+ if(pccExempt(inputs))return 'Exemption on the selected facts: from 18 December 2026 the BMA does not require a certificate from a person who is currently an active Key Person at a BMA-regulated institution. Confirm that status at the time of appointment; other fit-and-proper requirements remain separate.';
+ const inScope=fact('amlRfi',inputs)==='yes'&&fact('keyVetting',inputs)==='yes'&&fact('completeBefore',inputs)==='no';
+ if(inScope&&(fact('activeKeyPerson',inputs)==='no'||appDate(inputs)<PCC_EXEMPT_FROM))return 'Applicable on the selected facts: include Police Clearance Certificate documentation under the BMA notices. Confirm certificate age, residence-country coverage and any approved substitute.';
+ return 'Conditional: confirm AML/ATF-RFI status, Key Person vetting, whether the application was received in full before 1 October 2026 and whether the person is already an active Key Person at a BMA-regulated institution before treating the PCC requirement as applicable.';
 }
 // Keep the historical 2026 reference visible while the 2027 basis is verified.
 const FEE_SCHEDULE_YEAR=2026,FEE_CARRIED_YEAR=2027;
@@ -785,16 +791,18 @@ function presentationEntry(entry){
  if(['task-controller','conseq-controller'].includes(e.id))e.text+=' '+controllerContext();
  if(e.data.rows)e.data.rows=e.data.rows.filter(r=>!r.scope||r.scope.includes(state.entityClass));
  if(e.fee_year===FEE_SCHEDULE_YEAR&&feeYearStatus(appDate().slice(0,4))==='carried'){
-  e.text=FEE_CARRIED_NOTE+' Statutory penalties have a separate legislative basis and also require confirmation. '+e.text;e.verification='verify';
+  const note=FEE_CARRIED_NOTE+' Statutory penalties have a separate legislative basis and also require confirmation.';
+  e.text=e.topic==='consequence'?e.text+' '+note:note+' '+e.text;e.verification='verify';
  }else if(e.fee_year&&appDate().slice(0,4)!==String(e.fee_year)){
-  e.text='FEE YEAR NOT SUPPORTED — fee references below use the '+e.fee_year+' schedule, not a current quote. Statutory penalties have a separate legislative basis and also require confirmation. '+e.text;e.verification='verify';
+  const note='FEE YEAR NOT SUPPORTED — fee references in this entry use the '+e.fee_year+' schedule, not a current quote. Statutory penalties have a separate legislative basis and also require confirmation.';
+  e.text=e.topic==='consequence'?e.text+' '+note:note+' '+e.text;e.verification='verify';
   if(e.data.fee)e.data.fee={t:'Current fee not established for this submission year. Verify the applicable schedule.',ver:'unverified'};
  }
  return e;
 }
 function contextCard(){
  const unknown=relevantFacts().filter(k=>fact(k)==='unknown').map(k=>FACT_LABELS[k]);
- return `<div class="card"><h3>Report scope &amp; assumptions</h3><p>${state.entityType==='insurer'?'Selected single insurer class; entity exemptions and directions must be checked. IILT, other innovative classes, groups and dual registrations are unsupported profiles.':'Framework-level sector coverage. Insurer application workflows and sector-specific fees are unavailable.'}</p><p>${unknown.length?'Unconfirmed: '+esc(unknown.join(', '))+'. Conditional entries are not confirmed obligations.':'Selected conditions are self-reported; verify them before acting.'}</p><p>Year-end estimates are limited to supported 2025–2026 reporting periods. Fee references use the 2026 schedule; for 2027, those figures are historical references pending confirmation of the applicable amount and commencement. See the <a href="SOURCES.md#2027-insurance-fee-transition" target="_blank" rel="noopener noreferrer">2027 fee source note</a>. Event-driven and unresolved deadlines are omitted from calendar exports. Consultations are proposals. Bermuda corporate income tax (Corporate Income Tax Act 2023, administered by CITA) returns and instalment payments are not covered; confirm group scope and dates with CITA guidance and your tax advisers.</p><p><a href="VERIFICATION.md" target="_blank" rel="noopener noreferrer">Verification record and coverage limits</a></p></div>`;
+ return `<div class="card"><h3>Report scope &amp; assumptions</h3><p>${state.entityType==='insurer'?'Selected single insurer class; entity exemptions and directions must be checked. IILT, other innovative classes, groups and dual registrations are unsupported profiles.':'Framework-level sector coverage. Insurer application workflows and sector-specific fees are unavailable.'}</p><p>${unknown.length?'Unconfirmed: '+esc(unknown.join(', '))+'. Conditional entries are not confirmed obligations.':'Selected conditions are self-reported; verify them before acting.'}</p><p>Year-end estimates are limited to supported 2025–2026 reporting periods. Fee references use the 2026 schedule; for 2027, those figures are historical references pending confirmation of the applicable amount and commencement. The Bermuda Monetary Authority Amendment Act 2026 repeals the Fifth Schedule, which sets the insurance fees, from 1 January 2027. Its replacement fees start on a day to be appointed by Gazette notice (<a href="https://www.bermudalaws.bm/Laws/Annual%20Law/Acts/2026/Bermuda%20Monetary%20Authority%20Amendment%20Act%202026" target="_blank" rel="noopener noreferrer">sections 3, 4 and 6</a>). Event-driven and unresolved deadlines are omitted from calendar exports. Consultations are proposals. Bermuda corporate income tax (Corporate Income Tax Act 2023, administered by CITA) returns and instalment payments are not covered; confirm group scope and dates with CITA guidance and your tax advisers.</p><p><a href="VERIFICATION.md" target="_blank" rel="noopener noreferrer">Verification record and coverage limits</a></p></div>`;
 }
 function taskPccCard(){
  if(state.mode!=='EXECUTE'||!['newlicence','controller','approvedperson'].includes(state.task)||state.entityType!=='insurer')return '';
@@ -802,7 +810,7 @@ function taskPccCard(){
  use(e);return `<div class="card"><h3>Key Person documentation</h3><p>${BADGE.verify} <b>${esc(pccStatus())}</b></p>${pccPreparation(e)}${revMeta(e)}</div>`;
 }
 function pccPreparation(e){
- if(fact('amlRfi')!=='yes'||fact('keyVetting')!=='yes'||fact('completeBefore')==='yes')return '';
+ if(fact('amlRfi')!=='yes'||fact('keyVetting')!=='yes'||fact('completeBefore')==='yes'||pccExempt())return '';
  const d=e.data.pcc;if(!d)return `<p>${esc(e.text)}</p>`;
  const alerts=[];
  if(fact('pccAge')==='old')alerts.push('One or more certificates are older than 12 months at submission: arrange current evidence.');
@@ -810,7 +818,7 @@ function pccPreparation(e){
  if(fact('pccDocument')==='unavailable')alerts.push('Contact the BMA early about a substitute. Do not treat a proposed substitute as accepted.');
  if(fact('pccDocument')!=='confirmed')alerts.push('Confirm the competent issuer, document coverage, language and any authentication requirements before relying on the document.');
  if(fact('pccSubmission')==='other')alerts.push('Key Person vetting is marked confirmed. Ask the BMA which form and submission channel to use for this route.');
- return `<h4>BMA notice requirements</h4><p>${esc(d.requirement)}</p><p><b>Effective 1 October 2026.</b> ${esc(d.transition)}</p><details><summary>Preparing documents — practical checklist</summary><p>Preparation prompts below are not additional BMA mandates. Keep your residence history and documents outside this tool.</p><ul class="list">${d.preparation.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><p>${esc(d.formatNote)}</p></details>${alerts.length?`<h4>Confirm before filing</h4><ul>${alerts.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}<p>Questions about this notice: <a href="mailto:aml@bma.bm">aml@bma.bm</a>. The BMA decides document acceptability.</p>`;
+ return `<h4>BMA notice requirements</h4><p>${esc(d.requirement)}</p><p><b>In force since 1 October 2026; narrowed on 18 December 2026.</b> ${esc(d.transition)}</p><details><summary>Preparing documents — practical checklist</summary><p>These prompts combine points from the BMA Guidance Note with practical suggestions. The suggestions are not additional BMA mandates. Keep your residence history and documents outside this tool.</p><ul class="list">${d.preparation.map(t=>`<li>${esc(t)}</li>`).join('')}</ul><p>${esc(d.formatNote)}</p></details>${alerts.length?`<h4>Confirm before filing</h4><ul>${alerts.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}<p>Questions about this notice: <a href="mailto:aml@bma.bm">aml@bma.bm</a>. The BMA decides document acceptability.</p>`;
 }
 function storageSnapshot(){
  try{return JSON.stringify([localStorage.getItem(OVERLAY_KEY),localStorage.getItem(LEGACY_OVERLAY_KEY)]);}
@@ -1471,7 +1479,7 @@ function renderResults(fromSaved){
     if(state.mode==='MAP')state.focus=[...document.querySelectorAll("#focusChecks input:checked")].map(i=>i.value);
     state.task=document.getElementById("taskType").value;
   }
-  if(KB.version!=="2.12.0"||KB.app_version!=="2.12.0"){announce("Application and knowledge-base versions differ. Reload both assets before generating a report.");return;}
+  if(KB.version!=="2.12.1"||KB.app_version!=="2.12.1"){announce("Application and knowledge-base versions differ. Reload both assets before generating a report.");return;}
   if(!validInputs(state)){announce("Assessment inputs are invalid. Start a new assessment.");return;}
   usedEntryIds=[]; legalPendingSeen=false;
   const akb=activeKB();
@@ -1605,7 +1613,7 @@ function renderResults(fromSaved){
       : ["Verify each item marked “Verify” or “Unverified” against current legislation, Rules, Codes, and Guidance Notes on bma.bm (owner: compliance).","Map each filing to an owner and diarise deadlines with adequate lead time for board and auditor/actuary sign-off (owner: CCO).","Review the applicable governance expectations with the board and document responses (owner: company secretary / board).","Use Regulatory landscape overview to inspect the detailed governing instruments and selected changes for this entity (owner: compliance).","Obtain professional advice on any item involving interpretation, discretion, or material exposure (owner: board)."];
   html+=`<div class="card report-next-steps"><h3>${num()}Recommended Next Steps</h3><ol style="padding-left:22px;font-size:14px">${steps.map(s=>`<li style="padding:5px 0">${s}</li>`).join("")}</ol></div>`;
 
-  html+=`<div class="callout c-info" style="margin-top:20px"><span class="ci">§</span><span><b>Disclaimer.</b> This output is general information generated ${today} from knowledge base v${esc(akb.version)} (as at ${fmtD(akb.as_at)}), not legal, regulatory, actuarial, or professional advice. Requirements change; verify all obligations, deadlines, fees, and forms against current Bermuda legislation and BMA Rules, Codes, and Guidance Notes (bma.bm), and obtain professional advice before acting or filing. This Navigator is an independent educational project and is not issued, endorsed or approved by the Bermuda Monetary Authority.</span></div>`;
+  html+=`<div class="callout c-info" style="margin-top:20px"><span class="ci">§</span><span><b>Disclaimer.</b> This output is general information generated ${today} from knowledge base v${esc(akb.version)} (last updated ${fmtD(KB.release_date)}; each entry carries its own review date), not legal, regulatory, actuarial, or professional advice. Requirements change; verify all obligations, deadlines, fees, and forms against current Bermuda legislation and BMA Rules, Codes, and Guidance Notes (bma.bm), and obtain professional advice before acting or filing. This Navigator is an independent educational project and is not issued, endorsed or approved by the Bermuda Monetary Authority.</span></div>`;
 
 
 

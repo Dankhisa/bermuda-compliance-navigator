@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## v2.12.1 — candidate, 29 December 2026
+
+Updates police clearance and fee guidance after BMA and Bermuda legislation published in December 2026. No change to fee amounts, calendar calculations, filing eligibility or the CI and SPI profiles. The owner accepted each change on 28 or 29 December 2026 as editorial copy; no counsel sign-off or legal opinion is claimed.
+
+- **Police clearance certificates** (`gov-key-person-pcc`, topic card and checklist, NAV-20261221-01): from 18 December 2026 the BMA does not require a certificate from a person who is currently an active Key Person at a BMA-regulated institution. The appointment request asks for that status and applies the exemption only to submissions dated 18 December 2026 or later. The BMA's Guidance Note is now cited; it calls for a certified translation where a certificate is not in English, which replaces an earlier statement that none was prescribed. The checklist grows from 31 to 35 items.
+- **BMA Amendment Act 2026** (`rec-bma-amendment-act-2026`, new, NAV-20261102-02): the Act (2026:47) repeals the Fifth Schedule to the BMA Act 1969, which sets the Insurance Act fees, from 1 January 2027. The rest of the Act, including the replacement fees, starts on a day to be appointed by Gazette notice.
+- **2027 fee note** (NAV-20261221-02): on consequence cards the note follows the breach trigger instead of displacing it. The same order applies from 2028.
+- **Fee schedule label** (NAV-20261221-05): six Insurance Act fee entries name the Fifth Schedule; other sectors keep the Fourth. Amounts are unchanged.
+- **Asset and liability statement** (`rec-cde2025`, NAV-20261228-01): mentions the BMA's template and instructions for the 2026 year-end.
+- **Consultation records** (NAV-20261221-04, NAV-20261214-01): the Code of Conduct item is tagged as a BMA response awaiting the final instrument; two closed consultations are due for review by 31 March 2027.
+- **Display** (NAV-20261221-03, -06, -07): reports state the knowledge-base release date and that each entry has its own review date; callout icons keep their width on phones; the 2027 fee explanation appears in the report.
+
 ## Interface 3.0.0-rc.3 — 19 December 2026
 
 Updated the Prudent Person Principle material and resolution consultation status against BMA publications. Clarified the basis of historical fee figures for 2027 submissions and aligned the police-clearance route guidance. Existing calendar calculations and filing eligibility are unchanged. See SOURCES.md for the fee transition.

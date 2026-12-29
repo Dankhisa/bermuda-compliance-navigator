@@ -1,8 +1,22 @@
 # Verification and coverage — interface 3.0.0-rc.3
 
-The visual review covered eight viewport sizes, automated accessibility checks, PDF samples and browser journeys in Chrome, Edge, Firefox and WebKit. The redesigned beta passed 115 existing tests and 107 comparisons with 2.12.0. These checks measure software behaviour. They do not establish regulatory accuracy. The data review history below applies to the unchanged 2.12.0 knowledge base.
+The visual review covered eight viewport sizes, automated accessibility checks, PDF samples and browser journeys in Chrome, Edge, Firefox and WebKit. The redesigned beta passed 115 existing tests and 107 comparisons with 2.12.0. These checks measure software behaviour. They do not establish regulatory accuracy. They were run on the 2.12.0 knowledge base; the 2.12.1 checks follow.
 
 The desktop 2× visual comparison detected slight headline raster differences after animation. The compass matched the still. Physical Safari, manual assistive technology testing and live performance remain unverified.
+
+## 2.12.1 candidate checks — 29 December 2026
+
+Changes as listed in CHANGELOG.md. The owner accepted each change on 28 or 29 December 2026 as editorial copy; no counsel sign-off or legal opinion is claimed. Not published.
+
+**Observed on the local candidate (29 December 2026):**
+- `node tests/regression.test.cjs`: **121 tests, 121 pass, 0 fail, 0 skipped** (interface 3.0.0-rc.3: 115). Five new tests were run against the earlier code and failed there; the sixth (fee note order) failed before its own change.
+- Unchanged from the live release: the CI, SPI and other class profiles, and 93 of the original 161 entries. Calendar dates and titles matched in 24 of 24 combinations of eight profiles and three year ends (48 lines compared).
+- Fee note: with the clock set to January 2027 and January 2028, the breach trigger comes first on all four affected consequence cards for Classes E, 3A and 1. The live release put the note first.
+- Police clearance: the exemption appears for a current active Key Person from 18 December 2026 and not for 17 December; an unknown status stays conditional.
+- Chrome: five reports (Class E overview and filings, two appointment requests, bank overview) at 1280 and 390 px: no automated axe WCAG A or AA violations, no horizontal overflow, no page or console errors. The same five printed to PDF with no blank pages.
+- Sources read on 29 December 2026 are listed in SOURCES.md.
+
+**Not checked in this pass:** 16 of the 21 fee pages in the enacted Act; the Official Gazette itself; the BMA's 2026 year-end handbooks; other browsers; manual assistive technology; import and recovery of saved data; direct-file use; the live site (not published).
 
 ## 2.12.0 candidate checks — 8 December 2026
 
