@@ -1,9 +1,9 @@
 /* Static educational knowledge base. Original research and per-entry review dates are preserved. See VERIFICATION.md. */
 const KB = {
-  "version": "2.12.0",
+  "version": "2.12.1",
   "as_at": "2026-07-02",
   "generated": "2026-07-02",
-  "app_version": "2.12.0",
+  "app_version": "2.12.1",
   "schema": {
     "required": [
       "id",
@@ -629,7 +629,7 @@ const KB = {
         "classE"
       ],
       "topic": "framework",
-      "text": "All Class C, D and E insurers other than those carrying on domestic business (confirm mixed-business treatment) must prepare and file an asset and liability statement as part of the year-end filing; BMA published the template and completion instructions in February 2026.",
+      "text": "All Class C, D and E insurers other than those carrying on domestic business (confirm mixed-business treatment) must prepare and file an asset and liability statement as part of the year-end filing; the BMA published a template and completion instructions in February 2026 and versions for the 2026 year-end on 18 December 2026.",
       "citation": "Class C/D/E Solvency Requirement Amendment Rules 2025",
       "source": {
         "type": "legislation",
@@ -646,12 +646,20 @@ const KB = {
         "instrument": "Insurance (Prudential Standards) (Class C, D and E Solvency Requirement) Amendment Rules 2025",
         "effective": "1 January 2026"
       },
-      "editorial_updated": "2026-09-21",
+      "editorial_updated": "2026-12-29",
       "rule": {
         "kind": "als"
       },
-      "revision": "2.2.0",
-      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off."
+      "revision": "2.12.1",
+      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off. 29 December 2026 (NAV-20261228-01): the 2026 template and instructions were found on the BMA reporting-forms page; pages 1–3 of the 9-page instructions were read.",
+      "sources": [
+        {
+          "type": "bma-guidance",
+          "name": "BMA Asset and Liability Statement — 2026 Completion Instructions (uploaded 18 December 2026)",
+          "url": "https://cdn.bma.bm/documents/2026-12-18-10-51-29-Bermuda-Monetary-Authoriity---Asset-and-Liability-Statements---2026-Completion-Instructions.pdf",
+          "published": "2026-12-18"
+        }
+      ]
     },
     {
       "id": "rec-opres",
@@ -764,7 +772,7 @@ const KB = {
       "citation": "BMA Fees Effective 1 January 2026",
       "source": {
         "type": "bma-primary",
-        "name": "BMA Fees Effective 1 January 2026 (Fourth Schedule, BMA Act 1969)",
+        "name": "BMA Fees Effective 1 January 2026 (BMA Act 1969: Fifth Schedule for Insurance Act fees; Fourth Schedule for other sectors)",
         "url": "https://cdn.bma.bm/documents/2026-03-17-10-11-27-2026-Bermuda-Monetary-Authority-Fees.pdf",
         "published": "2026-03-17"
       },
@@ -774,11 +782,11 @@ const KB = {
       "legal_review": "pending",
       "data": {
         "role": "recent",
-        "instrument": "2026 BMA fee schedule (Fourth Schedule, BMA Act 1969)",
+        "instrument": "2026 BMA fee schedule (BMA Act 1969, Fourth and Fifth Schedules)",
         "effective": "1 January 2026"
       },
-      "editorial_updated": "2026-09-16",
-      "evidence_note": "Re-verified 8 December 2026 against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it."
+      "editorial_updated": "2026-12-29",
+      "evidence_note": "Re-verified 8 December 2026 against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it. 29 December 2026 (NAV-20261221-05): schedule reference corrected; amounts unchanged."
     },
     {
       "id": "rec-bma-act-consult",
@@ -827,6 +835,48 @@ const KB = {
       "editorial_updated": "2026-12-08",
       "revision": "2.12.0",
       "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off. 8 December 2026 (owner-accepted REVIEW-2026-1208-BMAACT): the July 2025 consultation proposals (BMA consultation paper, 24 July 2025) were found enacted by 2025:31, in force 1 January 2026. s.31(1A)(ae) and the GB IAIG fee were confirmed in the bermudalaws.bm consolidation retrieved 8 December 2026; 'established' covers those two provisions only. 2025:33 s.28 (Fifth Schedule, effective 7 January 2026) was not examined."
+    },
+    {
+      "id": "rec-bma-amendment-act-2026",
+      "entity_scope": [
+        "class3a",
+        "class3b",
+        "class4",
+        "classC",
+        "classD",
+        "classE",
+        "class1",
+        "class2",
+        "class3",
+        "classA",
+        "classB",
+        "spi",
+        "collateralized",
+        "iigb",
+        "intermediary",
+        "bank"
+      ],
+      "topic": "framework",
+      "text": "The Bermuda Monetary Authority Amendment Act 2026 (2026:47) received assent on 16 December 2026. From 1 January 2027, section 4(2) repeals the Fifth Schedule to the BMA Act 1969, which sets the Insurance Act fees. Section 3 puts Insurance Act fees into the Fourth Schedule, but section 3 and the rest of the Act start only on a day the Minister appoints by Gazette notice. No such notice was found in the notices checked to 24 December 2026, so confirm with the BMA which fee applies before paying. When in force, the Act also makes the BMA the Resolution Authority for banks, deposit companies and credit unions; the Minister may change that list by order. The list does not include insurers, and the Act is separate from the BMA's September 2026 proposal on resolving commercial insurers.",
+      "citation": "Bermuda Monetary Authority Amendment Act 2026 (2026:47), ss.2–4, 6 and Schedule; Official Gazette GN1110/2026",
+      "source": {
+        "type": "legislation",
+        "name": "Bermuda Monetary Authority Amendment Act 2026 (2026:47)",
+        "url": "https://www.bermudalaws.bm/Laws/Annual%20Law/Acts/2026/Bermuda%20Monetary%20Authority%20Amendment%20Act%202026",
+        "published": "2026-12-16"
+      },
+      "verification": "verify",
+      "last_reviewed": "2026-12-29",
+      "review_due": "2027-01-31",
+      "legal_review": "pending",
+      "data": {
+        "role": "recent",
+        "instrument": "Bermuda Monetary Authority Amendment Act 2026 (2026:47)",
+        "effective": "Fifth Schedule repealed from 1 January 2027; the rest on a day appointed by Gazette notice"
+      },
+      "editorial_updated": "2026-12-29",
+      "revision": "2.12.1",
+      "evidence_note": "Added 29 December 2026 (NAV-20261102-02). Sections 1–6 and Schedule pages 4, 6, 8, 10 and 12 of the enacted Act were read on bermudalaws.bm on 29 December 2026. Commencement notices were checked through Bernews republications to 24 December 2026, not the Official Gazette itself."
     },
     {
       "id": "rec-es-transfer",
@@ -1244,7 +1294,7 @@ const KB = {
       "citation": "Insurance Act 1978, s.14(2)-(3); BMA fee schedule 2026",
       "source": {
         "type": "bma-primary",
-        "name": "BMA Fees Effective 1 January 2026 (Fourth Schedule, BMA Act 1969)",
+        "name": "BMA Fees Effective 1 January 2026 (BMA Act 1969: Fifth Schedule for Insurance Act fees; Fourth Schedule for other sectors)",
         "url": "https://cdn.bma.bm/documents/2026-03-17-10-11-27-2026-Bermuda-Monetary-Authority-Fees.pdf",
         "published": "2026-03-17"
       },
@@ -1257,10 +1307,10 @@ const KB = {
         "freq": "Annual",
         "months": null
       },
-      "editorial_updated": "2026-10-09",
+      "editorial_updated": "2026-12-29",
       "fee_year": 2026,
       "revision": "2.2.0",
-      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off. 9 October 2026 (owner-approved NAV-20261005-03, fee half): s.14(2) opened in the consolidated Act; it sets payment before 31 March. The badge stays verify because the amounts come from the fee schedule. Re-verified 8 December 2026: timing and the 10% monthly late fee against Insurance Act s.14(2)-(3) (the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026); amounts against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it."
+      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off. 9 October 2026 (owner-approved NAV-20261005-03, fee half): s.14(2) opened in the consolidated Act; it sets payment before 31 March. The badge stays verify because the amounts come from the fee schedule. Re-verified 8 December 2026: timing and the 10% monthly late fee against Insurance Act s.14(2)-(3) (the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026); amounts against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it. 29 December 2026 (NAV-20261221-05): schedule reference corrected; amounts unchanged."
     },
     {
       "id": "filing-cyber-event",
@@ -2494,17 +2544,17 @@ const KB = {
         "escalate": "If the delay stems from a control failure, auditor issue, or solvency concern, obtain professional advice before submitting — the explanation given to the regulator may have supervisory consequences.",
         "template": "[Entity / applicant letterhead]\n[Date]\nBermuda Monetary Authority\n[Confirm current form and submission channel]\n\nSubject: Filing deadline extension — [entity / registration number] — [filing and period]\n\nDear Sir or Madam,\n\nOn behalf of [entity], a [class] insurer, we request an extension of [exact filing] from [verified current deadline] to [requested date].\n\nThe proposed gateway is [section 17(4) for the relevant statutory filing / confirmed section 6C route for the identified return]. [For a combined request, list each filing and its own gateway.]\n\nThe reason for the request is [circumstances]. Work completed comprises [verified progress]. The remaining steps, accountable owners and completion dates are [timetable]. [Explain material regulatory implications and any separate notifications required.]\n\n[For section 17(4), confirm the applicable seven/nine-month total-period limit. For another route, establish its permitted period independently.]\n\nPlease confirm the Authority's decision and any conditions attached to the requested filing extension.\n\n[Record authority to submit actually obtained. List only documents actually enclosed, any outstanding items, the confirmed fee item and actual payment status.]\n\nYours faithfully,\n[Name / capacity / contact]"
       },
-      "editorial_updated": "2026-12-08",
+      "editorial_updated": "2026-12-29",
       "sources": [
         {
           "type": "bma-primary",
-          "name": "BMA Fees Effective 1 January 2026 (Fourth Schedule, BMA Act 1969)",
+          "name": "BMA Fees Effective 1 January 2026 (BMA Act 1969: Fifth Schedule for Insurance Act fees; Fourth Schedule for other sectors)",
           "url": "https://cdn.bma.bm/documents/2026-03-17-10-11-27-2026-Bermuda-Monetary-Authority-Fees.pdf",
           "published": "2026-03-17"
         }
       ],
       "revision": "2.3.0",
-      "evidence_note": "Request-specific drafting review, 22 September 2026. See SOURCES.md for primary-source gateways and limitations. Forms, fees and submission channels require confirmation. No external legal sign-off. 9 October 2026 (owner-approved NAV-20260926-15): the submission-channel step now cites the BMA notice of 6 July 2026 (opened and retained that day). Re-verified 8 December 2026 against the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026 (byte-identical to the 9 October 2026 copy, SHA-256 5bab93e3; includes 2026:35), building on the 25 November 2026 first pass whose corrections (R-IA-01 to -05) were published in 2.11.3. Not re-checked: practice notes, letter templates and document lists; items marked verify or unverified stay so. Fee rows checked against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it."
+      "evidence_note": "Request-specific drafting review, 22 September 2026. See SOURCES.md for primary-source gateways and limitations. Forms, fees and submission channels require confirmation. No external legal sign-off. 9 October 2026 (owner-approved NAV-20260926-15): the submission-channel step now cites the BMA notice of 6 July 2026 (opened and retained that day). Re-verified 8 December 2026 against the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026 (byte-identical to the 9 October 2026 copy, SHA-256 5bab93e3; includes 2026:35), building on the 25 November 2026 first pass whose corrections (R-IA-01 to -05) were published in 2.11.3. Not re-checked: practice notes, letter templates and document lists; items marked verify or unverified stay so. Fee rows checked against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it. 29 December 2026 (NAV-20261221-05): schedule reference corrected; amounts unchanged."
     },
     {
       "id": "task-newlicence",
@@ -2697,11 +2747,11 @@ const KB = {
         "escalate": "Controller changes are transaction-critical: an unapproved change is an offence (s.30G — fines up to $25,000 summary / $100,000 indictment, plus $500 per day for continuing as a controller after objection) and can jeopardise the transaction. Always obtain Bermuda counsel's advice on the applicable threshold regime and timing before signing.",
         "template": "[Entity / applicant letterhead]\n[Date]\nBermuda Monetary Authority\n[Confirm current form and submission channel]\n\nSubject: Shareholder controller notification — [insurer / registration number] — [transaction]\n\nDear Sir or Madam,\n\n[Notifying person] gives this notice as [shareholder controller / insurer / authorised representative] under [section 30D, 30E, 30EA or 30J — retain the verified route].\n\nThe relevant shares are [private / publicly traded on identified exchange; confirm statutory treatment]. The transaction is [proposed acquisition or increase / completed public-company acquisition / disposal / insurer's separate notification]. The relevant parties, structure and dates are [details].\n\nHoldings and voting rights before and after the transaction are [percentages and calculation], crossing [applicable threshold]. [Explain indirect ownership and provide before-and-after structure information.]\n\n[For a private acquisition under section 30D, state the proposed completion date and address the statutory no-objection conditions before completion. For a subsequent notice, state the actual event date and applicable deadline. Do not interchange these routes.]\n\n[Describe funding, fit-and-proper evidence and any conditional Key Person/PCC documentation appropriate to the route.]\n\nPlease acknowledge receipt and [confirm the applicable no-objection position for a prior-acquisition route / identify further information required for this notification].\n\n[Record authority to submit actually obtained. List only documents actually enclosed, any outstanding items, the confirmed fee item and actual payment status.]\n\nYours faithfully,\n[Name / capacity / contact]"
       },
-      "editorial_updated": "2026-12-08",
+      "editorial_updated": "2026-12-29",
       "sources": [
         {
           "type": "bma-primary",
-          "name": "BMA Fees Effective 1 January 2026 (Fourth Schedule, BMA Act 1969)",
+          "name": "BMA Fees Effective 1 January 2026 (BMA Act 1969: Fifth Schedule for Insurance Act fees; Fourth Schedule for other sectors)",
           "url": "https://cdn.bma.bm/documents/2026-03-17-10-11-27-2026-Bermuda-Monetary-Authority-Fees.pdf",
           "published": "2026-03-17"
         },
@@ -2714,7 +2764,7 @@ const KB = {
       ],
       "fee_year": 2026,
       "revision": "2.3.0",
-      "evidence_note": "Request-specific drafting review, 22 September 2026. See SOURCES.md for primary-source gateways and limitations. Forms, fees and submission channels require confirmation. No external legal sign-off. Re-verified 8 December 2026 against the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026 (byte-identical to the 9 October 2026 copy, SHA-256 5bab93e3; includes 2026:35), building on the 25 November 2026 first pass whose corrections (R-IA-01 to -05) were published in 2.11.3. Not re-checked: practice notes, letter templates and document lists; items marked verify or unverified stay so. Fee rows checked against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it."
+      "evidence_note": "Request-specific drafting review, 22 September 2026. See SOURCES.md for primary-source gateways and limitations. Forms, fees and submission channels require confirmation. No external legal sign-off. Re-verified 8 December 2026 against the bermudalaws.bm Insurance Act 1978 consolidation retrieved 8 December 2026 (byte-identical to the 9 October 2026 copy, SHA-256 5bab93e3; includes 2026:35), building on the 25 November 2026 first pass whose corrections (R-IA-01 to -05) were published in 2.11.3. Not re-checked: practice notes, letter templates and document lists; items marked verify or unverified stay so. Fee rows checked against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it. 29 December 2026 (NAV-20261221-05): schedule reference corrected; amounts unchanged."
     },
     {
       "id": "task-approvedperson",
@@ -3458,7 +3508,7 @@ const KB = {
       "citation": "Insurance Act 1978, s.14(2)–(3); 2026 BMA fee schedule, p.2",
       "source": {
         "type": "bma-primary",
-        "name": "BMA Fees Effective 1 January 2026 (Fourth Schedule, BMA Act 1969)",
+        "name": "BMA Fees Effective 1 January 2026 (BMA Act 1969: Fifth Schedule for Insurance Act fees; Fourth Schedule for other sectors)",
         "url": "https://cdn.bma.bm/documents/2026-03-17-10-11-27-2026-Bermuda-Monetary-Authority-Fees.pdf",
         "published": "2026-03-17"
       },
@@ -3490,9 +3540,9 @@ const KB = {
           }
         ]
       },
-      "editorial_updated": "2026-09-21",
+      "editorial_updated": "2026-12-29",
       "revision": "2.2.0",
-      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off."
+      "evidence_note": "Targeted correction / scope safeguard, 21 September 2026. See VERIFICATION.md for checked provisions and unresolved coverage; no external legal sign-off. 29 December 2026 (NAV-20261221-05): schedule reference corrected; amounts unchanged."
     },
     {
       "id": "conseq-cyber",
@@ -3885,7 +3935,7 @@ const KB = {
       "citation": "Insurance Act 1978 (intermediary registration provisions) / BMA fee provisions",
       "source": {
         "type": "bma-primary",
-        "name": "BMA Fees Effective 1 January 2026 (Fourth Schedule, BMA Act 1969)",
+        "name": "BMA Fees Effective 1 January 2026 (BMA Act 1969: Fifth Schedule for Insurance Act fees; Fourth Schedule for other sectors)",
         "url": "https://cdn.bma.bm/documents/2026-03-17-10-11-27-2026-Bermuda-Monetary-Authority-Fees.pdf",
         "published": "2026-03-17"
       },
@@ -3898,8 +3948,8 @@ const KB = {
         "freq": "Annual",
         "months": null
       },
-      "editorial_updated": "2026-09-16",
-      "evidence_note": "Re-verified 8 December 2026 against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it. No sector payment date is established here (unchanged)."
+      "editorial_updated": "2026-12-29",
+      "evidence_note": "Re-verified 8 December 2026 against the BMA 2026 fee schedule (uploaded 17 March 2026, SHA-256 19a753d3); no 2027 schedule was on bma.bm on 8 December 2026, so review is set for 31 March 2027 to check it. No sector payment date is established here (unchanged). 29 December 2026 (NAV-20261221-05): schedule reference corrected; amounts unchanged."
     },
     {
       "id": "filing-intermediary-return",
@@ -5678,40 +5728,56 @@ const KB = {
         "csp"
       ],
       "topic": "governance",
-      "text": "From 1 October 2026, any person being vetted by the BMA as a 'Key Person' for an AML/ATF regulated financial institution must submit a Police Clearance Certificate with their personal declaration form. 'Key Person' covers any person subject to the fit and proper assessment required by the Minimum Criteria for Licensing or Registration in the relevant regulatory Act, and the requirement applies to applications and to any change of a Key Person. The certificate must be no more than 12 months old at submission, and must be provided from each country in which the individual has been ordinarily resident for more than six months at any time in the previous three years; where a certificate cannot be obtained the Authority may consider substitute documentation case by case. Applications received in full before 1 October 2026 are not subject to the requirement. Whether a given entity is an AML/ATF regulated financial institution is fact-dependent — see section 42A(1) of the Proceeds of Crime Act 1997.",
-      "citation": "BMA Notice — Police Clearance Certificate Requirement for Key Persons (13 August 2026); Proceeds of Crime Act 1997, s.42A(1)",
+      "text": "Since 18 December 2026, a person being vetted by the BMA as a 'Key Person' for an AML/ATF regulated financial institution must submit a Police Clearance Certificate with the personal declaration form, unless that person is currently an active Key Person at any institution regulated by the BMA. The requirement began on 1 October 2026 for every Key Person being vetted; the BMA's notice of 18 December 2026 narrowed it with immediate effect. 'Key Person' covers any person subject to the fit and proper assessment required by the Minimum Criteria for Licensing or Registration in the relevant regulatory Act. The certificate must be no more than 12 months old at submission. One is needed from each country in which the individual has been ordinarily resident for more than six months at any time in the previous three years, and the BMA's December 2026 Guidance Note also asks for one from the current jurisdiction of residence. Where a certificate cannot be obtained or is materially delayed, the BMA may consider substitute documentation case by case. Applications received in full before 1 October 2026 are not subject to the requirement. Whether a given entity is an AML/ATF regulated financial institution is fact-dependent — see section 42A(1) of the Proceeds of Crime Act 1997.",
+      "citation": "BMA Notices — Police Clearance Certificate Requirement for Key Persons (13 August 2026 and 18 December 2026); BMA Guidance Note — Police Clearance Certificates for Key Person Vetting (December 2026); Proceeds of Crime Act 1997, s.42A(1)",
       "source": {
         "type": "bma-primary",
-        "name": "BMA Notice — New Policy Implementation: Police Clearance Certificate Requirement for Key Persons (13 August 2026)",
-        "url": "https://cdn.bma.bm/documents/2026-08-13-14-53-34-Notice---New-Policy-Implementation---Police-Clearance-Certificate-Requirement-for-Key-Persons.pdf",
-        "published": "2026-08-13"
+        "name": "BMA Notice — Change to Policy Implementation: Police Clearance Certificate Requirement for Key Persons (18 December 2026)",
+        "url": "https://cdn.bma.bm/documents/2026-12-18-10-08-03-Notice---Change-to-Policy-Implementation---Police-Clearance-Certificate-Requirement-for-Key-Persons.pdf",
+        "published": "2026-12-18"
       },
       "verification": "verify",
       "data": {
         "pcc": {
-          "requirement": "For a relevant Key Person, provide a Police Clearance Certificate with the personal declaration form. Each certificate must be no more than 12 months old at submission. Cover every country where the person was an ordinary resident for more than six months at any time in the preceding three years. If a certificate cannot be obtained, the BMA may consider substitute documentation case by case.",
-          "transition": "Applications received in full before that date are outside the new requirement. A planned early submission or incomplete file does not establish the exception.",
+          "requirement": "For a relevant Key Person who is not currently an active Key Person at a BMA-regulated institution, provide a Police Clearance Certificate with the personal declaration form. Each certificate must be no more than 12 months old at submission. Cover the current jurisdiction of residence and every country where the person was an ordinary resident for more than six months at any time in the preceding three years. If a certificate cannot be obtained or is materially delayed, the BMA may consider substitute documentation case by case.",
+          "transition": "Applications received in full before 1 October 2026 are outside the requirement. The exemption for people who are already active Key Persons took effect on 18 December 2026. The notice does not say how it treats applications filed between those dates; ask the BMA.",
           "preparation": [
-            "Prepare a three-year residence history privately. For each country, record periods of ordinary residence and identify those exceeding six months. Exactly six months does not exceed the threshold; ask the BMA where residence or aggregation is uncertain.",
+            "Check first whether the person is currently an active Key Person at any BMA-regulated institution. The BMA documents do not define \"active\"; if there is doubt, confirm with the BMA before leaving a certificate out.",
+            "Prepare a three-year residence history privately. For each country, record periods of ordinary residence and identify those exceeding six months. The Guidance Note looks at actual living arrangements, not nationality or short trips. Exactly six months does not exceed the threshold; ask the BMA where residence or aggregation is uncertain.",
             "For each relevant country, identify the competent official issuer and the record available for this regulatory purpose. Confirm scope where several national or local routes exist.",
             "Record issue date and planned submission date for each certificate. Exactly 12 months satisfies the stated age limit; anything older needs current evidence. Recheck if the submission date changes.",
-            "Check identity details against the personal declaration and identity documents. Retain issuer instructions and evidence of any unsuccessful application outside this tool.",
-            "If a document is unavailable, raise the proposed substitute with the BMA early and retain its response. Do not assume acceptance.",
-            "For local/state/provincial or non-English records, ask the BMA about coverage, translation, authentication, apostille or notarisation as relevant. Allow time for issuance and corrections."
+            "Review each certificate before you submit it: the Guidance Note treats submission as your confirmation that you reviewed it and found no deficiencies. Check identity details against the personal declaration and identity documents. Retain issuer instructions and evidence of any unsuccessful application outside this tool.",
+            "If a certificate is unavailable or delayed, explain why and keep evidence of your application, follow-up and any reply. The BMA may then consider a sworn statement giving the same information. It does not guarantee acceptance.",
+            "If a certificate is not in English, arrange a certified translation by a suitably qualified translator. Send the original or a certified copy with it, unless the original was issued electronically.",
+            "If someone must act as a Key Person on an interim basis, tell the BMA as early as practicable, with the reasons, expected duration and steps taken to obtain the certificate."
           ],
-          "formatNote": "The notice does not prescribe a universal national/federal issuer, fingerprint process, certified translation or apostille. No country-specific issuing route is represented here as BMA-approved. Current BMA instructions and direct confirmation control uncertain cases."
+          "formatNote": "The Guidance Note expects a certificate from the relevant police service or another public authority legally authorised to give criminal-record information. It does not prescribe a fingerprint process or apostille. No country-specific issuing route is represented here as BMA-approved. Current BMA instructions and direct confirmation control uncertain cases."
         }
       },
-      "last_reviewed": "2026-09-22",
-      "review_due": "2027-09-21",
+      "last_reviewed": "2026-12-29",
+      "review_due": "2027-03-31",
       "legal_review": "pending",
       "rule": {
         "kind": "pcc"
       },
       "effective_from": "2026-10-01",
-      "editorial_updated": "2026-09-22",
-      "revision": "2.3.0",
-      "evidence_note": "BMA notice pages 1–2 rechecked 22 September 2026. PCC requirements are separated from preparation prompts. Issuer, translation, authentication and substitute acceptability remain for BMA confirmation; no external legal sign-off."
+      "editorial_updated": "2026-12-29",
+      "revision": "2.12.1",
+      "evidence_note": "BMA notice pages 1–2 rechecked 22 September 2026. PCC requirements are separated from preparation prompts. Issuer, translation, authentication and substitute acceptability remain for BMA confirmation; no external legal sign-off. 29 December 2026 (NAV-20261221-01): both BMA documents of 18 December 2026 opened on bma.bm. The active-Key-Person exemption, current-residence certificate, certified translation, review-before-submission and interim-appointment points come from them.",
+      "sources": [
+        {
+          "type": "bma-primary",
+          "name": "BMA Notice — New Policy Implementation: Police Clearance Certificate Requirement for Key Persons (13 August 2026)",
+          "url": "https://cdn.bma.bm/documents/2026-08-13-14-53-34-Notice---New-Policy-Implementation---Police-Clearance-Certificate-Requirement-for-Key-Persons.pdf",
+          "published": "2026-08-13"
+        },
+        {
+          "type": "bma-guidance",
+          "name": "BMA Guidance Note — Police Clearance Certificates for Key Person Vetting (uploaded 18 December 2026)",
+          "url": "https://cdn.bma.bm/documents/2026-12-18-10-06-26-Guidance-Note---Police-Clearance-Certificates-for-Key-Person-Vetting.pdf",
+          "published": "2026-12-18"
+        }
+      ]
     },
     {
       "id": "rec-cp-code-group-2026",
@@ -5743,11 +5809,11 @@ const KB = {
       "verification": "verify",
       "data": {
         "role": "recent",
-        "instrument": "Proposed amendments to the Insurance Code of Conduct and the Group Rules (consultation)",
+        "instrument": "Insurance Code of Conduct and Group Rules amendments (BMA response, December 2026)",
         "effective": "June consultation closed 27 July 2026. December response distinguishes issuance and 1 July 2027 compliance."
       },
       "last_reviewed": "2026-12-19",
-      "review_due": "2027-09-21",
+      "review_due": "2027-03-31",
       "legal_review": "pending",
       "editorial_updated": "2026-12-19",
       "revision": "3.0.0-rc.3",
@@ -5814,7 +5880,7 @@ const KB = {
         "effective": "Comment period closed 15 December 2026. Proposal pending confirmation of subsequent action."
       },
       "last_reviewed": "2026-12-19",
-      "review_due": "2027-09-21",
+      "review_due": "2027-03-31",
       "legal_review": "pending",
       "editorial_updated": "2026-12-19",
       "revision": "3.0.0-rc.3",
@@ -6064,6 +6130,8 @@ const KB = {
     ,"bma_climate_gn_2023": {"title":"Guidance Note: Management of Climate Change Risks for Commercial Insurers","publisher":"Bermuda Monetary Authority","published":"9 March 2023","url":"https://cdn.bma.bm/documents/2023-03-09-17-03-42-Guidance-Note---Insurance---Management-of-Climate-Change-Risks-for-Commercial-Insurers.pdf","retrieved":"2026-09-27","tier":1,"kind":"guidance","access":"open"}
     ,"poca_1997": {"title":"Proceeds of Crime Act 1997 (consolidated, including 2025:20)","publisher":"Bermuda Laws","published":"Consolidation including amendments in force 20 October 2025","url":"https://www.bermudalaws.bm/Laws/Consolidated%20Law/1997/Proceeds%20of%20Crime%20Act%201997","retrieved":"2026-09-27","tier":1,"kind":"law","access":"open"}
     ,"bma_pcc_notice_2026": {"title":"Notice: New Policy Implementation — Police Clearance Certificate Requirement for Key Persons","publisher":"Bermuda Monetary Authority","published":"13 August 2026","url":"https://cdn.bma.bm/documents/2026-08-13-14-53-34-Notice---New-Policy-Implementation---Police-Clearance-Certificate-Requirement-for-Key-Persons.pdf","retrieved":"2026-09-27","tier":1,"kind":"notice","access":"open"}
+    ,"bma_pcc_notice_dec_2026": {"title":"Notice: Change to Policy Implementation — Police Clearance Certificate Requirement for Key Persons","publisher":"Bermuda Monetary Authority","published":"18 December 2026","url":"https://cdn.bma.bm/documents/2026-12-18-10-08-03-Notice---Change-to-Policy-Implementation---Police-Clearance-Certificate-Requirement-for-Key-Persons.pdf","retrieved":"2026-12-29","tier":1,"kind":"notice","access":"open"}
+    ,"bma_pcc_gn_2026": {"title":"Guidance Note: Police Clearance Certificates for Key Person Vetting","publisher":"Bermuda Monetary Authority","published":"Uploaded 18 December 2026","url":"https://cdn.bma.bm/documents/2026-12-18-10-06-26-Guidance-Note---Police-Clearance-Certificates-for-Key-Person-Vetting.pdf","retrieved":"2026-12-29","tier":2,"kind":"official","access":"open"}
     ,"iais_icp_2024": {"title":"Insurance Core Principles and ComFrame (updated December 2024)","publisher":"International Association of Insurance Supervisors","published":"December 2024","url":"https://www.iais.org/uploads/2025/06/IAIS-ICPs-and-ComFrame-December-2024.pdf","retrieved":"2026-09-27","tier":3,"kind":"standard","access":"open"}
     ,"fsb_tprm_2023": {"title":"Enhancing Third-Party Risk Management and Oversight: a toolkit for financial institutions and financial authorities","publisher":"Financial Stability Board","published":"4 December 2023","url":"https://www.fsb.org/uploads/P041223-1.pdf","retrieved":"2026-09-27","tier":3,"kind":"standard","access":"open"}
     ,"bcbs_opres_2021": {"title":"Principles for operational resilience","publisher":"Basel Committee on Banking Supervision","published":"31 March 2021","url":"https://www.bis.org/bcbs/publ/d516.htm","retrieved":"2026-09-27","tier":3,"kind":"standard","access":"open"}
@@ -6685,8 +6753,8 @@ const KB = {
       "title":"Police Clearance Certificates and Key Person vetting",
       "scope":{"insurerClasses":["class3a","class3b","class4","classC","classD","classE","class1","class2","class3","classA","classB","spi","collateralized","iigb"],"entityTypes":["intermediary","bank","investment","fundadmin","trust","msb","csp","daba"],"dabaClasses":["classF","classM","classT"]},
       "labels":{"routes":"Change routes by sector","routesIntro":"Statutory notice routes when controllers or officers change, taken from each Act. They do not decide which route applies to a particular entity or person.","differs":"How it differs from related vetting and status questions","applies":"Who is affected (from the notice and POCA)"},
-      "glance":[{"text":"From 1 October 2026, applications involving an AML/ATF regulated financial institution that require BMA vetting of a Key Person must include a Police Clearance Certificate for each relevant individual. The requirement also applies to changes of Key Person.","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, 13 August 2026, p.1"},{"text":"A Key Person is anyone subject to the fit-and-proper assessment in the Minimum Criteria for Licensing or Registration of the relevant Regulatory Act.","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, p.1 and footnote 2"},{"text":"Each certificate must be no more than 12 months old when submitted, and one is needed from each country where the person was ordinarily resident for more than six months at any time in the previous three years.","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, New Requirement items 1–2"}],
-      "history":[{"text":"The BMA announced the requirement by notice on 13 August 2026, effective 1 October 2026. Applications received in full before that date are not subject to it.","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, Implementation"}],
+      "glance":[{"text":"A person being vetted by the BMA as a Key Person for an AML/ATF regulated financial institution must submit a Police Clearance Certificate, unless that person is currently an active Key Person at any BMA-regulated institution. The requirement covers new applications and changes of Key Person.","sources":["bma_pcc_notice_dec_2026","bma_pcc_gn_2026"],"pin":"BMA Notice, 18 December 2026; Guidance Note s.3"},{"text":"A Key Person is anyone subject to the fit-and-proper assessment in the Minimum Criteria for Licensing or Registration of the relevant Regulatory Act.","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, p.1 and footnote 2"},{"text":"Each certificate must be no more than 12 months old when submitted. One is needed from each country where the person was ordinarily resident for more than six months at any time in the previous three years, and the Guidance Note also asks for one from the current jurisdiction of residence.","sources":["bma_pcc_notice_dec_2026","bma_pcc_gn_2026"],"pin":"BMA Notice, 18 December 2026, items 1–2; Guidance Note ss.4–5"}],
+      "history":[{"text":"The BMA announced the requirement by notice on 13 August 2026, effective 1 October 2026. Applications received in full before that date are not subject to it.","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, Implementation"},{"text":"On 18 December 2026 the BMA narrowed the requirement with immediate effect, so that people who are already active Key Persons do not need a certificate, and published a Guidance Note.","sources":["bma_pcc_notice_dec_2026","bma_pcc_gn_2026"],"pin":"BMA Notice, 18 December 2026; Guidance Note s.1"}],
       "purpose":[{"text":"The BMA states that the requirement strengthens its vetting with fuller criminal-record information and aligns Bermuda with international standards and practice in comparable jurisdictions.","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, Background and Rationale"},{"text":"Each Act's Minimum Criteria require controllers and officers (for banks, directors, controllers and senior executives) to be fit and proper, having regard to probity, competence, judgement, diligence and past conduct, including offences involving fraud, dishonesty or violence.","sources":["act","bank_act","investment_act","fundadmin_act","trust_act","csp_act","msb_act","daba_act"],"pin":"IA Schedule para 1; BDCA Second Schedule para 1; IBA Second Schedule para 1; FAPA Schedule 1 para 1; TBA First Schedule para 1; CSPA Schedule 1 para 1; MSBA Schedule 1 para 1; DABA Schedule 1 para 1"}],
       "business":[{"text":"The BMA encourages stakeholders to prepare early to avoid delays in the application process, and said it would update its application guidance and forms.","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, Implementation"}],
       "subcategories":[{"id":"insurers","label":"Insurers","claims":[{"text":"Insurers notify the BMA of changes in controllers and officers within 45 days of becoming aware. Classes 1, 2, 3, A, B and Special Purpose Insurers instead file annual lists of changes with their financial statements.","sources":["act"],"pin":"IA s.30J(1)–(4)"},{"text":"Acquisitions and disposals of shareholder control follow separate notice and no-objection routes.","sources":["act"],"pin":"IA ss.30D–30EA"}]},{"id":"intermediaries","label":"Insurance managers, brokers, agents and marketplace providers","claims":[{"text":"These registered persons give written notice within 14 days when a shareholder controller or officer changes. For managers, brokers and agents, \"officer\" means a director, chief executive or senior executive in compliance, internal audit, finance or risk management.","sources":["act"],"pin":"IA s.30CA(1)–(2), (6)"}]},{"id":"banks","label":"Banks and deposit companies","claims":[{"text":"Institutions give written notice within 14 days when a director, controller or senior executive changes.","sources":["bank_act"],"pin":"BDCA s.35(1)–(2)"}]},{"id":"other","label":"Investment, fund administration, trust, corporate service, money service and digital asset businesses","claims":[{"text":"Licensees give written notice within 14 days when a controller or officer changes.","sources":["investment_act","fundadmin_act","trust_act","csp_act","msb_act","daba_act"],"pin":"IBA s.43; FAPA s.29; TBA s.34; CSPA s.45; MSBA s.48; DABA s.57"},{"text":"Each Act also has a separate route for new or increased control, with BMA powers to object.","sources":["bank_act","investment_act","fundadmin_act","trust_act","csp_act","msb_act","daba_act"],"pin":"BDCA ss.25–27; IBA ss.28–30; FAPA ss.24–26; TBA ss.24–26; CSPA ss.22–24; MSBA ss.25–27; DABA ss.34–36"}]}],
@@ -6695,8 +6763,8 @@ const KB = {
       "footprint":[{"text":"The number of Key Persons or affected applications is not published. No figure is estimated here.","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice (no figures)","status":"not-established"}],
       "terms":[{"term":"Key Person","usage":"regulatory","text":"Any person subject to the fit-and-proper assessment in the Minimum Criteria of the relevant Regulatory Act.","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, p.1"},{"term":"AML/ATF regulated financial institution","usage":"statutory","text":"A person within one of the categories listed in POCA s.42A(1).","sources":["poca_1997"],"pin":"POCA s.42A(1)"},{"term":"Police Clearance Certificate","usage":"regulatory","text":"A criminal-record certificate submitted with the personal declaration form, subject to the notice's age and residence rules.","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, New Requirement"},{"term":"Controller and officer","usage":"statutory","text":"Roles defined in each Act; the Insurance Act, for example, defines director, controller, chief executive, officer and senior executive.","sources":["act"],"pin":"IA s.1A"}],
       "misconceptions":[{"text":"Not every insurer is affected. The notice applies to AML/ATF regulated financial institutions; for insurers that depends on writing direct long-term business.","sources":["bma_pcc_notice_2026","poca_1997"],"pin":"BMA Notice p.1; POCA s.42A(1)(c)"},{"text":"A planned early submission does not avoid the requirement. Only applications received in full before 1 October 2026 are outside it.","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, Implementation"},{"text":"Substitute documents are not guaranteed. Where a certificate cannot be obtained, the BMA may consider substitutes case by case.","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, New Requirement item 3"}],
-      "limits":[{"text":"Updated BMA application guidance or forms reflecting the notice were not located as of 27 September 2026.","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, Implementation (search on 27 Sep 2026)","status":"not-established"},{"text":"Insurance agents are not named in POCA s.42A(1)(d); whether another limb covers them is not established here.","sources":["poca_1997"],"pin":"POCA s.42A(1)(d)","status":"not-established"},{"text":"How the notice applies when Classes 1, 2, 3, A, B and Special Purpose Insurers report officer changes by annual list is not established.","sources":["bma_pcc_notice_2026","act"],"pin":"BMA Notice; IA s.30J(4)","status":"not-established"}],
-      "meta":{"researched_on":"2026-09-27","review_due":"2027-03-27","approval":"owner-editorial"},
+      "limits":[{"text":"Neither BMA document of 18 December 2026 defines an \"active\" Key Person or says how the exemption treats applications filed between 1 October and 17 December 2026.","sources":["bma_pcc_notice_dec_2026","bma_pcc_gn_2026"],"pin":"BMA Notice, 18 December 2026; Guidance Note ss.2–3","status":"not-established"},{"text":"Insurance agents are not named in POCA s.42A(1)(d); whether another limb covers them is not established here.","sources":["poca_1997"],"pin":"POCA s.42A(1)(d)","status":"not-established"},{"text":"How the notice applies when Classes 1, 2, 3, A, B and Special Purpose Insurers report officer changes by annual list is not established.","sources":["bma_pcc_notice_2026","act"],"pin":"BMA Notice; IA s.30J(4)","status":"not-established"}],
+      "meta":{"researched_on":"2026-12-29","review_due":"2027-03-27","approval":"owner-editorial"},
       "checklist":{"version":"1.0","intro":"A study aid for the Police Clearance Certificate notice and the fit-and-proper routes in each Act. Mark each item with your own study status and, if you wish, a short note. Keep residence histories, certificates and declarations outside this tool. It is not a compliance assessment.","facts":[{"id":"amlRfi","label":"AML/ATF regulated financial institution?","options":[["unknown","Not sure"],["yes","Yes"],["no","No"]]},{"id":"keyVetting","label":"Does the application or change involve BMA Key Person vetting?","options":[["unknown","Not sure"],["yes","Yes"],["no","No"]]},{"id":"completeBefore","label":"Was the application received in full before 1 October 2026?","options":[["unknown","Not sure"],["yes","Yes, received in full before that date"],["no","No"]]}],"stages":[{"id":"A","label":"Is the institution AML/ATF-regulated?","order":1},{"id":"B","label":"Is the person a Key Person?","order":2},{"id":"C","label":"Route by sector","order":3},{"id":"D","label":"Personal declaration","order":4},{"id":"E","label":"Certificates","order":5},{"id":"F","label":"Transition","order":6},{"id":"G","label":"Substitute documents","order":7},{"id":"H","label":"Records kept outside this tool","order":8},{"id":"I","label":"Timing","order":9},{"id":"X","label":"Related distinctions","order":10}],
         "items":[
           {"id":"pcc-a01","stage":"A","text":"Read the POCA s.42A(1) categories. AML/ATF status is a legal classification, not a sector label.","basis":"requirement","sources":["poca_1997"],"pin":"POCA s.42A(1)","owner":"compliance"},
@@ -6708,6 +6776,7 @@ const KB = {
           {"id":"pcc-b01","stage":"B","text":"A Key Person is anyone subject to the fit-and-proper assessment in your Act's Minimum Criteria.","basis":"requirement","sources":["bma_pcc_notice_2026","act","bank_act","investment_act","fundadmin_act","trust_act","csp_act","msb_act","daba_act"],"pin":"BMA Notice p.1; Minimum Criteria para 1 of each Act","owner":"compliance"},
           {"id":"pcc-b02","stage":"B","text":"Identify which roles count as controller, officer, director or senior executive under your Act's definitions.","basis":"requirement","sources":["act","bank_act","investment_act","fundadmin_act","trust_act","csp_act","msb_act","daba_act"],"pin":"IA s.1A; BDCA s.7; IBA s.7; FAPA s.3; TBA s.4; CSPA s.3; MSBA s.3; DABA s.3","owner":"HR"},
           {"id":"pcc-b03","stage":"B","text":"The requirement covers new applications and changes of Key Person.","basis":"requirement","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice p.1","owner":"compliance","applies":{"facts":{"amlRfi":["yes"],"keyVetting":["yes"]}}},
+          {"id":"pcc-b04","stage":"B","text":"Check whether the person is currently an active Key Person at any BMA-regulated institution. If so, no certificate is required from 18 December 2026.","basis":"requirement","sources":["bma_pcc_notice_dec_2026"],"pin":"BMA Notice, 18 December 2026","owner":"compliance","applies":{"facts":{"amlRfi":["yes"],"keyVetting":["yes"]}},"ref_entries":["gov-key-person-pcc"]},
           {"id":"pcc-c01","stage":"C","text":"Insurers: notify controller and officer changes within 45 days; Classes 1, 2, 3, A, B and SPIs file annual lists instead.","basis":"requirement","sources":["act"],"pin":"IA s.30J(1)–(4)","owner":"compliance","applies":{"entityTypes":["insurer"]},"ref_entries":["focus-gov-3"]},
           {"id":"pcc-c02","stage":"C","text":"Insurers: acquisitions and disposals of shareholder control follow separate routes.","basis":"requirement","sources":["act"],"pin":"IA ss.30D–30EA","owner":"legal","applies":{"entityTypes":["insurer"]},"ref_entries":["focus-gov-3"]},
           {"id":"pcc-c03","stage":"C","text":"Intermediaries: give notice within 14 days of a shareholder controller or officer change.","basis":"requirement","sources":["act"],"pin":"IA s.30CA(1)–(2)","owner":"compliance","applies":{"entityTypes":["intermediary"]}},
@@ -6721,11 +6790,14 @@ const KB = {
           {"id":"pcc-c11","stage":"C","text":"New or increased control is a separate notice and objection route in each Act.","basis":"requirement","sources":["bank_act","investment_act","fundadmin_act","trust_act","csp_act","msb_act","daba_act"],"pin":"BDCA ss.25–27; IBA ss.28–30; FAPA ss.24–26; TBA ss.24–26; CSPA ss.22–24; MSBA ss.25–27; DABA ss.34–36","owner":"legal","applies":{"entityTypes":["bank","investment","fundadmin","trust","csp","msb","daba"]}},
           {"id":"pcc-c12","stage":"C","text":"Known gap: this tool does not yet have a director or officer change application task.","basis":"link","sources":[],"pin":"Review finding NAV-06","owner":"compliance"},
           {"id":"pcc-d01","stage":"D","text":"Submit the certificate with the personal declaration form.","basis":"requirement","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, New Requirement","owner":"compliance","applies":{"facts":{"amlRfi":["yes"],"keyVetting":["yes"],"completeBefore":["no"]}}},
-          {"id":"pcc-d02","stage":"D","text":"Check whether the BMA has published updated forms or guidance; none were located on 27 September 2026.","basis":"expectation","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, Implementation","owner":"compliance","status":"not-established"},
+          {"id":"pcc-d02","stage":"D","text":"Read the BMA Guidance Note published on 18 December 2026 before preparing a submission.","basis":"expectation","sources":["bma_pcc_gn_2026"],"pin":"Guidance Note s.1","owner":"compliance"},
           {"id":"pcc-e01","stage":"E","text":"Each certificate must be no more than 12 months old at submission.","basis":"requirement","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, New Requirement item 1","owner":"compliance","applies":{"facts":{"amlRfi":["yes"],"keyVetting":["yes"],"completeBefore":["no"]}},"ref_entries":["gov-key-person-pcc"]},
           {"id":"pcc-e02","stage":"E","text":"Plan a certificate from each country of ordinary residence for more than six months in the previous three years.","basis":"requirement","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, New Requirement item 2","owner":"compliance","applies":{"facts":{"amlRfi":["yes"],"keyVetting":["yes"],"completeBefore":["no"]}},"ref_entries":["gov-key-person-pcc"]},
+          {"id":"pcc-e03","stage":"E","text":"Include a certificate from the current jurisdiction of residence.","basis":"expectation","sources":["bma_pcc_gn_2026"],"pin":"Guidance Note s.4","owner":"compliance","applies":{"facts":{"amlRfi":["yes"],"keyVetting":["yes"],"completeBefore":["no"]}}},
+          {"id":"pcc-e04","stage":"E","text":"Provide a certified translation of any certificate that is not in English, with the original or a certified copy unless it was issued electronically.","basis":"expectation","sources":["bma_pcc_gn_2026"],"pin":"Guidance Note s.6","owner":"compliance","applies":{"facts":{"amlRfi":["yes"],"keyVetting":["yes"],"completeBefore":["no"]}}},
+          {"id":"pcc-e05","stage":"E","text":"Review each certificate before submission. Submitting it confirms that you reviewed it and found no deficiencies.","basis":"expectation","sources":["bma_pcc_gn_2026"],"pin":"Guidance Note s.9","owner":"compliance","applies":{"facts":{"amlRfi":["yes"],"keyVetting":["yes"],"completeBefore":["no"]}}},
           {"id":"pcc-f01","stage":"F","text":"Only applications received in full before 1 October 2026 are outside the requirement; planning an early submission is not enough.","basis":"requirement","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, Implementation","owner":"compliance","applies":{"facts":{"completeBefore":["unknown","no"]}}},
-          {"id":"pcc-g01","stage":"G","text":"If a certificate cannot be obtained, prepare to ask the BMA to consider substitute documents; acceptance is at its discretion.","basis":"requirement","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, New Requirement item 3","owner":"compliance","applies":{"facts":{"amlRfi":["yes"],"keyVetting":["yes"],"completeBefore":["no"]}}},
+          {"id":"pcc-g01","stage":"G","text":"If a certificate is unavailable or delayed, explain why and show your efforts to get it. The BMA may consider a sworn statement; acceptance is at its discretion.","basis":"requirement","sources":["bma_pcc_notice_dec_2026","bma_pcc_gn_2026"],"pin":"BMA Notice, 18 December 2026, item 3; Guidance Note s.7","owner":"compliance","applies":{"facts":{"amlRfi":["yes"],"keyVetting":["yes"],"completeBefore":["no"]}}},
           {"id":"pcc-h01","stage":"H","text":"Keep residence histories, certificates and declarations outside this tool.","basis":"expectation","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice (documents are submitted to the BMA); this tool's privacy rule","owner":"compliance"},
           {"id":"pcc-h02","stage":"H","text":"Keep an internal record of vetting status and certificate dates in your own systems.","basis":"good-practice","sources":["bma_pcc_notice_2026"],"pin":"Editorial study prompt based on the notice's timing rules","owner":"compliance"},
           {"id":"pcc-i01","stage":"I","text":"Start early: the BMA encourages preparation to avoid delays.","basis":"expectation","sources":["bma_pcc_notice_2026"],"pin":"BMA Notice, Implementation","owner":"compliance"},
@@ -7334,5 +7406,5 @@ const KB = {
     ]
   },
   "schema_version": 2,
-  "release_date": "2026-12-08"
+  "release_date": "2026-12-29"
 };
